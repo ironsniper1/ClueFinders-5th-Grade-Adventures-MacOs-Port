@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0045e9a0	Global::call_str_finished_2	IWS2MapAction	iws2MapAction_HaltAndFinish	role name: link callback that IWS2MapAction::start installs on its target; calls the action's slot 0x10 (halt, the slot Action::play_halt calls), then Action::finished
+00460aa0	Global::call_str_finished_3	MovieAction	movieAction_HaltAndFinish	role name: link callback that MovieAction::start installs on its target; calls the action's slot 0x10 (halt, the slot Action::play_halt calls), then Action::finished
+00462ae0	Global::call_str_finished_6	SoundAction	soundAction_HaltAndFinish	role name: link callback that SoundAction::start installs on its target; calls the action's slot 0x10 (halt, the slot Action::play_halt calls), then Action::finished
+004630e0	Global::call_str_finished_7	SndWaveAction	sndWaveAction_HaltAndFinish	role name: link callback that SndWaveAction::start installs on its target; calls the action's slot 0x10 (halt, the slot Action::play_halt calls), then Action::finished

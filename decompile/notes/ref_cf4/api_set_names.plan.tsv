@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+00466cb0	Global::uses_str_isUsingHotPoint_get_field_0x154_2	Global	win_ClipToScreen	cf4 win_ClipToScreen: the same API sequence (GetClientRect of the main window, ClientToScreen/ScreenToClient of both corners into the window, clip, screen rect)
+00466bf0	Global::uses_str_isUsingHotPoint_get_field_0x154	Global	rect_ClipBlit	cf4 rect_ClipBlit [likely]: called by win_ClipToScreen at the same place with (rect, src, dst)
+00469ca0	Global::uses_wrap_SetCapture	Global	win_DispatchMouse	cf4 win_DispatchMouse: the same test (app +0x98 and window +0x78) before MapWindowPoints/PostMessageA
+00469dc0	Global::str_OM_OMWindowChildClass_4	Global	win_ControlSubclassProc	cf4 win_ControlSubclassProc: GetParent, checks the parent is an OM++OMWindowChildClass window (GetWindowLongA 4), finds the control in its list, else CallWindowProcA
+0047c500	Global::uses_FUN_004305b0_5	Global	popupMenu_Track	cf4 popupMenu_Track: stores the menu as current (DAT_004d8a4c), ClientToScreen the point, TrackPopupMenu (align flag 2), then a 0x10-byte task
+0047d790	Global::wrap_IsWindowEnabled	Global	control_IsEnabled	cf4 control_IsEnabled: IsWindowEnabled(control +0x38)
+0047dc80	Global::uses_CreateMenu	Global	menuBar_Construct	cf4 menuBar_Construct: clears the fields, +0x18 = -1, CreateMenu into +0x20 and adds it to the menu-bar list
+0047f290	Global::uses_FreeResource_2	Global	res_Lock	cf4 res_Lock: state = 3, out = 0, then LockResource of the handle at +4

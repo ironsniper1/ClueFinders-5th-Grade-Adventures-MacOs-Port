@@ -1,0 +1,3 @@
+old	new	rule	evidence
+Class_004ca038	MapButton	B	round 1: 4th Grade RTTI: the only unused subclass of RPButton with 102 vtable slots (1 subclasses of RPButton there)
+Class_004ca95c	MapAction	B	round 1: 4th Grade RTTI: the only unused subclass of Action with 10 vtable slots (16 subclasses of Action there)

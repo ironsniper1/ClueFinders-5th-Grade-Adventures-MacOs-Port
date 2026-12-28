@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+00484b90	Global::part_of_SetPaletteEntries	Global	palette_DiffersFrom	cf4 palette_DiffersFrom: the same prototype (int, int) returning undefined4, unique among the remaining names in both games; compares palette entries 10..245 (high bytes of each component) and returns 1 when they differ
+004872d0	Global::uses_ftol_3	Global	math_RoundNearest	cf4 math_RoundNearest: the same prototype and body (floor and ceil of the double, __ftol each, picks the nearer)
+00494f10	Global::uses_strchr_8	Global	mpsc_SplitOperators	cf4 mpsc_SplitOperators [likely]: the same prototype (char *, int, char *, undefined *), unique in both games; the script compiler's splitter, called with operator tables such as "<>" and a per-piece callback
+004a436d	Global::uses_frnd_2	Global	_floor	CRT floor: math_RoundNearest calls it first and keeps the lower result, as cf4's math_RoundNearest calls rtl_floor first; the twin of _ceil (same body shape, uses __frnd)
+004a429e	Global::uses_frnd	Global	_ceil	CRT ceil: math_RoundNearest calls it second (cf4: rtl_ceil) and keeps the upper result

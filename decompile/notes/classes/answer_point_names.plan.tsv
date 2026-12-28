@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+00408fb0	Global::leaf_compute_2	Global	answer_GetHomePoint	role name: returns this + 0x12c, the address of the RAnswer structure's homeX / homeY pair (an OMPoint); sits between getGoHomeSound and the other RAnswer accessors
+004096b0	Global::calls_unnamed_read_globals_write_fields_2	Global	answer_SetHomePoint	role name: copies the point into homeX / homeY (+0x12c / +0x130 in the RAnswer structure) and moves the answer there with its vtable +0x5c (trSetXY); next to setGoHomeSound
+004096f0	Global::leaf_read_globals_write_fields_5	Global	answer_SetHotPoint	role name: copies the point into +0x160 / +0x164, which the RAnswer structure names hotPointX; next to setIsUsingHotPoint
+00408fd0	OMScriptableObject::calls_unnamed_read_globals_write_fields	OMScriptableObject	answer_GetHotPointOnScreen	role name: hotPointX / Y (+0x160 / +0x164) plus trGetX / trGetY, written to the output point; the grid code (play_addPermanentPiece, get_answerGridCellH) calls it

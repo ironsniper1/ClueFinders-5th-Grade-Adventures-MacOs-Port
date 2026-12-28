@@ -1,0 +1,12 @@
+address	expect	class	name	evidence
+00425560	RAnimation::uses_FUN_RCharacter_play_setAOCursor	RAnimation	anim_RefreshHover	cf4 anim_RefreshHover: callee 1 of 1 unnamed in RAnimation::RAnimation_3, where cf4's RAnimation::RAnimation_3 calls anim_RefreshHover; both bodies read and agree (Match-Cf4Handlers -AnyName)
+0046e800	OMMemCanvas::helper_str_OM_OMWindowChildClass	OMMemCanvas		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+0046f740	Global::uses_api_waveOutReset_waveOutUnprepareHeader	Global		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+004702e0	Global::uses_waveOutPause	Global		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+004709b0	OMWaveSound::uses_api_waveOutReset_waveOutUnprepareHeader_3	OMWaveSound		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+004710f0	Global::api_waveOutReset_waveOutUnprepareHeader_2	Global		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+00471200	Global::callback_of_FUN_00445cc0	Global		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+004778f0	Global::uses_str_help_me_3	Global		cf4 : ; both bodies read and agree (Match-Cf4Handlers -AnyName)
+00477930	Global::str_help_me	Global	rsc_BuildTypeTables	cf4 rsc_BuildTypeTables: the call made by rsc_BuildTypeTables_fwd (004778f0) with the entry count, as cf4's _fwd does; allocates the per-type tables (Match-Cf4Handlers proposed resModule_Construct from a shifted list, rejected)
+0046f540	Global::api_waveOutReset_waveOutUnprepareHeader	Global	wave_Close	cf4 wave_Close: same body (waveOutReset, unprepare the queued headers, waveOutClose, clear the handle); called by snd_ProbeDevice between the two snd_OpenDevice probes as in cf4
+00471ac0	Global::uses_api_waveOutReset_waveOutUnprepareHeader_4	Global	snd_OnBufferDone	cf4 snd_OnBufferDone: the call in snd_PumpTask's loop at cf4's position; for the finished slot removes each queued sound, sets +0x1c and calls its slot 0x2c, as in cf4

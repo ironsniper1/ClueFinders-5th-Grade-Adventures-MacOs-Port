@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+00410080	RGridContainer::str_attribute_2	RGridContainer	grid_StampPiece	role name: reads the answer's "attribute" as "%d %d %d %d %s" (width, height, anchor x / y, shape) and writes the non-'*' shape chars into the grid cell buffer (+0x15c, row width +0x16c) at (col, row); writes '*' when there is no valid attribute; play_addPermanentPiece calls it
+00410520	Global::str_attribute_3	Global	grid_PieceFits	role name: the same attribute parse; returns 1 only when the shape lies inside the grid (+0x16c x +0x170) and every non-'*' cell under it is blank'
+00410b90	RGridContainer::str_attribute_4	RGridContainer	grid_ClearPiece	role name: finds the answer's cell from answer_GetHotPointOnScreen and the cell size (+0x168 / +0x164), then writes blanks over the shape's cells; play_clearPermanentPieces calls it
+00410490	RGridContainer::get_field_0x15c_3	RGridContainer	grid_GetCells	role name: returns +0x15c, the grid cell buffer the three piece functions read and write; get_answerMatchString calls it

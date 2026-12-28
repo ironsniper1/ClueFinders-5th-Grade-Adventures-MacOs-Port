@@ -1,0 +1,13 @@
+kind	owner	at	type	votes	evidence
+global		g_dialog	OMTrinket	4	passed as this to a OMTrinket in uses_str_paused @ 004484c0; passed as this to a OMTrinket in uses_str_paused @ 004484c0; passed as this to a OMTrinket in uses_str_paused @ 004484c0; passed as this to a OMTrinket in uses_str_paused @ 004484c0
+global		g_obj_004c8d90	OMWindow	3	passed as this to a OMWindow in str_MVAdExit_smk @ 00447ec0; passed as this to a OMWindow in str_MVAdExit_smk @ 00447ec0; passed as this to a OMWindow in uses_str_OM_APP_ICON_SMALL @ 00448100
+global		g_obj_004ca914	Class_004ca914	2	stores a Class_004ca914 in str_playerName @ 00454910; stores a Class_004ca914 in str_playerName @ 00454910
+global		g_obj_004cb0e4	OMTask	2	stores a OMTask in uses_FUN_00445cc0 @ 004455c0; stores a OMTask in uses_FUN_0041f770_2 @ 00445ae0
+global		g_obj_004cb0e4_2	OMTask	1	stores a OMTask in uses_FUN_004305b0 @ 004458b0
+global		g_obj_004cb0e4_3	OMTask	1	stores a OMTask in uses_FUN_00445cc0_2 @ 00470d10
+global		g_obj_004cb0e4_5	OMTask	1	stores a OMTask in uses_str_RECEIVER_2 @ 00491660
+global		g_worldPort	OMScriptableObject	56	passed as this to a OMScriptableObject in ctor_or_dtor @ 004384c0; passed as this to a OMScriptableObject in ctor_or_dtor @ 004384c0; passed as this to a OMScriptableObject in ctor_or_dtor @ 004384c0; passed as this to a OMScriptableObject in ctor_or_dtor @ 004384c0; +52 more
+struct	RBackPack	0x1c4	OMAnimation	3	stores a OMAnimation in str_backpackAddItem @ 004273c0; stores a OMAnimation in uses_str_closed @ 00427630; stores a OMAnimation in str_backpackItemCount @ 00428bb0
+struct	RCharacter	0x1c0	OMSound	1	stores a OMSound in uses_set_field_0x18_FUN_0044ce70_3 @ 0042c7c0
+struct	RSndWave	0xd0	OMSound	1	stores a OMSound in uses_set_field_0x18_FUN_0044ce70 @ 0049cb10
+struct	SoundAction	0x2c	OMSound	1	stores a OMSound in start @ 00462b10

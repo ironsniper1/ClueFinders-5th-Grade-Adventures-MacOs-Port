@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+0041d980	Global::uses_FUN_0041e470	Global	effects_DissolveTick	role name: the task tick EffectsWindow::dissolve passes to startTransition; advances by elapsed ticks (+0x170) over the duration (+0x150)
+0041dc30	Global::uses_FUN_0041e470_2	Global	effects_IrisTick	cf4 effects_IrisTick; the task tick effects_StartIris passes to startTransition; moves the iris centre and radius by elapsed ticks
+0041e1d0	Global::uses_FUN_0041e470_3	Global	effects_WipeTick	cf4 effects_WipeTick; the task tick effects_StartWipe passes to startTransition
+0041e470	Global::uses_FUN_0041f830_2	Global	effects_EndTransition	role name: takes the task (+0x188) and clears it, resets the mode (+0x18c) and, if asked, fires the done link (+0x174) that startTransition stored
+0041e610	Global::uses_FUN_0041f4a0	Global	effects_GoToBlack	role name: the call RScenePort::play_goToBlack makes on the effects window; draws the whole canvas and leaves a 1x1 clip region
+0041d7a0	Global::uses_FUN_0041f830	Global	effects_Finish	cf4 effects_Finish [likely]: ends a running transition (task +0x188), clip back to the whole window, flag +0xec, then OMEventFlush; called by app_RunAndPlayExitMovie
+0041d770	Global::calls_unnamed_read_fields_14	Global	effects_OnShakeDone	role name: the finish hook EffectsWindow::shake passes to startTransition (startTransition calls +0x190 when the task is replaced)

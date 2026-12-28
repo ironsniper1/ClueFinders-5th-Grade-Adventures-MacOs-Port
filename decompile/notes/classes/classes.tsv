@@ -1,0 +1,172 @@
+vtable	name	size	sizeFrom	base	slots	ctors	secondary	baseEvidence
+004c8000	RAttributeContainer	368	operator_new	Class_004c8308	76	00406ba0,00406a40,00406900,00406c90		calls uses_FUN_004200c0_2 on the same object
+004c816c	Class_004c816c	0			5	00407d70,00407e20		
+004c8184	Class_004c8184	0			5	0040a540,0040a490		
+004c819c	Class_004c819c	0		OMMultiTrinket	71	004087b0,00408a70,00408510		calls uses_FUN_0041fed0 on the same object
+004c82f0	Class_004c82f0	0			5	00409e60		
+004c8308	Class_004c8308	0		OMMultiTrinket	76	0040a900,0040a810,0040a990		calls uses_FUN_0041fed0 on the same object
+004c8474	Class_004c8474	0			5	0040b960		
+004c848c	RDoubleGraphicTextAnswer	440	operator_new	Class_004c819c	71	0040c3e0,0040c270,0040c010		calls uses_FUN_0040a660 on the same object
+004c85e0	Class_004c85e0	0			5	0040ee80,0040edd0,0040ed90		
+004c85f8	RGraphicAnswer	376	operator_new	Class_004c819c	71	0040f060,0040efa0,0040f020		calls uses_FUN_0040a660 on the same object
+004c874c	Class_004c874c	0			5	0040f6f0		
+004c8764	RGridContainer	460	operator_new	Class_004c8308	76	0040f810,0040fd60,0040fb60		calls uses_FUN_0041ffc0 on the same object
+004c88d0	Class_004c88d0	0			5	00411d60		
+004c88e8	RGraphicTextAnswer	400	operator_new	Class_004c819c	71	004120c0,00412160,00411fb0		calls uses_FUN_004200c0 on the same object
+004c8a3c	Class_004c8a3c	0			5	004137e0,00413730,004136f0		
+004c8a54	Class_004c8a54	136	operator_new		1	004139f0,00413aa0		
+004c8a58	Class_004c8a58	36	operator_new		1	00414950,004148f0		
+004c8a5c	RPuzzle	228	operator_new	Class_004cb5b0	4	00414b50		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004c8a70	Class_004c8a70	0			5	00418850,00418900		
+004c8a88	RStackingContainer	364	operator_new	Class_004c8308	76	0041a820,0041a680,0041a8a0,0041a740		calls uses_FUN_004200c0_2 on the same object
+004c8bf4	Class_004c8bf4	0			5	0041b640		
+004c8c0c	RVerticalContainer	388	operator_new	Class_004c8308	76	0041b9c0,0041b7c0,0041ba90,0041b8b0		calls uses_FUN_004200c0_2 on the same object
+004c8d78	Class_004c8d78	0			5	0041d170		
+004c8d90	Class_004c8d90	0		Class_004cb61c	33	0041d720,0041d590		calls uses_str_OM_OMWindowChildClass_4 on the same object
+004c8e30	Class_004c8e30	0			5	0041f410		
+004c8e48	Class_004c8e48	0		Class_004cb5e8	8	0041e7d0,0041fa50		calls part_of_FUN_0041ea70 on the same object
+004c8e70	Class_004c8e70	24	operator_new		1	0041fd30,0041fd70,0041fcc0,0041fe90		
+004c8e74	OMMultiTrinket	300	operator_new	Class_004cb6b4	67	004200c0,0041ffc0,004204b0		calls uses_FUN_004245d0_2 on the same object
+004c8fb8	Class_004c8fb8	0			5	004240e0,00424030		
+004c8fd0	RAnimation	456	operator_new	OMAnimation	102	00425190,004250a0,00424fd0,00425050		calls uses_DeleteObject_4 on the same object
+004c91bc	Class_004c91bc	0			5	004265b0,00426660		
+004c91d4	Class_004c91d4	0			5	004266f0,0048f3c0,004267a0		
+004c9290	RBackPack	472	operator_new	OMMultiTrinket	67	00426fb0		calls uses_FUN_004245d0_9 on the same object
+004c93d4	Class_004c93d4	0			5	00429910		
+004c93ec	Class_004c93ec	0			5	0042ec60,0042ed10		
+004c9404	RCharacter	456	operator_new	OMMultiTrinket	67	0042a880,00429e00		calls uses_FUN_00420c90 on the same object
+004c9548	RDialog	320	operator_new	OMMultiTrinket	67	00430c60,00430a50		calls uses_FUN_00420c90 on the same object
+004c968c	Class_004c968c	0			5	004316e0		
+004c96a4	Class_004c96a4	12	operator_new	Class_004c96b4	3	00431a50,00431950		inlined base vtable store in call_DeleteMenu_str_CURSOR_9 (destructor: own vtable stored first, base last)
+004c96b4	Class_004c96b4	0			3	00431a50,00431ac0,004327f0		
+004c96c4	RDatasetBank	40	operator_new	Class_004cb5b0	4	00431d30,00431cc0		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004c96d8	Class_004c96d8	0			5	00433480		
+004c96f0	RGraph	260	operator_new	Class_004cb6b4	67	00433820,004335c0		calls uses_DeleteObject_3 on the same object
+004c9834	Class_004c9834	0			5	00434830		
+004c984c	RIWS2Map	464	operator_new	OMMultiTrinket	67	00434e20,00435080		calls uses_FUN_004245d0_9 on the same object
+004c9990	Class_004c9990	0			5	00436e80,00436f30		
+004c99a8	RHotSpot	216	operator_new	Class_004cb6b4	67	00437920,00437890,004379e0,004377a0		calls uses_FUN_004245d0_2 on the same object
+004c9aec	Class_004c9aec	0			5	00438050		
+004c9b04	Class_004c9b04	452	operator_new	OMAnimation	102	00438210,004382e0		calls uses_FUN_004197f0_3 on the same object
+004c9cf0	Class_004c9cf0	0			5	0043ebe0		
+004c9d08	Class_004c9d08	316	operator_new	OMMultiTrinket	67	004388e0,004384c0		calls uses_FUN_00420c90 on the same object
+004c9e4c	Class_004c9e4c	448	operator_new	OMAnimation	102	004391d0,00439100		calls uses_DeleteObject_4 on the same object
+004ca038	Class_004ca038	472	operator_new	RPButton	102	004393a0,00439460		inlined base vtable store in uses_DeleteObject_10 (destructor: own vtable stored first, base last)
+004ca224	RPButton	464	operator_new	OMAnimation	102	00498600,004986c0,00498770,00439460,00498810,0043f080		calls uses_FUN_004197f0_3 on the same object
+004ca410	Class_004ca410	0			5	0043ecb0,0043ec70,0043ed60		
+004ca428	RLapTrap	348	operator_new	OMMultiTrinket	67	00439b70,004396a0		calls uses_FUN_00420c90 on the same object
+004ca56c	Class_004ca56c	316	operator_new	OMMultiTrinket	67	0043f180,0043f220		calls uses_FUN_004245d0_9 on the same object
+004ca6b0	Class_004ca6b0	0			5	0043f9a0		
+004ca6c8	RResourcePort	20	operator_new	Class_004cb5b0	4	0043fdb0,00440000		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004ca6dc	RScenePort	20	operator_new	Class_004cb5b0	4	00443220,004434d0		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004ca6f0	RVMASimulator	300	operator_new	Class_004cb6b4	67	00446320,00446040		calls uses_DeleteObject_3 on the same object
+004ca834	Class_004ca834	0			5	00447cb0,00447c00		
+004ca8a8	Class_004ca8a8	20	operator_new		4	0044fed0,0044ffc0		
+004ca8bc	Class_004ca8bc	24	operator_new	Class_004ca8a8	4	004502e0,00450290,004501a0		calls call_DeleteMenu_str_CURSOR_17 on the same object
+004ca8d0	Class_004ca8d0	0			5	00456bc0		
+004ca8e8	Class_004ca8e8	24	operator_new	Class_004ca8a8	4	00450480,004505e0,00450590		calls uses_operator_new_110 on the same object
+004ca8fc	Class_004ca8fc	0			5	00456cc0		
+004ca914	Class_004ca914	1600	operator_new		1	004507b0,00450860		
+004ca918	Class_004ca918	0			5	00456dc0		
+004ca930	RWorldPort	20	operator_new	Class_004cb5b0	4	00453da0,00453e00		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004ca944	Class_004ca944	0			5	00456ec0		
+004ca95c	Class_004ca95c	36	operator_new	Class_004ca9a4	10	00457ac0,00457a20		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004ca98c	Class_004ca98c	0			5	00459220		
+004ca9a4	Class_004ca9a4	0		Class_004cb5b0	10	00457c70,00457ce0		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004ca9d4	Class_004ca9d4	0		Class_004ca9a4	13	004586e0,00458760		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004caa14	Class_004caa14	0			5	00459320		
+004caa2c	Class_004caa2c	56	operator_new	Class_004ca9a4	10	00459a70,00459b10		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004caa5c	Class_004caa5c	0			5	0045a5c0		
+004caa74	Class_004caa74	36	operator_new	Class_004ca9a4	10	0045a0e0,0045a080		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004caaa4	Class_004caaa4	0			5	0045a6c0		
+004caabc	Class_004caabc	48	operator_new	Class_004ca9a4	10	0045a980,0045a900		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004caaec	Class_004caaec	36	operator_new	Class_004ca9a4	10	0045ae60,0045ae00		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cab1c	Class_004cab1c	52	operator_new	Class_004ca9a4	10	0045b1f0,0045b270		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cab4c	Class_004cab4c	52	operator_new	Class_004ca9a4	10	0045b930,0045ba00		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cab7c	Class_004cab7c	36	operator_new	Class_004ca9a4	10	0045bfb0,0045c060		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cabac	Class_004cabac	44	operator_new	Class_004ca9a4	10	0045c210,0045c2d0		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cabdc	Class_004cabdc	40	operator_new	Class_004ca9a4	10	0045c630,0045c570		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cac0c	Class_004cac0c	48	operator_new	Class_004ca9a4	10	0045c960,0045c9e0		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cac3c	Class_004cac3c	44	operator_new	Class_004ca9a4	10	0045cfa0,0045cf30		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cac6c	Class_004cac6c	48	operator_new	Class_004ca9a4	10	0045d530,0045d5a0		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cac9c	Class_004cac9c	0			5	0045e290		
+004cacb4	Class_004cacb4	52	operator_new	Class_004ca9a4	10	0045dc00,0045db90		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cace4	Class_004cace4	0			5	0045e390		
+004cacfc	Class_004cacfc	32	operator_new	Class_004ca9a4	10	0045e510,0045e4b0		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cad2c	Class_004cad2c	36	operator_new	Class_004ca9a4	10	0045e790,0045e730		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cad5c	Class_004cad5c	0			5	0045eba0		
+004cad74	Class_004cad74	64	operator_new	Class_004ca9a4	10	0045eeb0,0045ede0		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cada4	Class_004cada4	0			5	00460320		
+004cadbc	Class_004cadbc	64	operator_new	Class_004ca9a4	10	0045f560,0045f490		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cadec	Class_004cadec	0			5	00460420		
+004cae04	Class_004cae04	84	operator_new	Class_004ca9a4	10	0045fb40,0045fc40		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cae34	Class_004cae34	0			5	00460520		
+004cae4c	Class_004cae4c	68	operator_new	Class_004ca9a4	10	004606f0,00460640		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cae7c	Class_004cae7c	0			5	00460c80		
+004cae94	RCompositeAction	100	operator_new	Class_004ca9d4	13	00460da0,00460e00		calls uses_FUN_00457c70_2 on the same object
+004caed4	RQueue	108	operator_new	Class_004ca9d4	13	004612b0,00461350		calls uses_FUN_00457c70_2 on the same object
+004caf14	Class_004caf14	0			5	00461960		
+004caf2c	RRandomAction	136	operator_new	Class_004ca9d4	13	00461b50,00461ad0		calls uses_FUN_00458ab0 on the same object
+004caf6c	Class_004caf6c	0			5	00462480		
+004caf84	Class_004caf84	52	operator_new	Class_004ca9a4	10	00462780,00462700		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cafb4	Class_004cafb4	0			5	00462c90		
+004cafcc	Class_004cafcc	44	operator_new	Class_004ca9a4	10	00462db0,00462e70		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004caffc	Class_004caffc	0			5	00463300		
+004cb014	Class_004cb014	68	operator_new	Class_004ca9a4	10	00463550,004634b0		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cb044	Class_004cb044	68	operator_new	Class_004ca9a4	10	00463cf0,00463d90		calls call_FUN_00442ed0_get_field_0x34_2 on the same object
+004cb074	Class_004cb074	0			11	004651c0,004653a0		
+004cb0a0	Class_004cb0a0	0			17	00467a60,00467580		
+004cb0e4	Class_004cb0e4	16	operator_new		1	0046a630,0046a660		
+004cb288	Class_004cb288	232	operator_new		15	0046aab0,0046af90		
+004cb2d0	Class_004cb2d0	152	operator_new	Class_004cb074	11	0046e300,0046e0b0		calls api_DeleteObject on the same object
+004cb2fc	Class_004cb2fc	0			16	00471d50,0046f440,0046ea60		
+004cb33c	Class_004cb33c	0		Class_004cb2fc	16	0046f440		inlined base vtable store in uses_FUN_timeGetTime_6 (pure virtual slots the other fills in)
+004cb37c	Class_004cb37c	88	operator_new	Class_004cb390	5	00473660,00473870,004739d0		inlined base vtable store in uses_wrap_FreeLibrary_2 (pure virtual slots the other fills in)
+004cb390	Class_004cb390	0			5	00474300,0047fc70,00480750,0047fc40,00476790,004739d0		
+004cb3a4	Class_004cb3a4	0			5	004753c0		
+004cb3b8	Class_004cb3b8	60	operator_new	Class_004cb390	5	004766f0,00476790,00476570		inlined base vtable store in uses_wrap_FreeLibrary_5 (pure virtual slots the other fills in)
+004cb3cc	Class_004cb3cc	0			4	00477470,00477280		
+004cb3dc	Class_004cb3dc	16	operator_new	Class_004cb3cc	4	00477fd0,00477f10,00477f40,00477f70,00477fa0		calls helper_str_help_me on the same object
+004cb3ec	Class_004cb3ec	20	operator_new	Class_004cb3cc	4	00478080,00478120,00478170,004781c0,004780e0		calls helper_str_help_me on the same object
+004cb3fc	Class_004cb3fc	0			5	00478d80		
+004cb410	Class_004cb410	172	operator_new	Class_004cb074	11	00479050,00478f60		calls api_DeleteObject on the same object
+004cb43c	Class_004cb43c	16	operator_new		7	00479f60,00479f30,00479e20		
+004cb458	Class_004cb458	20	operator_new	Class_004cb484	11	0047a230,0047a190		inlined base vtable store in call_DeleteMenu_str_CURSOR_22 (pure virtual slots the other fills in)
+004cb484	Class_004cb484	0			11	0047a430,0047a230,0047a510,0047ad80		
+004cb4b0	Class_004cb4b0	48	operator_new	Class_004cb484	11	0047a460,0047a510,0047a4e0		inlined base vtable store in uses_SelectObject (pure virtual slots the other fills in)
+004cb4dc	Class_004cb4dc	0		Class_004cb484	11	0047ad80		inlined base vtable store in uses_RemoveFontResourceA (pure virtual slots the other fills in)
+004cb508	Class_004cb508	0			5	0047d0d0		
+004cb51c	Class_004cb51c	0			21	0047d2b0,0047d4c0		
+004cb570	Class_004cb570	64	operator_new	Class_004cb390	5	004806c0,00480750,00480570		inlined base vtable store in uses_FreeResource_3 (pure virtual slots the other fills in)
+004cb584	Class_004cb584	52	operator_new		1	00480dc0,00480c60,00480d70,00480be0		
+004cb588	Class_004cb588	0		Class_004cb59c	5	00482130,004839c0,004820a0		inlined base vtable store in uses_DeleteMenu_str_CURSOR_75 (pure virtual slots the other fills in)
+004cb59c	Class_004cb59c	0			5	00483d50,00483900,00482130,004837b0,00483650,004837f0,004839c0,00483880,00483930,00483700,004820a0		
+004cb5b0	Class_004cb5b0	0			4	00483540		
+004cb5c0	Class_004cb5c0	0		Class_004cb59c	5	004837b0,00483650,00483700		inlined base vtable store in uses_DeleteMenu_str_CURSOR_77 (pure virtual slots the other fills in)
+004cb5d4	Class_004cb5d4	0		Class_004cb59c	5	004837f0,00483880,00483930		inlined base vtable store in helper_RScenePort_registerScriptMembers_RVerticalContain_2 (pure virtual slots the other fills in)
+004cb5e8	Class_004cb5e8	60	operator_new		8	00483f40,00483f00		
+004cb608	Class_004cb608	0			5	004841d0,004879e0		
+004cb61c	Class_004cb61c	0		Class_004cb608	33	00484840,004841d0		inlined base vtable store in uses_str_OM_OMWindowChildClass_3 (destructor: own vtable stored first, base last)
+004cb6a0	Class_004cb6a0	0			5	00487ac0,00487a40		
+004cb6b4	Class_004cb6b4	0		Class_004cb5b0	67	00486570,00486910,004862c0		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004cb7c0	Class_004cb7c0	0			5	0048f440		
+004cb7d4	OMAnimation	440	operator_new	Class_004cb6b4	102	00489380,00488df0,00488fc0		calls uses_DeleteObject_3 on the same object
+004cb970	Class_004cb970	0			5	00495320		
+004cb984	Class_004cb984	0			5	00495270		
+004cb9a8	RText	264	operator_new	Class_004cb6b4	67	004969d0,00496a80,00496b60,004968f0		calls uses_FUN_004245d0 on the same object
+004cbab4	Class_004cbab4	0			5	00497f80,00497fb0,00498030		
+004cbac8	Class_004cbac8	0			5	00498e40		
+004cbadc	RSmackerMovie	380	operator_new	Class_004cb6b4	67	004996b0,00499450		calls uses_DeleteObject_3 on the same object
+004cbbe8	Class_004cbbe8	0			5	0049ae90,0049ae10		
+004cbbfc	Class_004cbbfc	0			5	0049b8b0		
+004cbc10	RKbdInp	28	operator_new	Class_004cb5b0	4	0049b170,0049b0d0		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004cbc20	Class_004cbc20	0			5	0049bc60		
+004cbc34	RPreData	60	operator_new	Class_004cb5b0	4	0049bb10,0049bb90		calls helper_FUN_00442ed0_get_field_0x34 on the same object
+004cbc44	RSndWave	392	operator_new	Class_004cb6b4	67	0049c2f0,0049c0b0		calls uses_DeleteObject_3 on the same object
+004cbd50	Class_004cbd50	0			5	0049cff0,0049cf70		
+004cbd70	RSelList	2024	operator_new	Class_004cb6b4	67	0049d290,0049d500		calls uses_FUN_004245d0 on the same object
+004cbe7c	Class_004cbe7c	0			5	0049f660,0049f6e0		
+004cbe90	Class_004cbe90	0		Class_004cbeac	7	0049fbf0,0049fb50		inlined base vtable store in uses_DestroyCursor_2 (pure virtual slots the other fills in)
+004cbeac	Class_004cbeac	0			69	0049fbf0,0049fb50		
+004cbfc0	Class_004cbfc0	0			12	0049ffd0		
+004cbff0	Class_004cbff0	236	operator_new	Class_004cbe90	71	004a0070,004a0110,004a0240	+0xd0:004cbfd4	calls uses_wrap_LoadCursorA on the same object

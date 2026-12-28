@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+00414c70	RPuzzle::uses_FUN_00414ca0	RPuzzle	scalar_deleting_destructor	override: slot 0 of RPuzzle, where the base OMScriptableObject has scalar_deleting_destructor
+00457cb0	Action::part_of_FUN_00457cb0	Action	scalar_deleting_destructor	override: slot 0 of Action, where the base OMScriptableObject has scalar_deleting_destructor

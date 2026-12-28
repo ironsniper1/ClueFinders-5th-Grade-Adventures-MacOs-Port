@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+00415aa0	Global::uses_FUN_004095c0_2	Global	answer_ClearLinks	cf4 answer_ClearLinks: the same body (answer_SetDropLink 0, free the field at +0xb0 (cf4 +0xa4), answer_SetLink114 0); puzzle_RemoveAndDeleteAnswer uses it as in cf4
+0040af00	Global::call_FUN_0040af70	Global	answer_Disable_cb	cf4 answer_Disable_cb: list callback calling the answer's slot 0x10c; RContainer::disableAnswers uses it, as cf4's RContainer::DisableAnswers does
+0040b8c0	Global::call_FUN_0040af70_3	Global	answer_Enable_cb	cf4 answer_Enable_cb: list callback calling the answer's slot 0x118 (the partner of answer_Disable_cb in the container code)
+0040b3d0	Global::uses_FUN_0040af70_3	Global	trinket_OffsetBy_cb	cf4 trinket_OffsetBy_cb: list callback calling slot 0xcc (OffsetBy) with the offset; the container's trOffset uses it, as in cf4
+00415f70	Global::uses_str_answerRemoved	Global	container_RemoveAnswer_cb	cf4 container_RemoveAnswer_cb: list callback removing the answer from each container (RContainer::removeAnswer)
+0040b180	Global::call_FUN_0040af70_2	Global	container_AnswerRefIs	role name: list test sobRef_Get(ref) == answer; RContainer::removeAnswer, placeAnswer and get_answerGridCellH/V use it

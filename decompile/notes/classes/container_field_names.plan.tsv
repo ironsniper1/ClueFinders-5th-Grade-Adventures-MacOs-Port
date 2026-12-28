@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+0040b390	Global::set_field_0x12c	Global	container_SetLockCorrectAnswers	role name: container_CopyPuzzleOptions calls it with the puzzle's lockCorrectAnswers; stores +0x12c
+0040b3b0	Global::set_field_0x130	Global	container_SetRejectIncorrectAnswers	role name: container_CopyPuzzleOptions calls it with the puzzle's rejectIncorrectAnswers; stores +0x130
+0040b1b0	Global::get_field_0x12c	Global	container_GetLockCorrectAnswers	role name [likely]: returns +0x12c, the field container_SetLockCorrectAnswers stores; in the same RContainer accessor block
+0040b1f0	Global::get_field_0x130	Global	container_GetRejectIncorrectAnswers	role name [likely]: returns +0x130, the field container_SetRejectIncorrectAnswers stores
+0040b1d0	Global::get_field_0x154_2	Global	container_IsEnabled	role name: returns +0x154, the RContainer field enabled that disableAnswers clears; acceptsAnswer refuses answers when it is 0
+0040ad00	Global::str_answerPlaced_2	Global	container_AddAnswer	role name: resolves the answer handle (YHeap::getSob), adds a new ref to the answer list at +0x134 (at the front, or in order when +0x150 is set) and sends the container its "answerPlaced" event; the add paths of the container code call it
+0040bf40	Global::leaf_read_globals_write_fields_7	Global	sobHandle_Copy	role name: copies a 4-byte script-object handle (the by-value handle argument built before YHeap::getSob in sobRef_Get and many others; 132 calls)
+0043efa0	OMTrinket::get_field_0x10c	OMTrinket	trinket_GetWindowField80	role name: returns this->field_0x28 (the window) field +0x10c; RLapTrap and RSmackerMovie::startCollecting use the result as an object pointer

@@ -1,0 +1,39 @@
+address	expect	class	name	evidence
+0042d5b0	Global::call_DeleteMenu_str_CURSOR_7	Global	char_SetSpeechStartLink	cf4 char_SetSpeechStartLink: replaces a global OMLink (DAT_004d4b14) that char_Speak invokes with the speech id; rsc_Init installs it where cf4's rsc_Init calls char_SetSpeechStartLink
+0042d610	Global::call_DeleteMenu_str_CURSOR_8	Global	char_SetSpeechStartLink2	cf4 char_SetSpeechStartLink2: the second global OMLink (DAT_004d4b18), installed next in rsc_Init as in cf4
+0042d590	Global::leaf_read_globals_23	Global	char_GetSpeechStartLink	role name: returns DAT_004d4b14, the link char_SetSpeechStartLink sets
+0042d5f0	Global::leaf_read_globals_24	Global	char_GetSpeechStartLink2	role name: returns DAT_004d4b18, the link char_SetSpeechStartLink2 sets (cf4's matching getter FUN_00420286 has no name)
+0044c500	Global::uses_FUN_00442c10_4	Global	rsc_RemoveCueId	cf4 rsc_RemoveCueId: removes the id from the cue-id list (DAT_004d6be4); rsc_Init links it into char_SetSpeechStartLink as cf4's does
+0044c640	Global::YExtend	Global	rsc_AddCueId	cf4 rsc_AddCueId: adds the id to the cue-id list if it is not there; rsc_Init links it into char_SetSpeechStartLink2 as cf4's does. Correction: the fuzzy engine match YExtend (168/206 instructions) was wrong
+0044c190	Global::uses_FUN_00442c10_2	Global	rsc_LoadCueWave	cf4 rsc_LoadCueWave: loads WAVE id, kept loaded if the id is in the cue-id list; rsc_Init stores it in the global right after the ASEQ one, as cf4 stores rsc_LoadCueWave after rsc_LoadASEQ
+0044c350	Global::uses_FUN_00442c10_3	Global	rsc_LoadCueWave2	role name: the same body as rsc_LoadCueWave; rsc_Init stores it in a second global (DAT_004da054)
+00439500	Global::call_DeleteMenu_str_CURSOR_12	RLapTrap	laptrap_SetGlobalLink_4d58d8	role name, in the form of laptrap_SetGlobalLink_4d58c0: replaces the global OMLink DAT_004d58d8; the RLapTrap constructor sets it and the destructor clears it; RLapTrap::mouseDown invokes it
+004394e0	Global::leaf_read_globals_29	RLapTrap	laptrap_GetGlobalLink_4d58d8	role name: returns DAT_004d58d8 (laptrap_SetGlobalLink_4d58d8)
+0043e0a0	Global::leaf_read_globals_30	RLapTrap	laptrap_GetGlobalLink_4d58c0	role name: returns DAT_004d58c0 (laptrap_SetGlobalLink_4d58c0)
+0043e0e0	Global::leaf_read_globals_32	RLapTrap	laptrap_GetPartCursor	role name: returns DAT_004d4ca0, the global laptrap_SetPartCursor sets
+004162f0	Global::calls_unnamed_read_globals_write_fields_3	Global	puzzle_SetFontByName	cf4 puzzle_SetFontByName: the third of the puzzle font setters, directly before puzzle_SetFontById and puzzle_SetFontTT, with the same shape (release the old font at +0x2c, load through a hook, store font and size at +0xe0)
+00415cd0	Global::leaf_set_globals_9	Global	puzzle_SetFontReleaseHook	role name: sets DAT_004d4934, which all three puzzle_SetFont* call on the old font
+00415c10	Global::leaf_read_globals_7	Global	puzzle_GetFontReleaseHook	role name: returns DAT_004d4934
+00415cf0	Global::leaf_set_globals_10	Global	puzzle_SetFontByNameHook	role name: sets DAT_004d4928, the loader puzzle_SetFontByName calls
+00415c30	Global::leaf_read_globals_8	Global	puzzle_GetFontByNameHook	role name: returns DAT_004d4928
+00415d10	Global::leaf_set_globals_11	Global	puzzle_SetFontByIdHook	role name: sets DAT_004d492c, the loader puzzle_SetFontById calls
+00415c50	Global::leaf_read_globals_9	Global	puzzle_GetFontByIdHook	role name: returns DAT_004d492c
+00415d30	Global::leaf_set_globals_12	Global	puzzle_SetFontTTHook	role name: sets DAT_004d4930, the loader puzzle_SetFontTT calls
+00415cb0	Global::leaf_read_globals_10	Global	puzzle_GetFontTTHook	role name: returns DAT_004d4930
+0042d440	Global::leaf_set_globals_29	Global	char_SetFlag_4cfae8	role name, in the form of cf4 char_SetFlag_4b2fa0: sets DAT_004cfae8, the flag RCharacter::animDone, playSpeechUsingAnim and play_stop test (cf4's flag is tested in char_OnAnimFinished, char_Speak and play_stop)
+0042c030	Global::leaf_read_globals_17	Global	char_GetFlag_4cfae8	role name: returns DAT_004cfae8
+004356e0	Global::leaf_set_globals_35	Global	iws2map_SetDefaultCursor	role name: sets DAT_004d4c64, which RIWS2Map::RIWS2Map copies into both cursor fields (+0xcc and the second one)
+004352f0	Global::leaf_read_globals_27	Global	iws2map_GetDefaultCursor	role name: returns DAT_004d4c64
+00443ad0	Global::leaf_read_globals_39	Global	scene_IsMusicEnabled	role name: returns DAT_004d02d0, the flag scene_EnableMusic sets and scene_StartMusic / get_isBackgroundMusicEnabled read
+00448d20	Global::leaf_read_globals_41	Global	font_GetNfntLoader	role name: returns DAT_004d6ba0 (font_SetNfntLoader)
+0041e5d0	Global::leaf_read_globals_12	Global	aoBackground_GetPaletteLoader	role name: returns DAT_004d4988 (aoBackground_SetPaletteLoader)
+004083c0	Global::leaf_set_globals	Global	answer_StaticInitDefaultAOCursor	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f38 into the global answer_SetDefaultAOCursor sets
+00408400	Global::leaf_set_globals_2	Global	answer_StaticInitDefaultCursorBC	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f3c into the global answer_SetDefaultCursorBC sets
+00424f70	Global::leaf_set_globals_16	Global	anim_StaticInitDefaultAOCursor	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f38 into the global anim_SetDefaultAOCursor sets
+00424fb0	Global::leaf_set_globals_17	Global	anim_StaticInitDefaultCursorBC	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f3c into the global anim_SetDefaultCursorBC sets
+00429c90	Global::leaf_set_globals_24	Global	char_StaticInitPartCursor2	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f38 into the global char_SetPartCursor2 sets
+00429cd0	Global::leaf_set_globals_25	Global	char_StaticInitPartCursor1	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f3c into the global char_SetPartCursor1 sets
+00434d10	Global::leaf_set_globals_34	Global	iws2map_StaticInitDefaultCursor	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f38 into the global iws2map_SetDefaultCursor sets
+00438190	Global::leaf_set_globals_37	Global	laptrap_StaticInitPartCursor	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f38 into the global laptrap_SetPartCursor sets
+004985d0	Global::leaf_set_globals_58	Global	pbutton_StaticInitCursor1	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f38 into DAT_004d9228, which the RPButton constructors copy into the button
+004985f0	Global::leaf_set_globals_59	Global	pbutton_StaticInitCursor2	role name: static initializer (its init stub is in the C runtime initializer table at file offset 0xce108-0xce354), copies the default cursor DAT_004d8f3c into DAT_004d9240, which the RPButton constructors copy into the button

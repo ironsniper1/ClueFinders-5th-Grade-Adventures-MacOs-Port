@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+00456aa0	Global::uses_get_field_0x4	Global	save_WriteGlobalSetting	cf4 save_WriteGlobalSetting: the same body (if the property is set: save_WriteLine(name), its slot-8 value to text, save_WriteLine(value))
+00427eb0	Global::str_itemDropped	RBackPack	backpack_OnObjectDropped	cf4 backpack_OnObjectDropped [likely]: stores the dropped slot index (+0x1d4; cf4 +0xf0), asks that slot's item for its bounds (slots 0x60/0x44) and passes 'itemDropped'
+00456a70	Global::uses_get_field_0x8_5	Global	save_RemoveGlobalProperty_cb	role name: sobRemoveProperty(world port, property name); the same body as cf4's save_WriteProperty_cb (whose cf4 name does not fit the body)
+00456930	Global::uses_get_field_0xc_3	Global	save_AddGlobalProperty_cb	role name: sobAddDataProperty(world port, name, setter +0x10, getter +0xc) for one global property; the add partner of save_RemoveGlobalProperty_cb
+0044e140	Global::helper_str_ResumeSound	Global	sfx_EntryEquals	role name: list predicate *entry == value; the ResumeSound/PauseSound command callbacks use it to find their sound record

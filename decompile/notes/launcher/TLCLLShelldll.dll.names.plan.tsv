@@ -1,0 +1,215 @@
+address	class	name	evidence
+10001930	RQueue	registerScriptMembers	registers isInterruptible, halt, pause, resume, start, finished; start.mps uses 5 of its 6 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -27424 bytes)
+10001a20	RQueue	get_isInterruptible	getter of property isInterruptible registered by 10001930; start.mps uses 5 of its 6 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -27424 bytes)
+10002480	RQueue	play_halt	method halt registered by 10001930; start.mps uses 5 of its 6 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -27424 bytes)
+10002440	RQueue	play_pause	method pause registered by 10001930; start.mps uses 5 of its 6 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -27424 bytes)
+10002450	RQueue	play_resume	method resume registered by 10001930; start.mps uses 5 of its 6 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -27424 bytes)
+10002460	RQueue	play_start	method start registered by 10001930; start.mps uses 5 of its 6 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -27424 bytes)
+100021d0	RQueue	registerScriptMembers	registers actionCount, isActive, add; start.mps uses 3 of its 3 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -25216 bytes)
+10002270	RQueue	get_actionCount	getter of property actionCount registered by 100021d0; start.mps uses 3 of its 3 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -25216 bytes)
+10002290	RQueue	get_isActive	getter of property isActive registered by 100021d0; start.mps uses 3 of its 3 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -25216 bytes)
+10001f90	RQueue	play_add	method add registered by 100021d0; start.mps uses 3 of its 3 members on RQueue objects and 0 on OMMultiTrinket (the nearest factory, -25216 bytes)
+10008830	RCharacter	registerScriptMembers	registers height, isCorralled, tracking, userData, width, x, y, addTrinket, place, offset, removeTrinkets, endTracking, startTracking; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+1000dc30	RCharacter	get_height	getter of property height registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008d50	RCharacter	set_isCorralled	setter of property isCorralled registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008ad0	RCharacter	get_isCorralled	getter of property isCorralled registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008d70	RCharacter	set_tracking	setter of property tracking registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008af0	RCharacter	get_tracking	getter of property tracking registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008dd0	RCharacter	set_userData	setter of property userData registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008b10	RCharacter	get_userData	getter of property userData registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008b40	RCharacter	get_width	getter of property width registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008d90	RCharacter	set_x	setter of property x registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008b70	RCharacter	get_x	getter of property x registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008db0	RCharacter	set_y	setter of property y registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008b90	RCharacter	get_y	getter of property y registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+100084c0	RCharacter	play_addTrinket	method addTrinket registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008c00	RCharacter	play_place	method place registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008bb0	RCharacter	play_offset	method offset registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+10008c30	RCharacter	play_removeTrinkets	method removeTrinkets registered by 10008830; start.mps uses 5 of its 13 members on RCharacter objects and 3 on OMMultiTrinket (the nearest factory, +992 bytes)
+1000d610	RAnimation	registerScriptMembers	registers frameCount, frameNotification, framerate, height, repeatCount, soundSync, tracking, userData, width, addSequence, attachSound, paint, pause, play, replaceColor, replacePaletteEntry, resume, setAOCursor, suspend, forceDrop, endTracking, frameNotify, startTracking; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dbd0	RAnimation	get_frameCount	getter of property frameCount registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000deb0	RAnimation	set_frameNotification	setter of property frameNotification registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dbf0	RAnimation	get_frameNotification	getter of property frameNotification registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000ded0	RAnimation	set_framerate	setter of property framerate registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dc10	RAnimation	get_framerate	getter of property framerate registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000def0	RAnimation	set_repeatCount	setter of property repeatCount registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dc60	RAnimation	get_repeatCount	getter of property repeatCount registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000df20	RAnimation	set_soundSync	setter of property soundSync registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dc80	RAnimation	get_soundSync	getter of property soundSync registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000df40	RAnimation	set_tracking	setter of property tracking registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dca0	RAnimation	get_tracking	getter of property tracking registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000df60	RAnimation	set_userData	setter of property userData registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dcc0	RAnimation	get_userData	getter of property userData registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000d9e0	RAnimation	play_addSequence	method addSequence registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000db90	RAnimation	play_attachSound	method attachSound registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dcf0	RAnimation	play_paint	method paint registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000e060	RAnimation	play_pause	method pause registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000e050	RAnimation	play_play	method play registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000dda0	RAnimation	play_replaceColor	method replaceColor registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000de20	RAnimation	play_replacePaletteEntry	method replacePaletteEntry registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000e080	RAnimation	play_resume	method resume registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000de70	RAnimation	play_setAOCursor	method setAOCursor registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000e070	RAnimation	play_suspend	method suspend registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000d290	RAnimation	play_forceDrop	method forceDrop registered by 1000d610; nearest factory: RAnimation at 1000d490 (+384 bytes); start.mps uses 10 of its 23 members on RAnimation objects
+1000ec30	RBinkMovie	registerScriptMembers	registers frames, height, width, summary, summaryText, collecting, collectingMode, , start, stop, release, addSignals, removeSignals, ????, ??; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000ff00	RBinkMovie	get_frames	getter of property frames registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000ff30	RBinkMovie	get_height	getter of property height registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000ff90	RBinkMovie	get_width	getter of property width registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000eee0	RBinkMovie	get_summary	getter of property summary registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000ef50	RBinkMovie	get_summaryText	getter of property summaryText registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000f130	RBinkMovie	set_collecting	setter of property collecting registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000feb0	RBinkMovie	get_collecting	getter of property collecting registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000ffe0	RBinkMovie	set_collectingMode	setter of property collectingMode registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000ffc0	RBinkMovie	get_collectingMode	getter of property collectingMode registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000f1b0	RBinkMovie	play_start	method start registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000f470	RBinkMovie	play_stop	method stop registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000e7c0	RBinkMovie	play_release	method release registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000f160	RBinkMovie	play_addSignals	method addSignals registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+1000f0e0	RBinkMovie	play_removeSignals	method removeSignals registered by 1000ec30; nearest factory: RBinkMovie at 1000eb70 (+192 bytes); start.mps uses 2 of them on RCharacter, 1 on RBinkMovie
+10015c80	RCharacter	registerScriptMembers	registers animateSettled, animateSettledDirSpeech, enabled, loadFidgetsInBkgd, loadSpeechAnimsInBkgd, registerAnimsToSettle, registerFidgetsToSettle, registerSpeechToSettle, registerSettleToSettle, settlePoseID, visible, hoverEnabled, speechInfo, addFidget, addFidgetGroup, addSpeechAnim, pause, playAnim, playSpeech, removeFidgetGroup, resume, setAOCursor, setSpeechAnims, stop, finished; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016880	RCharacter	set_animateSettled	setter of property animateSettled registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100168a0	RCharacter	set_animateSettledDirSpeech	setter of property animateSettledDirSpeech registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016580	RCharacter	get_animateSettledDirSpeech	getter of property animateSettledDirSpeech registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016900	RCharacter	set_enabled	setter of property enabled registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100165a0	RCharacter	get_enabled	getter of property enabled registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016930	RCharacter	set_loadFidgetsInBkgd	setter of property loadFidgetsInBkgd registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100165c0	RCharacter	get_loadFidgetsInBkgd	getter of property loadFidgetsInBkgd registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016950	RCharacter	set_loadSpeechAnimsInBkgd	setter of property loadSpeechAnimsInBkgd registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100165e0	RCharacter	get_loadSpeechAnimsInBkgd	getter of property loadSpeechAnimsInBkgd registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016970	RCharacter	set_registerAnimsToSettle	setter of property registerAnimsToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10021050	RCharacter	get_registerAnimsToSettle	getter of property registerAnimsToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016990	RCharacter	set_registerFidgetsToSettle	setter of property registerFidgetsToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016600	RCharacter	get_registerFidgetsToSettle	getter of property registerFidgetsToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100169b0	RCharacter	set_registerSpeechToSettle	setter of property registerSpeechToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016620	RCharacter	get_registerSpeechToSettle	getter of property registerSpeechToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100169d0	RCharacter	set_registerSettleToSettle	setter of property registerSettleToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016640	RCharacter	get_registerSettleToSettle	getter of property registerSettleToSettle registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100169f0	RCharacter	set_settlePoseID	setter of property settlePoseID registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016660	RCharacter	get_settlePoseID	getter of property settlePoseID registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016d00	RCharacter	set_visible	setter of property visible registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016680	RCharacter	get_visible	getter of property visible registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100174b0	RCharacter	set_hoverEnabled	setter of property hoverEnabled registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10017540	RCharacter	get_hoverEnabled	getter of property hoverEnabled registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10017560	RCharacter	set_speechInfo	setter of property speechInfo registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100176a0	RCharacter	get_speechInfo	getter of property speechInfo registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016160	RCharacter	play_addFidget	method addFidget registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100164c0	RCharacter	play_addFidgetGroup	method addFidgetGroup registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016560	RCharacter	play_addSpeechAnim	method addSpeechAnim registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100141b0	RCharacter	play_pause	method pause registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100166a0	RCharacter	play_playAnim	method playAnim registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016780	RCharacter	play_playSpeech	method playSpeech registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016860	RCharacter	play_removeFidgetGroup	method removeFidgetGroup registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10015580	RCharacter	play_resume	method resume registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+100168c0	RCharacter	play_setAOCursor	method setAOCursor registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10016b10	RCharacter	play_setSpeechAnims	method setSpeechAnims registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10017120	RCharacter	play_stop	method stop registered by 10015c80; nearest factory: RCharacter at 10015a90 (+496 bytes); start.mps uses 10 of its 25 members on RCharacter objects
+10018760	RQueue	registerScriptMembers	registers actionCount, isActive, add; start.mps uses 3 of its 3 members on RQueue objects and 1 on RCompositeAction (the nearest factory, +224 bytes)
+10019130	RHotSpot	registerScriptMembers	registers hit, z; nearest factory: RHotSpot at 10018d10 (+1056 bytes); start.mps uses 2 of its 2 members on RHotSpot objects
+10019270	RHotSpot	set_z	setter of property z registered by 10019130; nearest factory: RHotSpot at 10018d10 (+1056 bytes); start.mps uses 2 of its 2 members on RHotSpot objects
+10019dd0	RPButton	registerScriptMembers	registers , , setAOCursor, enabled, clickSoundID, playDelay, userData; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+10019f90	RPButton	play_setAOCursor	method setAOCursor registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a850	RPButton	set_enabled	setter of property enabled registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a830	RPButton	get_enabled	getter of property enabled registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a8d0	RPButton	set_clickSoundID	setter of property clickSoundID registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a890	RPButton	get_clickSoundID	getter of property clickSoundID registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a920	RPButton	set_playDelay	setter of property playDelay registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a900	RPButton	get_playDelay	getter of property playDelay registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a590	RPButton	set_userData	setter of property userData registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001a560	RPButton	get_userData	getter of property userData registered by 10019dd0; nearest factory: RPButton at 10019b70 (+608 bytes); start.mps uses 2 of them on RHotSpot, 2 on RPButton
+1001b1c0	RQueue	registerScriptMembers	registers repeatCount, clear; nearest factory: RQueue at 1001b040 (+384 bytes); start.mps uses 2 of its 2 members on RQueue objects
+1001b280	RQueue	set_repeatCount	setter of property repeatCount registered by 1001b1c0; nearest factory: RQueue at 1001b040 (+384 bytes); start.mps uses 2 of its 2 members on RQueue objects
+1001b260	RQueue	get_repeatCount	getter of property repeatCount registered by 1001b1c0; nearest factory: RQueue at 1001b040 (+384 bytes); start.mps uses 2 of its 2 members on RQueue objects
+1001af20	RQueue	play_clear	method clear registered by 1001b1c0; nearest factory: RQueue at 1001b040 (+384 bytes); start.mps uses 2 of its 2 members on RQueue objects
+1001bc60	RRandomAction	registerScriptMembers	registers useAllBeforeRepeat; nearest factory: RRandomAction at 1001bad0 (+400 bytes); start.mps does not use the class
+1001bcc0	RRandomAction	set_useAllBeforeRepeat	setter of property useAllBeforeRepeat registered by 1001bc60; nearest factory: RRandomAction at 1001bad0 (+400 bytes); start.mps does not use the class
+1001d3f0	RResourcePort	registerScriptMembers	registers cachedDLLName, cachedResourceID, cachedResourceType, activateDLL, cacheDLL, cacheResources, deactivateAllDLLs, deactivateDLL, stopUsingDLL, useDLL, uncacheAllDLLs, uncacheDLL, uncacheResources, DLLCached, resourceCached; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e470	RResourcePort	get_cachedDLLName	getter of property cachedDLLName registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e4a0	RResourcePort	get_cachedResourceID	getter of property cachedResourceID registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e4c0	RResourcePort	get_cachedResourceType	getter of property cachedResourceType registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e130	RResourcePort	play_activateDLL	method activateDLL registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e1a0	RResourcePort	play_cacheDLL	method cacheDLL registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e300	RResourcePort	play_cacheResources	method cacheResources registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e3d0	RResourcePort	play_deactivateAllDLLs	method deactivateAllDLLs registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e440	RResourcePort	play_deactivateDLL	method deactivateDLL registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e450	RResourcePort	play_stopUsingDLL	method stopUsingDLL registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e460	RResourcePort	play_useDLL	method useDLL registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e4f0	RResourcePort	play_uncacheAllDLLs	method uncacheAllDLLs registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e560	RResourcePort	play_uncacheDLL	method uncacheDLL registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+1001e570	RResourcePort	play_uncacheResources	method uncacheResources registered by 1001d3f0; nearest factory: RResourcePort at 1001d390 (+96 bytes); start.mps uses 7 of its 15 members on RResourcePort objects
+10020b50	RText	registerScriptMembers	registers center, color, cursor, font, fontAscent, fontDescent, fontLeading, outline, outlineColor, pointX, pointY, text, textHeight, textWidth, userData, wrap, x, y, stamp, unstamp; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021160	RText	set_center	setter of property center registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10020f60	RText	get_center	getter of property center registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021180	RText	set_color	setter of property color registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021230	RText	set_cursor	setter of property cursor registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021250	RText	set_font	setter of property font registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10020f80	RText	get_fontAscent	getter of property fontAscent registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10020fb0	RText	get_fontDescent	getter of property fontDescent registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10020fe0	RText	get_fontLeading	getter of property fontLeading registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100212b0	RText	set_outline	setter of property outline registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021010	RText	get_outline	getter of property outline registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100212d0	RText	set_outlineColor	setter of property outlineColor registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021380	RText	set_pointX	setter of property pointX registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021030	RText	get_pointX	getter of property pointX registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100213c0	RText	set_pointY	setter of property pointY registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021400	RText	set_text	setter of property text registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021070	RText	get_text	getter of property text registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100210a0	RText	get_textHeight	getter of property textHeight registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100210e0	RText	get_textWidth	getter of property textWidth registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021410	RText	set_userData	setter of property userData registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021110	RText	get_userData	getter of property userData registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021470	RText	set_wrap	setter of property wrap registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10021140	RText	get_wrap	getter of property wrap registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100217b0	RText	play_stamp	method stamp registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+100217c0	RText	play_unstamp	method unstamp registered by 10020b50; nearest factory: RText at 100209d0 (+384 bytes); start.mps uses 7 of its 20 members on RText objects
+10022410	RXMLFile	registerScriptMembers	registers attributeCount, attributeValue, childCount, commentCount, commentString, contentCount, contentString, docTypeContents, docTypeName, nodeTag, var, standAlone, version, writeMethod, addAttribute, addCommentString, addContentString, addNode, addVar, addVarArray, deleteNode, loadNodeVars, saveNodeVars, selectChild, selectNode, selectParent, selectRoot, write, branchContent, branchContentFromRoot, branchChildContent, branchChildContentFromRoot, branchChildCount, branchChildCountFromRoot, selectBranch, selectBranchFromRoot; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100230e0	RXMLFile	get_attributeCount	getter of property attributeCount registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023640	RXMLFile	set_attributeValue	setter of property attributeValue registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023100	RXMLFile	get_attributeValue	getter of property attributeValue registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023150	RXMLFile	get_childCount	getter of property childCount registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023180	RXMLFile	get_commentCount	getter of property commentCount registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023990	RXMLFile	set_commentString	setter of property commentString registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100231a0	RXMLFile	get_commentString	getter of property commentString registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023280	RXMLFile	get_contentCount	getter of property contentCount registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100237c0	RXMLFile	set_contentString	setter of property contentString registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100232a0	RXMLFile	get_contentString	getter of property contentString registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023b60	RXMLFile	set_docTypeContents	setter of property docTypeContents registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100233c0	RXMLFile	get_docTypeContents	getter of property docTypeContents registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023b80	RXMLFile	set_docTypeName	setter of property docTypeName registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023380	RXMLFile	get_docTypeName	getter of property docTypeName registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023400	RXMLFile	get_nodeTag	getter of property nodeTag registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023c20	RXMLFile	set_var	setter of property var registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023460	RXMLFile	get_var	getter of property var registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023c00	RXMLFile	set_standAlone	setter of property standAlone registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023440	RXMLFile	get_standAlone	getter of property standAlone registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023ca0	RXMLFile	set_version	setter of property version registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100234e0	RXMLFile	get_version	getter of property version registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023d20	RXMLFile	set_writeMethod	setter of property writeMethod registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023510	RXMLFile	get_writeMethod	getter of property writeMethod registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10022ac0	RXMLFile	play_addAttribute	method addAttribute registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10022d00	RXMLFile	play_addCommentString	method addCommentString registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10022bb0	RXMLFile	play_addContentString	method addContentString registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10022e50	RXMLFile	play_addNode	method addNode registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10022fd0	RXMLFile	play_addVar	method addVar registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10022ff0	RXMLFile	play_addVarArray	method addVarArray registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023020	RXMLFile	play_deleteNode	method deleteNode registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023530	RXMLFile	play_loadNodeVars	method loadNodeVars registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023540	RXMLFile	play_saveNodeVars	method saveNodeVars registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023550	RXMLFile	play_selectChild	method selectChild registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+100235a0	RXMLFile	play_selectNode	method selectNode registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023610	RXMLFile	play_selectParent	method selectParent registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023630	RXMLFile	play_selectRoot	method selectRoot registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10023d40	RXMLFile	play_write	method write registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10024100	RXMLFile	play_selectBranch	method selectBranch registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10024120	RXMLFile	play_selectBranchFromRoot	method selectBranchFromRoot registered by 10022410; nearest factory: RXMLFile at 10022310 (+256 bytes); start.mps uses 9 of its 36 members on RXMLFile objects
+10008450	OMMultiTrinket	factory	factory passed to OMSR("OMMultiTrinket") in 10006670
+1000d490	RAnimation	factory	factory passed to OMSR("RAnimation") in 1000ca10
+1000eb70	RBinkMovie	factory	factory passed to OMSR("RBinkMovie") in 1000e0a0
+10015a90	RCharacter	factory	factory passed to OMSR("RCharacter") in 10011c90
+10018680	RCompositeAction	factory	factory passed to OMSR("RCompositeAction") in 10018460
+10018d10	RHotSpot	factory	factory passed to OMSR("RHotSpot") in 10018cd0
+10019b70	RPButton	factory	factory passed to OMSR("RPButton") in 10019560
+1001b040	RQueue	factory	factory passed to OMSR("RQueue") in 1001ad30
+1001bad0	RRandomAction	factory	factory passed to OMSR("RRandomAction") in 1001b780
+1001d390	RResourcePort	factory	factory passed to OMSR("RResourcePort") in 1001c300
+100209d0	RText	factory	factory passed to OMSR("RText") in 1001e910
+10022310	RXMLFile	factory	factory passed to OMSR("RXMLFile") in 100217e0

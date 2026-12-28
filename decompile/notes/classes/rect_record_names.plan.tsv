@@ -1,0 +1,13 @@
+address	expect	class	name	evidence
+0041b6d0	Global::get_field_0x0	OMRect	getLeft	engine name OMRect::getLeft [likely] (ompp32x.tlc 10001e20, 2 instructions): returns +0; the RVerticalContainer code calls it on the OMRect that box() returns and passes it as the left of a new OMRect
+0041b6f0	Global::get_field_0x8_10	OMRect	getRight	engine name OMRect::getRight [likely] (10001e40, 2 instructions): returns +8, used on box() as the right of the new OMRect
+0041b710	Global::leaf_read_fields_3	OMRect	height	engine name OMRect::height [likely] (10001e70, 4 instructions): bottom (+0xc) - top (+4), called on the answer drop rect
+0041d200	Global::get_field_0x4	OMRect	getTop	engine name OMRect::getTop [likely] (10001e30): returns +4; placeAnswer calls it on a local OMRect
+0041d220	Global::get_field_0xc	OMRect	getBottom	engine name OMRect::getBottom [likely] (10001e50): returns +0xc; placeAnswer calls it on the same OMRect
+00423df0	Global::leaf_read_globals_write_fields_24	OMPoint	operator=	engine name OMPoint::operator= [likely] (10001b70, 9 instructions): the same body as the OMPoint::operator= copy at 0040de80; OMMultiTrinket::trUpdate copies the OMEventGetMouse point with it
+0041ff50	Global::get_field_0xc_2	TrinketRecord	getChildId	field-name accessor: returns +0xc, which the TrinketRecord constructor names childId; OMMultiTrinket::isTrinketRecordByTag compares it
+0041feb0	Global::get_field_0x8_13	TrinketRecord	getDeltaZ	role name: returns +8; multi_GetPartDzById / multi_GetPartDzByTrinket return it and sortTrinkets orders by it
+0041ff10	Global::set_field_0x8_12	TrinketRecord	setDeltaZ	role name: stores +8; setTrinketDeltaZ and setTrinketDeltaZ_2 call it
+0041fed0	Global::leaf_read_fields_4	TrinketRecord	hasObject	role name: object (+0x14) != 0
+0041fef0	Global::get_field_0x4_2	TrinketRecord	getUpdated	role name: returns +4, the per-pass flag OMMultiTrinket::trUpdate clears on every record and then checks so each child is updated once
+0041ff30	Global::set_field_0x4	TrinketRecord	setUpdated	role name: stores +4 (see getUpdated)

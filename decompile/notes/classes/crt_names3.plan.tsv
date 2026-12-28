@@ -1,0 +1,66 @@
+address	expect	class	name	evidence
+004a2980	Global::uses_amsg_exit	Global	__onexitinit	MSVC 6 CRT _onexitinit: __onexitbegin = __onexitend = malloc(32*4), _amsg_exit(_RT_ONEXIT 0x18) on failure
+004a2a5e	Global::uses_allmul	Global	__atoi64	MSVC 6 CRT _atoi64 (atox.c): skip isspace, sign, accumulate digits into an __int64
+004a2c5f	Global::helper_str_not_found_str_Script_too_long_3	Global	_atof	MSVC 6 CRT atof: skip isspace, then _fltin(s, strlen(s), 0, 0)
+004a6902	Global::part_of_str_not_found_str_Script_too_long	Global	__fltin	MSVC CRT _fltin: called by atof
+004a2b18	Global::helper_RAnimation_get_framerate_str_mouseDown	Global	_sprintf	MSVC 6 CRT sprintf: a string FILE (_flag 0x42 = _IOWRT|_IOSTRG, _cnt 0x7fffffff), _output, then a terminating 0
+004a4f8c	Global::uses_aullrem	Global	__output	MSVC CRT _output: the formatter called by sprintf and fprintf
+004a2b73	Global::helper_str_attribute	Global	_sscanf	MSVC 6 CRT sscanf: a string FILE (_flag 0x49 = _IOREAD|_IOSTRG|_IOMYBUF, _cnt strlen), then _input
+004a5796	Global::uses_allshl	Global	__input	MSVC CRT _input: the scanner called by sscanf
+004a2ba7	Global::call_set_field_0x14_6	Global	_srand	MSVC CRT srand(seed): _getptd()->_holdrand = seed
+004a6350	Global::uses_set_field_0x14_2	Global	__getptd	MSVC CRT _getptd: the per-thread data that srand and _endthread use
+004a2cb6	Global::uses_fclose_lk	Global	_fclose	MSVC 6 CRT fclose: a string stream (_IOSTRG 0x40) just clears _flag, else _lock_file, _fclose_lk, _unlock_file
+004a2d33	Global::call_ExceptionList	Global	_isalpha	MSVC CRT isalpha: _pctype[c] & _ALPHA (0x103), or _isctype when __mb_cur_max > 1
+004a2d61	Global::call_ExceptionList_2	Global	_isupper	MSVC CRT isupper: _pctype[c] & _UPPER (1)
+004a2d89	Global::part_of_RSelList_play_addChar	Global	_islower	MSVC CRT islower: _pctype[c] & _LOWER (2)
+004a2db1	Global::part_of_get_field_0x30	Global	_isdigit	MSVC CRT isdigit: _pctype[c] & _DIGIT (4)
+004a2dd9	Global::call_ExceptionList_3	Global	_isxdigit	MSVC CRT isxdigit: _pctype[c] & _HEX (0x80)
+004a2e06	Global::helper_strchr_5	Global	_isspace	MSVC CRT isspace: _pctype[c] & _SPACE (8)
+004a2e2e	Global::call_ExceptionList_4	Global	_ispunct	MSVC CRT ispunct: _pctype[c] & _PUNCT (0x10)
+004a2e56	Global::call_ExceptionList_5	Global	_isalnum	MSVC CRT isalnum: _pctype[c] & (_ALPHA|_DIGIT) (0x107)
+004a2e84	Global::call_ExceptionList_6	Global	_isprint	MSVC CRT isprint: _pctype[c] & (_BLANK|_PUNCT|_ALPHA|_DIGIT) (0x157)
+004a2eb2	Global::call_ExceptionList_7	Global	_isgraph	MSVC CRT isgraph: _pctype[c] & (_PUNCT|_ALPHA|_DIGIT) (0x117)
+004a2ee0	Global::call_ExceptionList_8	Global	_iscntrl	MSVC CRT iscntrl: _pctype[c] & _CONTROL (0x20)
+004a4dc2	Global::uses_ExceptionList_13	Global	__isctype	MSVC CRT _isctype: the multibyte-locale path of every is*() function
+004a2f1d	Global::uses_ExceptionList_25	Global	___iscsymf	MSVC CRT __iscsymf: isalpha(c) || c == '_'
+004a2f5a	Global::uses_ExceptionList_26	Global	___iscsym	MSVC CRT __iscsym: isalnum(c) || c == '_'
+004a2f97	Global::helper_str_The_ClueFinders_5th_Grade_Adventures_str_ENDF	Global	_fgets	MSVC 6 CRT fgets: n < 1 -> NULL, else _lock_file and copy until '\n' or n-1 characters
+004a2ff9	Global::uses_EnterCriticalSection_8	Global	__fsopen	MSVC 6 CRT _fsopen(file, mode, shflag): _getstream, then _openfile
+004a6cd8	Global::uses_EnterCriticalSection_5	Global	__getstream	MSVC CRT _getstream: called first by _fsopen
+004a6b68	Global::uses_InitializeCriticalSection_8	Global	__openfile	MSVC CRT _openfile: called by _fsopen with the new stream
+004a302a	Global::helper_str_GLOBAL_END_str_SetUseEmbeddedAnimationCoordin	Global	_fopen	MSVC CRT fopen(file, mode) = _fsopen(file, mode, _SH_DENYNO 0x40)
+004a31c8	Global::uses_InterlockedIncrement	Global	_tolower	MSVC 6 CRT tolower: C locale (__lc_handle[LC_CTYPE] == 0) -> 'A'..'Z' + 0x20, else __unguarded_readlc_active++ and _tolower_lk
+004a3237	Global::uses_ExceptionList_11	Global	__tolower_lk	MSVC 6 CRT _tolower_lk: the locale-aware lower-casing called by tolower
+004a340e	Global::uses_aulldiv	Global	_clock	MSVC CRT clock: GetSystemTimeAsFileTime minus the start time, in 1/1000 s
+004a3451	Global::uses_allmul_2	Global	___inittime	MSVC CRT __inittime: stores GetSystemTimeAsFileTime as clock's start time
+004a3486	Global::helper_str_debug_txt_str_SetUseEmbeddedAnimationCoordina	Global	_fprintf	MSVC 6 CRT fprintf: _lock_file, _stbuf, _output, _ftbuf, _unlock_file
+004a77f8	Global::helper_str_PLAYER_END_str_GLOBAL_END_str_debug_txt_str_S	Global	__stbuf	MSVC CRT _stbuf: the temporary buffer set up by fprintf and fputs
+004a34c2	Global::api_GetDiskFreeSpaceA_GetLastError	Global	__getdiskfree	MSVC CRT _getdiskfree(drive, struct): drive > 26 -> ERROR_INVALID_PARAMETER (0x57), else GetDiskFreeSpaceA on "X:\"
+004a3552	Global::helper_str_not_found_str_Script_too_long_str_PLAYER_END	Global	_fread	MSVC 6 CRT fread: _lock_file, _fread_lk, _unlock_file
+004a3581	Global::part_of_str_not_found_str_Script_too_long_str_PLAYER_END	Global	__fread_lk	MSVC 6 CRT _fread_lk: count = size * nitems, 0 -> 0, then read through the buffer
+004a3669	Global::uses_EnterCriticalSection_9	Global	_fwrite	MSVC 6 CRT fwrite: _lock_file, _fwrite_lk, _unlock_file
+004a3698	Global::uses_wrap_LeaveCriticalSection_15	Global	__fwrite_lk	MSVC 6 CRT _fwrite_lk: count = size * nitems, written through the buffer (_IOMYBUF|_IONBF|_IOYOURBUF 0x10c)
+004a37a2	Global::part_of_str_GLOBAL_END	Global	_rewind	MSVC 6 CRT rewind: _lock_file, _flush, _flag &= ~(_IOERR|_IOEOF) (0x30), then seek the handle to 0
+004a3baa	Global::helper_fclose_lk_str_Script_too_long	Global	__flush	MSVC CRT _flush: writes a stream's buffer (_IOWRT with _IOMYBUF|_IOYOURBUF)
+004a383f	Global::helper_str_Script_too_long	Global	_fseek	MSVC 6 CRT fseek: _lock_file, _fseek_lk, _unlock_file
+004a386b	Global::part_of_str_Script_too_long_2	Global	__fseek_lk	MSVC 6 CRT _fseek_lk: no _IOREAD|_IOWRT|_IORW (0x83) or whence not 0..2 -> errno EINVAL (0x16), -1
+004a38f8	Global::uses_str_not_found_str_Script_too_long_str_PLAYER_END	Global	_fgetc	MSVC 6 CRT fgetc: _lock_file, --_cnt >= 0 ? *_ptr++ : _filbuf, _unlock_file
+004a6a8c	Global::helper_str_not_found_str_Script_too_long_str_PLAYER_END_2	Global	__filbuf	MSVC CRT _filbuf: refills a stream's buffer when _cnt runs out (fgetc)
+004a3934	Global::part_of_str_PLAYER_END_str_GLOBAL_END	Global	_fputs	MSVC 6 CRT fputs: strlen, _lock_file, _stbuf, _fwrite_lk, _ftbuf, _unlock_file
+004a3aaf	Global::uses_str_Microsoft_Visual_C_Runtime_Library	Global	_fast_error_exit	MSVC 6 CRT crt0.c fast_error_exit(rterrnum): _FF_MSGBANNER for a console app, _NMSG_WRITE, ExitProcess(255) (like _amsg_exit at 004a3a8a, which exits through _aexit_rtn)
+004a9ddc	Global::uses_str_Microsoft_Visual_C_Runtime_Library_2	Global	__FF_MSGBANNER	MSVC CRT _FF_MSGBANNER: the "Microsoft Visual C++ Runtime Library" banner of _amsg_exit and fast_error_exit
+004a9e15	Global::str_Microsoft_Visual_C_Runtime_Library	Global	__NMSG_WRITE	MSVC CRT _NMSG_WRITE(rterrnum): writes the run-time error message
+004a3b42	Global::call_DeleteFileA	Global	__unlink	MSVC CRT _unlink(path) = remove(path)
+004a3b4d	Global::part_of_str_help_me	Global	_fflush	MSVC 6 CRT fflush: NULL -> flsall(FFLUSHNULL 0), else _lock_file, _fflush_lk, _unlock_file
+004a3b7c	Global::uses_wrap_LeaveCriticalSection_16	Global	__fflush_lk	MSVC 6 CRT _fflush_lk: _flush, then _commit for an _IOCOMMIT (0x4000) stream
+004a3c06	Global::call_EnterCriticalSection	Global	__flushall	MSVC CRT _flushall = flsall(FLUSHALL 1)
+004a3c0f	Global::uses_EnterCriticalSection_10	Global	_flsall	MSVC 6 CRT flsall(mode): under _IOB_SCAN_LOCK (2) flushes every open stream (_flag & 0x83)
+004a3cb3	Global::uses_amsg_exit_2	Global	__initstdio	MSVC 6 CRT _initstdio: _nstream = 512 (or at least 20), __piob = calloc
+004aa02c	Global::uses_memset_4	Global	_calloc	MSVC CRT calloc(n, size): called by _initstdio and _beginthread
+004a3d5b	Global::uses_fclose_lk_3	Global	__endstdio	MSVC CRT _endstdio: _flushall, then _fcloseall when _exitflag is set
+004aa0b9	Global::uses_fclose_lk_2	Global	__fcloseall	MSVC CRT _fcloseall: called by _endstdio
+004a4155	Global::uses_set_field_0x14	Global	__beginthread	MSVC 6 CRT _beginthread(start, stack, arg): calloc a 0x74-byte _tiddata, _initptd, store start (+0x48) and arg (+0x4c), then CreateThread
+004a633d	Global::set_field_0x14_2	Global	__initptd	MSVC CRT _initptd: initializes the new thread's _tiddata (called by _beginthread)
+004a41cc	Global::uses_ExceptionList	Global	__threadstart	MSVC 6 CRT _threadstart: TlsSetValue(__tlsindex, ptd) inside an __except_handler3 frame, then the thread function
+004a425f	Global::uses_do_nothing_2	Global	__endthread	MSVC 6 CRT _endthread: _FPmtterm hook, _getptd (_amsg_exit if none), close the thread handle, _freeptd, ExitThread
+004ace80	Global::helper_str_February_str_Sunday	Global	_strcpy	MSVC CRT strcpy (strcat.asm): copies by 4-byte words, testing for a zero byte with the 0x7efefeff trick

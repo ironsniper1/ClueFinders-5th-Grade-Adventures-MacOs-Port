@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+00487c80	OMApp::part_of_str_OM_OMWindowChildClass_6	OMApp	OMList_IterFind_00487c80	OMList template name, the same body as OMList_IterFind_00495580: starts at the list head and walks next until node data == the argument
+00487cb0	OMApp::part_of_str_OM_OMWindowChildClass_7	OMApp	OMList_IterRemove_00487cb0	OMList template name: the same body as OMList_IterRemove_00495860 (unlinks the current node, fixes the iteration stack, count--, frees it, returns its data)
+00487fb0	Global::part_of_wrap_DeleteObject	Global	vcall_0x100	role name, same convention as vcall_8 / vcall_0xc: only calls this's vtable +0x100
+00487fc0	Global::callback_of_str_OM_OMWindowChildClass_5	Global	vcall_0x40	role name, same convention: only calls this's vtable +0x40; installed as a link by the window code
+004882c0	Global::part_of_DeleteObject_5	Global	animCache_Release	role name: decrements the entry's use count (+4) and, when it reaches 0, unlinks it from the animation cache list DAT_004d8f8c (the list animCache_Find and animCache_Touch use)
+00490bc0	Global::helper_str_default_str_SetUseEmbeddedAnimationCoordinate	Global	customKeyword_Find	role name: looks a name up (string compare) in the custom keyword list DAT_004d90cc that registerCommand adds to and YGetNextCustomKeyword walks; returns the entry
+0048f060	Global::part_of_api_GetPaletteEntries	Global	palette_EntryToHSV	role name: converts a 16-bit-per-component palette entry (ushort r, g, b) to three floats; the companion of rgb_ToHSV in the palette code

@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+00428fe0	RBackPack::uses_get_field_0xc_14	RBackPack	backpack_SetItemsTouchy	cf4 backpack_SetItemsTouchy: SetTouchy(arg) on every item slot trinket (cf5 walks its item table at 004cf958 with getChildById); called on add and close
+004273c0	RBackPack::str_backpackAddItem	RBackPack	backpack_AddItem	cf4 backpack_AddItem: the call play_addItem makes with its parsed numbers, where cf4's play_addObject calls backpack_AddItem; cf5 also does cf4 play_addObject's script notification here (sobPlay, fireItemAdded)
+00427630	RBackPack::uses_str_closed	RBackPack	backpack_Close	role name: the one call of play_close: finishes an open animation (+0x1c4), stores the close link (+0x1c8), backpack_SetItemsTouchy, then fireClosed
+00427a70	RBackPack::calls_unnamed_write_fields	RBackPack	backpack_HideOpenAnim	role name: pauses and hides the animation at +0x1c4, clears it and the state at +0x1cc; used by fireClosed and the close path

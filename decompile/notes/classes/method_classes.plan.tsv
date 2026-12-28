@@ -1,0 +1,3 @@
+address	name	class	votes	round	evidence
+0041ea70	uses_OMAnimation_factory_FreeResource_2	AOBackground	1	1	called with a AOBackground object from ctor_or_dtor @ 0041e7d0
+00484a90	uses_SetPaletteEntries_2	AOBackground	1	2	called with a AOBackground object from uses_OMAnimation_factory_FreeResource_2 @ 0041ea70

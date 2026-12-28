@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+004090d0	OMScriptableObject::uses_BitBlt_str_signal_FUN_004245d0_2	RAnswer	answer_GetDropRect	4th Grade name (cf4 0041c0c3, 'bounds inset by the answer's margins'): returns a static rect = box inset by RAnswer::extraLeft (+0x144), extraTop (+0x14c), extraRight (+0x148), extraBottom (+0x140); callee 0 of SnapIntoPlace in both games

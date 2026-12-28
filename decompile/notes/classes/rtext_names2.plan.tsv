@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+00497e10	RText::text_UpdateRect	RText	updateBox	engine name RText::updateBox [likely] (TLCLLShelldll.dll 100215e0, 78 instructions; 82 here): in both it is the method right after RText::trUnstamp; replaces the role name text_UpdateRect: gets the text extent from the font, offsets it to the point (centred when center is set) and sets the trinket rect

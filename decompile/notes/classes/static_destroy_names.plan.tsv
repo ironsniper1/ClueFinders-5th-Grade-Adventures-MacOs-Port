@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+004091a0	Global::do_nothing_3	Global	atexit_destroy_static_004d47d8	empty destructor of the function-static rect of RAnswer::answer_GetDropRect, registered with _atexit there
+0048aa50	Global::do_nothing_69	Global	atexit_destroy_static_004d8fc8	empty destructor of the function-static rect in OMAnimation::trUpdate, registered with _atexit there
+0048e390	Global::call_str_special	Global	anim_OnSyncSoundStart	role name: the beginning link OMAnimation::trUpdate installs on a synced cue sound (soundSync set): play state +0x148 = 3, then incrementSoundCount

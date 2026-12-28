@@ -1,0 +1,10 @@
+address	expect	class	name	evidence
+00444070	Global::call_str_entrySelected_str_itemDropped	Global	scene_PassEvent_cb	role name: sobPass(listener, event); firePaused, fireResumed, fireExittingGame, fireBackgroundClicked, fireSpacebarOrReturnPressed and the global-timer tick call it for every object in the scene listener list DAT_004d5c4c (cf4 has one such callback per event, e.g. scene_FirePaused_cb)
+004438c0	Global::leaf_read_globals_write_fields_42	Global	globalTimer_Disable_cb	role name: if the timer's mask (+0x18) has the given bit, increments its disable count (+8)
+004439a0	Global::leaf_read_globals_write_fields_43	Global	globalTimer_Enable_cb	role name: if the timer's mask (+0x18) has the given bit, decrements its disable count (+8)
+00443840	Global::uses_FUN_004438c0	Global	globalTimer_DisableAll	role name: globalTimer_Disable_cb over the global-timer list DAT_004d5c14; app_ShowPauseDialog calls it with 4
+00443920	Global::uses_FUN_004439a0	Global	globalTimer_EnableAll	role name: globalTimer_Enable_cb over the global-timer list; app_OnPauseDialogClosed calls it with 4
+00443c40	Global::leaf_read_globals_read_fields_loop_5	Global	globalTimer_NameEquals	role name: compares the timer's name (+0x10) with a string; the lookup test of play_disableGlobalTimer and play_enableGlobalTimer
+00443e40	Global::uses_FUN_34	Global	globalTimer_Tick_cb	role name: when the timer is due (+0xc), reschedules it if disabled (+8 > 0), else passes its event (+0x14) to every scene listener and schedules the next time (+0 period)
+00443f00	Global::uses_FUN_35	Global	globalTimer_TickAll	role name: globalTimer_Tick_cb over the global-timer list; installed as a link (task callback) by 004305b0
+00443d30	Global::uses_FUN_004439a0_2	Global	scene_OnWindowEvent	role name: installed by scene_SetMainWindow as the window link (+0x120); events 1 and 4 disable, event 2 enables the timers with mask 2

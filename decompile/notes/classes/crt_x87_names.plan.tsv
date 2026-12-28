@@ -1,0 +1,22 @@
+address	expect	class	name	evidence
+004a86fc	Global::calls_unnamed_fpu_set_globals	Global	__adj_fprem	MSVC CRT P5 FPREM workaround __adj_fprem: takes its operands on the x87 stack, scales denormals and calls the worker (004a84f6) whose loop is FPREM (not FPREM1); its twin 004a89b4 differs only in that; sits right after __safe_fdivr
+004a84f6	Global::leaf_fpu_set_globals_read_fields	Global	fprem_common	MSVC CRT FPREM workaround worker fprem_common [likely]: checks the divisor bits against the risky-pattern table 0x4d299c and reduces with FPREM in safe steps; __adj_fprem calls it
+004a89b4	Global::calls_unnamed_fpu_set_globals_2	Global	__adj_fprem1	MSVC CRT P5 FPREM1 workaround __adj_fprem1: the same as __adj_fprem but its worker (004a87ae) uses FPREM1
+004a87ae	Global::leaf_fpu_set_globals_read_fields_2	Global	fprem1_common	MSVC CRT FPREM1 workaround worker fprem1_common [likely]: the same table check, reduction with FPREM1
+004a7cf0	Global::helper_switchD_004a7e0d_caseD	Global	fdiv_main_routine	MSVC CRT P5 FDIV workaround core fdiv_main_routine [likely]: two 80-bit operands on the stack, checks the divisor's top mantissa bits against the table 0x4d2980 and either FDIVPs directly or scales both by a constant first; __fdivp_sti_st and the __adj_fdiv_* entry points that follow use it
+004a3534	Global::calls_unnamed_fpu_read_globals_loop	Global	fmod_PremLoop	role name: the body of _CIfmod (just before it): FXCH, then FPREM or __adj_fprem when _adjust_fdiv (DAT_004da900) is 1, looping while C2 is set, then FSTP ST1
+004a7c24	Global::leaf_fpu	Global	__rtzeronpop	MSVC CRT 87disp __rtzeronpop [likely]: FSTP ST0, FSTP ST0, FLDZ, RET; with __rtonenpop and __rtindfnpop the return stubs before __nosnan2 / __tosnan2 / __nan2
+004a7c2b	Global::leaf_fpu_2	Global	__rtonenpop	MSVC CRT 87disp __rtonenpop [likely]: FSTP ST0, FSTP ST0, FLD1, RET
+004a7cc6	Global::leaf_fpu_read_globals	Global	__rtindfnpop	MSVC CRT 87disp __rtindfnpop [likely]: FSTP ST0, FSTP ST0, loads the 80-bit indefinite constant 0x4d2950 and tests the error type byte [EBP-0x90]; right after __nan2
+004a7c5d	Global::leaf_fpu_3	Global	__nosnan2	MSVC CRT 87disp __nosnan2 [likely]: a single FXCH that falls through into __tosnan2
+004a7cd9	Global::calls_unnamed_loop	Global	fpu_SetDomainError	role name: stores error type 1 (_DOMAIN) in the dispatch frame byte [EBP-0x90] and returns; the pow and 87disp paths jump here
+004a4b60	Global::part_of_strchr_8	Global	__CIpow	MSVC CRT intrinsic _CIpow [likely]: SUB ESP,0x10; FXCH; FSTP / FST the two operands as doubles; MOV EAX,[ESP+0xc]; CALL the pow body: the _CIpow entry shape; the script expression evaluator operate calls it
+004a4b82	Global::uses_fload_withFB	Global	pow_Compute	role name: the pow body _CIpow calls: special cases, then __fload_withFB and the x87 log2 / 2^x sequence
+004a4d55	Global::part_of_fload_withFB	Global	pow_IntegerKind	role name: classifies ST0 for pow: FRNDINT compare, then times 0.5 (0x4d24d0) again: non-integer, odd or even (CL)
+004abd51	Global::leaf_fpu_read_globals_loop	Global	fpu_IntegerKind	role name: the same classification in the transcendental block: returns 0 (non-integer), 1 (odd) or 2 (even) using the 0.5 constant 0x4d2ef2
+004abd85	Global::uses_frnd_6	Global	pow_CallPowhlp	role name: saves the FPU state (FSAVE), calls _powhlp with the two doubles and a result pointer, restores it (FRSTOR) and loads the result; on error jumps to fpu_SetDomainError
+004abbc1	Global::uses_switchD_004a7e0d_caseD_9	Global	exp_Compute	role name: e^x: FLDL2E, FMULP, the 2^x split (004abd0e), FLD1 FADDP, reciprocal for negative input (FDIVR or __safe_fdivr when _adjust_fdiv), FSCALE; reached from the trandisp switch
+004abd0e	Global::part_of_switchD_004a7e0d_caseD	Global	exp2_Split	role name: for |x| in range: x = n + f with FRNDINT, F2XM1 on f; out of range it returns 0 / infinity (0x4d2ec0) or sets error type 4
+004abe20	Global::part_of_fload_withFB_2	Global	fpu_Exp2	role name: 2^ST0: FRNDINT, F2XM1 on the fraction, FLD1 FADDP, FSCALE, FSTP ST1
+004abe35	Global::part_of_fload_withFB_3	Global	fpu_SetControlWordMasked	role name: keeps the rounding bits (0x300) of the control word argument, masks all exceptions (0x7f) and loads it (FLDCW); used by the pow body
+004abf09	Global::uses_startOneArgErrorHandling	Global	fpu_ScaledOneArgError	role name: rescales an over / underflowed result by 2^1536 or 2^-1536 (FSCALE) and passes it to __startOneArgErrorHandling

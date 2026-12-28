@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+00485170	OMTrinketWindow::vf9	OMTrinketWindow	mouseDblClick	overrides OMWindow slot 9 (engine name mouseDblClick); posts a mouse event of type 4; 4th Grade OnLButtonDblClk
+00485000	OMTrinketWindow::vf10	OMTrinketWindow	mouseDown	overrides OMWindow slot 10 (mouseDown); posts mouse event type 1; 4th Grade OnLButtonDown
+004850e0	OMTrinketWindow::vf11	OMTrinketWindow	mouseMove	overrides OMWindow slot 11 (mouseMove); throttled to every 25 ms by timeGetTime; 4th Grade OnMouseMove
+00485070	OMTrinketWindow::vf12	OMTrinketWindow	mouseUp	overrides OMWindow slot 12 (mouseUp); posts mouse event type 2; 4th Grade OnLButtonUp
+0041ef00	Global::call_FUN_RCharacter_play_setAOCursor	EffectsWindow	mouseDblClick	EffectsWindow's override of slot 9 (mouseDblClick, as in OMWindow/OMTrinketWindow)
+00484e40	OMTrinketWindow::vf18	OMTrinketWindow	PresentBackBuffer	4th Grade name of slot 18 (same index, slots 0-30 agree in meaning)
+00484720	OMTrinketWindow::vf24	OMTrinketWindow	InvalidateBackground	4th Grade name of slot 24: the whole canvas rectangle
+0041f940	Global::call_wrap_DeleteObject_2	OMTrinketWindow	InvalidateRegion	4th Grade name of slot 25: adds the region to the dirty region +0xf8 (and +0xfc when double-buffered)
+0041f980	Global::calls_unnamed_read_fields_16	OMTrinketWindow	RedrawAll	4th Grade name of slot 28: calls slot 29 with the current dirty region
+00486e90	OMTrinketWindow::vf29	OMTrinketWindow	PresentDirty	4th Grade name of slot 29: blits the given region from the background canvas

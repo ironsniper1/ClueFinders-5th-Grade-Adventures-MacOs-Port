@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+0046ebc0	Global::uses_wrap_waveOutPause	Global	snd_PauseAll	cf4 snd_PauseAll: the same body (once: set the paused flag, remember timeGetTime, wave_Pause)
+004711e0	Global::wrap_waveOutPause	Global	wave_Pause	cf4 wave_Pause: waveOutPause on the open device; called by snd_PauseAll as in cf4
+004723a0	Global::wrap_waveOutRestart	Global	wave_Resume	cf4 wave_Resume (the partner of wave_Pause): waveOutRestart on the open device
+0046f7b0	Global::calls_unnamed_read_globals_read_fields_loop_5	Global	snd_PauseAllSounds	cf4 snd_PauseAllSounds: calls slot 0x24 (Pause) on every sound of the playing and the queued lists
+004700e0	Global::calls_unnamed_read_globals_read_fields_loop_7	Global	snd_StopAll	cf4 snd_StopAll: calls slot 0x0c (Stop) on every sound of the playing and the queued lists
+0046fca0	Global::calls_unnamed_read_globals_read_fields_loop_6	Global	snd_ResumeAllSounds	cf4 snd_ResumeAllSounds: calls slot 0x28 (Resume) on every sound of the paused list
+004723c0	Global::uses_FUN_timeGetTime	Global	snd_Shutdown	cf4 snd_Shutdown: deletes the pump task and the mix accumulator and buffers; called by ~OMWaveSound
+00470d10	Global::uses_FUN_00445cc0_2	Global	snd_InitMixer	cf4 snd_InitMixer: sets the slot indexes to -1 and creates the pump task with a link to snd_PumpTask; called by the OMWaveSound constructor
+004725d0	Global::part_of_waveOutPause	Global	snd_MixAddClamp8	cf4 snd_MixAddClamp8: dst = clamp(dst + src - 0x80) over 8-bit samples; called by snd_ScheduleStart
+00472610	Global::part_of_waveOutPause_2	Global	snd_MixAddClamp8Scaled	cf4 snd_MixAddClamp8Scaled: the same with the source through the 256-entry volume table

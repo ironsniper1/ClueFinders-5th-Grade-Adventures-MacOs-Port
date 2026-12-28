@@ -1,0 +1,17 @@
+address	expect	class	name	evidence
+0043e340	RLapTrap::uses_ftol_15	RLapTrap	laptrap_StopSound	cf4 laptrap_StopSound: same body (stop hook on the playing sound tag, tag = -1, next idle time = ticks + 0x1a4)
+0043e7a0	RLapTrap::uses_FUN_0043e340_9	RLapTrap	laptrap_PlaySoundThen	cf4 laptrap_PlaySoundThen: laptrap_StopSound, then if there is no play hook run the link at once, else replace the after-sound link (+0x14c) and play
+0043e780	Global::call_FUN_0043e7a0	RLapTrap	laptrap_PlaySound	cf4 laptrap_PlaySound: laptrap_PlaySoundThen(id, no link)
+0043e430	RLapTrap::uses_api_GetPaletteEntries	RLapTrap	laptrap_CreateAnimPart	cf4 laptrap_CreateAnimPart: animation from the loader hook (OMAnimation 0x2b67), added as part 2, part cursor copied in, z set above the trap (twSetZDepth); cf5 also swaps the palette
+0043e8b0	Global::leaf_set_globals_42	RLapTrap	laptrap_SetPartCursor	cf4 laptrap_SetPartCursor: sets the global cursor (DAT_004d4ca0) that laptrap_CreateAnimPart copies into new parts (+0xcc and the cursor field)
+0043e390	Global::call_DeleteMenu_str_CURSOR_13	RLapTrap	laptrap_SetGlobalLink_4d58c0	role name in cf4's style (laptrap_SetGlobalLink_4bef14): frees the global OMLink 004d58c0 and stores a clone of the argument
+00439f70	RLapTrap::uses_FUN_0043ecb0	RLapTrap	laptrap_State2	role name: sets the LapTrap state (+0x144) to 2, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x8d)
+0043aaa0	RLapTrap::uses_FUN_0043e340	RLapTrap	laptrap_State7	role name: sets the LapTrap state (+0x144) to 7, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x7a)
+0043ab90	RLapTrap::uses_FUN_0043e340_2	RLapTrap	laptrap_State8	role name: sets the LapTrap state (+0x144) to 8, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x7b)
+0043ac50	RLapTrap::uses_FUN_0043e340_3	RLapTrap	laptrap_State10	role name: sets the LapTrap state (+0x144) to 10, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x48)
+0043dd00	RLapTrap::uses_FUN_0043e340_7	RLapTrap	laptrap_State11	role name: sets the LapTrap state (+0x144) to 11, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x49)
+0043ad50	RLapTrap::uses_FUN_0043e340_5	RLapTrap	laptrap_State12	role name: sets the LapTrap state (+0x144) to 12, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x4b)
+0043d100	RLapTrap::uses_FUN_0043e340_6	RLapTrap	laptrap_State13	role name: sets the LapTrap state (+0x144) to 13, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x4a)
+0043acd0	RLapTrap::uses_FUN_0043e340_4	RLapTrap	laptrap_State14	role name: sets the LapTrap state (+0x144) to 14, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x4c)
+0043e020	RLapTrap::uses_FUN_0043e340_8	RLapTrap	laptrap_State15	role name: sets the LapTrap state (+0x144) to 15, clears part layer 2, laptrap_StopSound, laptrap_CreateAnimPart(0x4d)
+004722c0	Global::uses_waveOutReset	Global	snd_ResetDevice	cf4 snd_ResetDevice: waveOutReset and unprepare every slot header; the one unnamed call of wave_ReleaseIfIdle where cf4's calls snd_ResetDevice (Match-Cf4Handlers -AnyName), bodies read and agree

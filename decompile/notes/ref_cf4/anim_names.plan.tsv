@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+00488c20	OMAnimation::uses_FUN_004197f0_2	OMAnimation	anim_InitFromASEQ	cf4 anim_InitFromASEQ: the same steps (parse the ASEQ data (loadAOData; cf4 anim_ParseASEQHeader), malloc the frame buffer, setSequence(0, 1), then anim_StartSequence); called by the OMAnimation constructors
+0048dd80	OMAnimation::uses_str_System_font_6	OMAnimation	anim_StartSequence	cf4 anim_StartSequence: skips the leading command entries (negative ids) of the sequence table, computes the cel pointer, sets the bounds, and for depths below 9 clears the palette fields (else caches the palette); 5th Grade adds the (x, y) position arguments (0x2b67 = default)

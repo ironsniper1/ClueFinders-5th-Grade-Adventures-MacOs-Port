@@ -1,0 +1,13 @@
+address	class	name	mode	note
+00420f60	OMMultiTrinket	freezeTrinket	rename	Engine name: OMMultiTrinket::freezeTrinket in TLCLLShelldll.dll @ 10007640 (matched by calls, 8/8 instructions); private: static void __cdecl OMMultiTrinket::freezeTrinket(class TrinketRecord *)
+00421070	OMMultiTrinket	hideTrinket	rename	Engine name: OMMultiTrinket::hideTrinket in TLCLLShelldll.dll @ 10007710 (matched by calls, 8/8 instructions); private: static void __cdecl OMMultiTrinket::hideTrinket(class TrinketRecord *)
+00422150	OMMultiTrinket	showTrinket	rename	Engine name: OMMultiTrinket::showTrinket in TLCLLShelldll.dll @ 10008430 (matched by calls, 8/8 instructions); private: static void __cdecl OMMultiTrinket::showTrinket(class TrinketRecord *)
+00422e70	OMMultiTrinket	stampTrinket	rename	Engine name: OMMultiTrinket::stampTrinket in TLCLLShelldll.dll @ 10008e00 (matched by calls, 8/8 instructions); private: static void __cdecl OMMultiTrinket::stampTrinket(class TrinketRecord *)
+00422ea0	OMMultiTrinket	thawTrinket	rename	Engine name: OMMultiTrinket::thawTrinket in TLCLLShelldll.dll @ 10008e20 (matched by calls, 8/8 instructions); private: static void __cdecl OMMultiTrinket::thawTrinket(class TrinketRecord *)
+00423ea0	OMMultiTrinket	unstampTrinket	rename	Engine name: OMMultiTrinket::unstampTrinket in TLCLLShelldll.dll @ 10009b30 (matched by calls, 8/8 instructions); private: static void __cdecl OMMultiTrinket::unstampTrinket(class TrinketRecord *)
+004256b0	RAnimation	mouseUp	rename	Engine name: RAnimation::mouseUp in TLCLLShelldll.dll @ 1000d1b0 (matched by strings, 82/74 instructions); private: virtual void __thiscall RAnimation::mouseUp(void)
+00460fe0	RCompositeAction	pauseAction	rename	Engine name: RCompositeAction::pauseAction in TLCLLShelldll.dll @ 10018620 (matched by calls, 3/3 instructions); private: static void __cdecl RCompositeAction::pauseAction(class Action *)
+00461050	RCompositeAction	resumeAction	rename	Engine name: RCompositeAction::resumeAction in TLCLLShelldll.dll @ 10018670 (matched by calls, 3/3 instructions); private: static void __cdecl RCompositeAction::resumeAction(class Action *)
+0047db80	OMNListBox	lostFocus	rename	Engine name: OMNControl::lostFocus in ompp32x.tlc @ 10003820 (matched by exact, 6/6 instructions); protected: virtual void __thiscall OMNControl::lostFocus(void)
+0047db90	OMNListBox	receivedFocus	rename	Engine name: OMNControl::receivedFocus in ompp32x.tlc @ 10003830 (matched by exact, 6/6 instructions); protected: virtual void __thiscall OMNControl::receivedFocus(void)
+004817c0	OMMenu	initMenu	rename	Engine name: OMMenu::initMenu in ompp32x.tlc @ 10019fe0 (matched by exact, 6/6 instructions); public: virtual void __thiscall OMMenu::initMenu(void)

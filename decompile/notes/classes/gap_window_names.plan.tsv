@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+0046def0	Global::return_0x1_4	Global	OMSysIsColor	engine name OMSysIsColor (ompp32x.tlc 10025060, 2 instructions): the only automatic name between OMSysNumColors and OMSysBeep, which the DLL export order also has around it; MOV EAX,1; RET, 2 instructions as in the DLL
+0046bfa0	Global::callback_of_str_OM_APP_ICON_SMALL_2	Global	task_ComparePriority	cf4 task_ComparePriority [sure]: the same sort predicate on task priority (+4), a.priority <= b.priority; passed as the task list sort predicate in the app startup
+0046a610	Global::callback_of_str_OM_OMWindowChildClass	Global	vcall_0x28	role name, same convention as vcall_8 / vcall_0xc: only calls this's vtable +0x28; installed as a window link
+0046a620	Global::callback_of_str_OM_OMWindowChildClass_2	Global	vcall_0x2c	role name, same convention: only calls this's vtable +0x2c
+0046bf80	Global::callback_of_str_DirectDrawEnumerateExA	Global	ddraw_EnumDevices_cb	role name: the DirectDrawEnumerateExA callback: clears the context and returns 0 (stop enumerating)
+00484600	Global::callback_of_str_OM_OMWindowChildClass_3	Global	trinket_CompareZ_cb	role name: sort predicate a->trGetZ() <= b->trGetZ() (OMTrinket slot 26 = trGetZ), used as the OMTrinketWindow trinket order
+00487410	Global::leaf_read_globals_write_fields_50	Global	trNormalize_Axis	role name: trNormalize calls it once per axis (x then y) for corralled trinkets: steps the position, clamps it into [min, max] and records the overshoot and an out-of-range flag
+004878f0	Global::helper_OffsetRect_str_mouseDown	Global	sob_ReadIntArgs2	role name: reads two script arguments with Script::nextArg and atoi into the two outputs; used by sobPlace and sobOffset (the x, y pair)
+00467ed5	Global::helper_switchD_00467e6e_caseD	Global	OMWindow_getFrameMetrics_tail	role name [likely]: the shared tail of the switch that the decompiler splits off; stores three words into the returned struct; the only automatic name between bringToTop and getMouse, where the DLL has OMWindow::getFrameMetrics returning a struct
+0046b236	Global::helper_switchD_0046b163_caseD	Global	OMApp_getFrameMetrics_tail	role name [likely]: the same kind of switch tail storing four words; the only automatic name between awake and isDirectDrawAvailable, where the DLL has OMApp::getFrameMetrics returning a struct

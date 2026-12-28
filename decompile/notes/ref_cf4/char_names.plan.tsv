@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0042b210	Global::uses_FUN_17	Global	char_AddGlobalSpeechEntry	cf4 char_AddGlobalSpeechEntry: the same record (new 8 bytes: +2 = arg 1, +0 = arg 2, +4 = arg 3) added to the shared speech list (DAT_004d4aec); called by RCharacter::readSpeechMap (cf4: by rsc_Init reading audio.map)
+0042c1a0	Global::leaf_read_globals_read_fields_2	Global	char_ShortEquals	cf4 char_ShortEquals: predicate *(short*)entry == value; char_Speak uses it for its list lookups
+0042c7c0	RCharacter::uses_set_field_0x18_FUN_0044ce70_3	RCharacter	char_PlaySpeechSound	role name: called by char_Speak; loads the speech WAVE through the cue-wave loader (DAT_004d8f78 = rsc_LoadCueWave), wraps it in an OMWaveSound and plays it with a done link (0042e6d0)
+0042e6d0	Global::str_finished_2	RCharacter	char_OnSpeechFinished	role name: the done link char_PlaySpeechSound installs; frees the link (+0x1c0) and the sound (+0x154), resumeBkgdLoading, fires 'finished' and removes the character from the speaking list (DAT_004d4aa4)

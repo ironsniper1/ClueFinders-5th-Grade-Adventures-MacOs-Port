@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+0044b930	Global::uses_FUN_0044e560	Global	startup_Main	cf4 startup_Main: the same sequence (palette hook, save_GetDataFilePath, worldport_SetSaveFileName, save_LoadGlobalSettings, startup_CheckSystemAndDisplay, clock/srand, rsc_Init, app_CreateMainWindows, app_InstallSoundHooks, register commands, run loop, then the shutdown calls, worldport_SaveAndClose)
+0044d9f0	Global::uses_FUN_0044ce70_str_ResumeSound	Global	sfx_KillAll	cf4 sfx_KillAll: sfx_FreeRecord on every record of the sound list, then clears the list; at the same place in startup_Main's shutdown
+0044bd30	Global::uses_FUN_00440d50	Global	rsc_Shutdown	cf4 rsc_Shutdown: clears char_SetSpeechStartLink/Link2 and releases the archives (here RResourcePort::shutdown)
+00448080	Global::uses_FUN_0043e390	Global	app_ShutdownGlobals	cf4 app_ShutdownGlobals [likely]: clears the laptrap global link first, then deletes the global dialog, cursor and app objects created at startup
+004441c0	Global::uses_FUN_004438f0	Global	scene_Shutdown	role name: deletes the music sound (slot 0) and its stream (slot 4) and removes the scene tasks, as cf4 scene_StopMusic does at the same place in startup_Main, then frees every global timer
+004438f0	Global::call_DeleteMenu_str_CURSOR_14	Global	globalTimer_Free_cb	role name: frees a global timer's name (+0x10) and event (+0x14); scene_Shutdown runs it over the timer list
+004458b0	Global::uses_FUN_004305b0	Global	globalTimer_InstallTask	role name: creates the OMTask whose callback is globalTimer_TickAll and adds it to the app's task list; called by startup_Main
+00447ec0	Global::str_MVAdExit_smk	Global	app_RunAndPlayExitMovie	role name: OMApp::run (the message loop, cf4 app_RunMessageLoop_fwd at the same place in startup_Main), then stops sound and plays MVAdExit.smk
+0044e560	Global::uses_FUN_0041efa0	Global	app_InstallPaletteFilter	role name: installs the palette filter in aoBackground, laptrap and the global hook; the first call of startup_Main, where cf4 calls app_InstallPaletteFade
+0044d280	Global::uses_FUN_timeGetTime_5	Global	sfx_DeleteThread	role name: deletes the YThread kept beside the sound-record list (DAT_004d6c10); called by startup_Main during shutdown

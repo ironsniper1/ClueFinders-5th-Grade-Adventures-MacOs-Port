@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+00408ef0	Global::get_field_0x158_2	Global	answer_GetDropLink	role name: returns +0x158, the link answer_SetDropLink replaces (delete the old one, store a clone of the new one); in the RAnswer accessor block
+00409090	Global::get_field_0x15c_2	Global	answer_GetLink114	role name: returns +0x15c, the link answer_SetLink114 replaces; the getter half of that pair, in the RAnswer accessor block
+0041eee0	Global::get_field_0x144_2	EffectsWindow	isIgnoringDoubleClicks	engine name EffectsWindow::isIgnoringDoubleClicks (TLCLLShelldll.dll 10005c50, 2 instructions = 2 here): returns +0x144, the flag EffectsWindow::setIgnoreDoubleClicks (DLL 10005d10) stores and mouseDblClick tests

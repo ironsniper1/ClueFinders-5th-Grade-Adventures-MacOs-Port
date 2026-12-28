@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+00433990	Global::call_DeleteMenu_str_CURSOR_11	RGraph	graph_FreeSeries_cb	role name: frees a series record's value array (+0x10) and point array (+0x14); ~RGraph runs it over the series list
+00433a00	RGraph::leaf_read_globals_read_fields_loop_3	RGraph	graph_GetPoint	role name: (series 1..count +0x100, index 0..+0xdc) returns the value from the series' value array; called by the script getter get_point
+004339e0	Global::call_FUN_00433a00	RGraph	graph_GetPoint1	role name: graph_GetPoint for series 1
+00433ab0	Global::leaf_read_globals_read_fields_loop_4	RGraph	graph_GetPoints	role name: (series, start, out, count) copies count values of a series from start into out, stopping at the point count +0xdc
+00433a80	Global::call_FUN_00433ab0	RGraph	graph_GetPoints1	role name: graph_GetPoints for series 1
+00433b80	RGraph::calls_unnamed_read_globals_read_fields_loop_3	RGraph	graph_SetPoint	role name: (series, index, value) stores a value (0..+0xe0) and its screen point; called by the script setter set_point and play_setPoints
+00433b50	Global::call_FUN_00433b80	RGraph	graph_SetPoint1	role name: graph_SetPoint for series 1
+00433c80	Global::calls_unnamed_read_globals_read_fields_loop_4	RGraph	graph_SetPoints	role name: (series, start, values, count) stores count values (each 0..+0xe0) with their screen points scaled to the bounds (slot 0x44)
+00433c50	Global::call_FUN_00433c80	RGraph	graph_SetPoints1	role name: graph_SetPoints for series 1
+00433db0	RGraph::calls_unnamed_read_globals_write_fields_6	RGraph	graph_SetNoDisplayedPoints	role name: stores noDisplayedPoints clamped to 0..+0xdc and invalidates; called by the script setter set_noDisplayedPoints

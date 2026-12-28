@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+004770b0	Global::helper_FUN_00442c10_FUN_0044ce70_FUN_00442c10	Global	rsc_FindResource	cf4 rsc_FindResource [sure]: (short id, type name): finds the type table first, then binary-searches the sorted id entries (6-byte entries here) and returns the entry, the same steps
+00477200	Global::helper_FUN_00442c10_FUN_0044ce70_FUN_00442c10_str_help_m	Global	rsc_FindTypeTable	cf4 rsc_FindTypeTable: (type name) returns the table from the list DAT_004d899c; rsc_FindResource calls it first, as cf4 rsc_FindResource calls rsc_FindTypeTable
+00481d70	Global::helper_CreatePopupMenu_wrap_GetMenuState	Global	menu_MarkMnemonic	cf4 menu_MarkMnemonic [sure]: (text, key) returns a new copy of the text with '&' inserted before the first occurrence of the key character; used by the popup menu builders
+0047b120	Global::callback_of_api_GetDC_EnumFontFamiliesA	Global	ttfont_EnumProc	cf4 ttfont_EnumProc: the EnumFontFamiliesA callback, the same prototype bool (int, undefined4, byte, uint *); its address is taken in api_GetDC_EnumFontFamiliesA

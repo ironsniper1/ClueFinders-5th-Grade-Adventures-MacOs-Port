@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+0041f4a0	Global::uses_DeleteMenu_str_CURSOR_16	Global	OMList_Remove_0041f4a0	cf4 OMList_Remove family (cf4 OMList_Remove_00402f94, used on the app task list): finds the node holding the item, unlinks it, decrements the count (+0x1c) and moves any iterator (+0xc..) off it; returns the item or 0
+00440ce0	Global::uses_DeleteMenu_str_CURSOR_33	Global	rsc_SetDLLDir	role name: replaces the heap string DAT_004d5be0 with a copy of the argument; RResourcePort::cacheDLL and cacheDLLInBkgd prepend that string to the DLL name, and rsc_Init sets it
+00435690	RIWS2Map::uses_DeleteMenu_str_CURSOR_31	RIWS2Map	iws2map_SetFinishedLink	role name: the link setter for RIWS2Map +0x168, the link the map's finish routine fires; IWS2MapAction::start sets it
+004352d0	Global::get_field_0x168_3	Global	iws2map_GetFinishedLink	role name: returns the finished link (+0x168), the getter partner of iws2map_SetFinishedLink
+00435310	RIWS2Map::str_finished_3	RIWS2Map	iws2map_Finish	role name: ends the current move (clears the move list at +0x1b0, flag +0x12c) and fires the finished link (+0x168); called by RIWS2Map::play_interruptMove
+00435540	RIWS2Map::uses_FUN_004197f0_10	RIWS2Map	iws2map_AddAnimation	role name: loads an animation by ID through the animation loader hook (DAT_004d8f54), creates an OMAnimation, places it unless x/y are the default 0x2b67, and adds it as a child (addTrinket); used by play_addGraphicOverlay and set_mapGraphicID
+00413cf0	Global::call_DeleteMenu_str_CURSOR_2	Global	xml_FreeAttribute_cb	role name: ~OMXMLNode's per-item callback for its first list (+0x8): frees both strings of the pair
+00413d20	Global::call_DeleteMenu_str_CURSOR_3	Global	xml_FreeString_cb	role name: ~OMXMLNode's per-item callback for its second list (+0x28): frees the string
+004107c0	Global::call_DeleteMenu_str_CURSOR	Global	gridContainer_FreeString_cb	role name: frees the string of one list entry; RGridContainer::play_dumpAnswerMatches passes it to its list ForEach
+0041c5a0	Global::call_DeleteMenu_str_CURSOR_5	Global	vContainer_FreeString_cb	role name: frees the string of one list entry; RVerticalContainer::play_dumpAnswerMatches passes it to its list ForEach

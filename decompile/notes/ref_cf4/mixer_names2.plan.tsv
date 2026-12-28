@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+00472010	Global::helper_waveOutReset_api_waveOutReset_waveOutUnprepareHea	Global	snd_UnmixSound	role name (cf4 snd_UnmixSound has the same role): for each ring slot already mixed (from DAT_004d8888) that is not yet played, removes the given sound from the slot by rebuilding it from the slot's other sound (memcpy at full volume, snd_CopySamples when scaled) or the remaining mix; cf4 subtracts instead, so the body differs

@@ -1,0 +1,30 @@
+vtbl	slot	name	evidence
+ActionContainer_vtbl	12	actionFinished	abstract slot (_purecall); every named override agrees: RCompositeAction @ 00460e70, RQueue @ 004613a0
+OMCanvas_vtbl	0	isA	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479dc0, OMMemCanvas @ 0046e8a0
+OMCanvas_vtbl	1	getHeight	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479610, OMMemCanvas @ 0046e8c0
+OMCanvas_vtbl	2	getWidth	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479630, OMMemCanvas @ 0046e8d0
+OMCanvas_vtbl	3	setBkgdColor	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479720, OMMemCanvas @ 0046e4a0
+OMCanvas_vtbl	5	setupToDraw	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 004799c0, OMMemCanvas @ 0046e760
+OMCanvas_vtbl	6	resetAfterDraw	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 004796c0, OMMemCanvas @ 0046e640
+OMCanvas_vtbl	7	setupToBlt	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479870, OMMemCanvas @ 0046e690
+OMCanvas_vtbl	8	resetAfterBlt	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479650, OMMemCanvas @ 0046e600
+OMCanvas_vtbl	9	activatePalette	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 004790c0, OMMemCanvas @ 0046e550
+OMCanvas_vtbl	10	deactivatePalette	abstract slot (_purecall); every named override agrees: OMWndCanvas @ 00479600
+OMFont_vtbl	1	getAscent	abstract slot (_purecall); every named override agrees: OMTTFont @ 0047add0, OMNFNTFont @ 0047aa40, OMSysFont @ 0047a250
+OMFont_vtbl	2	getDescent	abstract slot (_purecall); every named override agrees: OMTTFont @ 0047ae20, OMNFNTFont @ 0047aa50, OMSysFont @ 0047a2a0
+OMFont_vtbl	3	getLeading	abstract slot (_purecall); every named override agrees: OMTTFont @ 0047aec0, OMNFNTFont @ 0047aa60, OMSysFont @ 0047a2f0
+OMFont_vtbl	4	getWidth	abstract slot (_purecall); every named override agrees: OMTTFont @ 0047afe0, OMNFNTFont @ 0047a690, OMSysFont @ 0047a390
+OMFont_vtbl	7	getRect	abstract slot (_purecall); every named override agrees: OMTTFont @ 0047af10, OMNFNTFont @ 0047a580, OMSysFont @ 0047a340
+OMFont_vtbl	10	isA	abstract slot (_purecall); every named override agrees: OMTTFont @ 0047b1c0, OMNFNTFont @ 0047aa30, OMSysFont @ 0047a450
+OMIStream_vtbl	0	isA	abstract slot (_purecall); every named override agrees: OMIStreamFile @ 00476b80, OMIStreamDLL16 @ 00474360, OMIStreamRes @ 004809e0
+OMIStream_vtbl	2	getData	abstract slot (_purecall); every named override agrees: OMIStreamFile @ 00476840, OMIStreamDLL16 @ 00473e10, OMIStreamRes @ 004807d0
+OMIStream_vtbl	3	reset	abstract slot (_purecall); every named override agrees: OMIStreamFile @ 00476b30, OMIStreamDLL16 @ 00474200, OMIStreamRes @ 00480980
+OMScriptableObject_vtbl	1	copy	abstract slot (_purecall); every named override agrees: PropertyAction @ 004598f0, CharacterSpeechAction @ 004598f0, IWS2MapAction @ 004598f0, BackPackOpenAction @ 004598f0 (+31 more)
+OMSound_vtbl	1	isA	abstract slot (_purecall); every named override agrees: OMWaveSound @ 00471e10
+OMTrinket_vtbl	1	copy	abstract slot (_purecall); every named override agrees: OMAnimation @ 00489660, RAnimation @ 004254d0, BigOleButton @ 00489660, RPButton @ 00489660 (+2 more)
+OMTrinket_vtbl	63	trDraw	abstract slot (_purecall); every named override agrees: OMAnimation @ 00489c20, RAnimation @ 00489c20, BigOleButton @ 00489c20, RPButton @ 00489c20 (+2 more)
+RContainer_vtbl	71	acceptsAnswer	abstract slot (_purecall); every named override agrees: RGridContainer @ 00410860, RAttributeContainer @ 00406fb0, RVerticalContainer @ 0041c600, RStackingContainer @ 0041ac20
+RContainer_vtbl	72	isFull	abstract slot (_purecall); every named override agrees: RAttributeContainer @ 004072f0, RVerticalContainer @ 0041c820, RStackingContainer @ 0041add0
+RContainer_vtbl	73	isSolved	abstract slot (_purecall); every named override agrees: RGridContainer @ 00410b20, RAttributeContainer @ 00407330, RVerticalContainer @ 0041c8c0, RStackingContainer @ 0041ae70
+RContainer_vtbl	74	placeAnswer	abstract slot (_purecall); every named override agrees: RGridContainer @ 004101e0, RAttributeContainer @ 00406cd0, RVerticalContainer @ 0041bd50, RStackingContainer @ 0041a8c0
+RContainer_vtbl	75	unplaceAnswer	abstract slot (_purecall); every named override agrees: RGridContainer @ 004104b0, RStackingContainer @ 0041a9f0

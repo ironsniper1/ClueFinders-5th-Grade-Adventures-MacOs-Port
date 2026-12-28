@@ -1,0 +1,7 @@
+address	name	evidence
+004d47f4	g_answerGoHomeSound	set by script command SetAnswerGoHomeSound (atoi of its argument)
+004d47f6	g_answerPickUpSound	set by script command SetAnswerPickUpSound (atoi of its argument)
+004d47f8	g_answerSnapSound	set by script command SetAnswerSnapSound (atoi of its argument)
+004d1538	g_corralTrinketNormalization	set by script command SetCorralTrinketNormalization (atoi of its argument)
+004d15a4	g_useEmbeddedAnimationCoordinates	set by script command SetUseEmbeddedAnimationCoordinates (atoi of its argument)
+004d6c0c	g_scriptFile	FILE * opened by script command OpenFile, written by WriteToFile, closed by CloseFile

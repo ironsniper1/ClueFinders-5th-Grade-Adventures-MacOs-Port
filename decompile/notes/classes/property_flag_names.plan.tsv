@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+00450080	Global::get_field_0x4_3	Global	property_IsSaved	role name: returns the property's +4 flag; save_WriteGlobalSetting writes a property's name and value only when it is set, and clone copies it; sits between property_GetLinkC and property_GetLink10
+0043efa0	OMTrinket::trinket_GetWindowField80	OMTrinket	trinket_GetWindowField10c	role name (corrects trinket_GetWindowField80, which named the field after Ghidra's field_0x28[1].field_0x80): returns +0x10c of the trinket's window (+0x28)

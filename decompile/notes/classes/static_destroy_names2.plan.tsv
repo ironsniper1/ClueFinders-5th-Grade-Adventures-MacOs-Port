@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+00484030	Global::do_nothing_63	Global	atexit_destroy_static_004d8f20	empty destructor of the function-static colour record (DAT_004d8f20..28, all -1) in OMTBackground::bkRestore, registered with _atexit there

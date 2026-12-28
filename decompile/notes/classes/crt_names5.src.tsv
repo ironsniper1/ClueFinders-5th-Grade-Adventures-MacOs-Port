@@ -1,0 +1,50 @@
+current	name	evidence
+uses_wrap_LeaveCriticalSection_2	__read	MSVC 6 CRT _read(fh, buf, cnt): fh < _nhandle and FOPEN -> _lock_fhandle, _read_lk, _unlock_fhandle
+uses_ReadFile	__read_lk	MSVC 6 CRT _read_lk: reads with ReadFile through the handle's osfile entry (0x24-byte ioinfo)
+helper_str_dddd_MMMM_dd_yyyy_str_not_found_str_Script_to	_memcpy	MSVC CRT memcpy (memcpy.asm, the same code as memmove at 004a3e20): copies backwards when the ranges overlap
+uses_wrap_LeaveCriticalSection_3	__write	MSVC 6 CRT _write(fh, buf, cnt): _lock_fhandle, _write_lk, _unlock_fhandle
+uses_WriteFile	__write_lk	MSVC 6 CRT _write_lk: WriteFile, with the text-mode LF -> CRLF conversion
+uses_wrap_LeaveCriticalSection_4	__lseek	MSVC 6 CRT _lseek(fh, pos, mthd): _lock_fhandle, _lseek_lk, _unlock_fhandle
+uses_SetFilePointer	__lseek_lk	MSVC 6 CRT _lseek_lk: _get_osfhandle (-1 -> errno EBADF 9), SetFilePointer
+uses_amsg_exit_4	__ioinit	MSVC 6 CRT _ioinit: malloc(32 * 0x24) for __pioinfo[0] (_amsg_exit(_RT_LOWIOINIT 0x1b) on failure), _nhandle = 32, then the inherited and standard handles
+uses_DeleteCriticalSection_2	__ioterm	MSVC 6 CRT _ioterm: deletes each ioinfo lock (+0xc) and frees every __pioinfo block
+uses_set_field_0x14_3	__XcptFilter	MSVC 6 CRT _XcptFilter(xcptnum, pxcptinfo): xcptlookup in _getptd()->_pxcptacttab, then the signal action
+part_of_set_field_0x14	_xcptlookup	MSVC 6 CRT winxfltr.c xcptlookup(xcptnum, pxcptacttab): linear search of the 3-int XCPT_ACTION table (_XcptActTabCount)
+part_of_entry	__wincmdln	MSVC 6 CRT _wincmdln: __mbctype_initialized or _setmbcp, then skip the program name (quoted or not) of _acmdln
+uses_amsg_exit_5	__setenvp	MSVC 6 CRT _setenvp: _setmbcp if needed, count and copy the strings of _aenvptr
+uses_amsg_exit_6	__setargv	MSVC 6 CRT _setargv: GetModuleFileNameA(NULL, _pgmname, MAX_PATH 0x104), then parse_cmdline twice
+part_of_amsg_exit	_parse_cmdline	MSVC 6 CRT stdargv.c parse_cmdline(cmdstart, argv, args, numargs, numchars): *numchars = 0, *numargs = 1, program name quoted or not
+uses_str_dddd_MMMM_dd_yyyy_str_not_found_str_Script_to	___crtGetEnvironmentStringsA	MSVC 6 CRT __crtGetEnvironmentStringsA: GetEnvironmentStringsW (WideCharToMultiByte) or GetEnvironmentStrings, remembered in a static flag
+uses_wrap_HeapAlloc	__heap_init	MSVC 6 CRT _heap_init(mtflag): _crtheap = HeapCreate(mtflag == 0, 0x1000, 0), then __sbh_heap_init (HeapDestroy on failure)
+wrap_HeapAlloc	___sbh_heap_init	MSVC 6 CRT __sbh_heap_init: __sbh_pHeaderList = HeapAlloc(_crtheap, 0, 16 * sizeof(HEADER) 0x140), counts reset
+api_VirtualFree_HeapFree	__heap_term	MSVC 6 CRT _heap_term: VirtualFree (decommit, release) each region of __sbh_pHeaderList, then HeapDestroy
+str_R6009_not_enough_space_for_environment	__GET_RTERRMSG	MSVC 6 CRT crt0msg.c _GET_RTERRMSG(rterrnum): looks rterrnum up in the rterrs table (number, message pairs; the first message is "R6009 - not enough space for environment")
+callback_of_local_unwind2	__unwind_handler	MSVC CRT exsup.asm _unwind_handler: during an unwind (ExceptionFlags & 6) sets the dispatcher context and returns ExceptionCollidedUnwind (3)
+helper_local_unwind2_global_unwind2	__NLG_Notify	MSVC CRT exsup.asm _NLG_Notify: stores the destination into __NLG_Destination for the debugger
+uses_RaiseException	__raise_exc	MSVC 6 CRT fpexcept.c _raise_exc: fills the _FPIEEE_RECORD, maps the flags to STATUS_FLOAT_* (0xc000008f inexact, ...) and calls RaiseException
+helper_return_0_RaiseException	__handle_exc	MSVC 6 CRT fpexcept.c _handle_exc(flags, presult, cw): tries the masked default for each exception flag
+uses_return_0	__umatherr	MSVC 6 CRT fpexcept.c _umatherr: exc.name = _get_fname(opcode); none -> restore the control word, _set_errno(type), return the result
+part_of_return	__get_fname	MSVC 6 CRT fpexcept.c _get_fname(opcode): looks the opcode up in the (opcode, name) table _functname
+uses_amsg_exit_7	__set_new_handler	MSVC 6 CRT _set_new_handler(pnh): under _lock(_HEAP_LOCK 9) swaps _pnhHeap and returns the old handler
+helper_nh_malloc_HeapAlloc	__callnewh	MSVC 6 CRT _callnewh(size): calls _pnhHeap(size) if set, 1 when it returned nonzero
+api_HeapReAlloc_HeapAlloc	___sbh_alloc_new_region	MSVC 6 CRT __sbh_alloc_new_region: a full header list grows by HeapReAlloc to (size + 16) * sizeof(HEADER) (0x14)
+api_VirtualAlloc	___sbh_alloc_new_group	MSVC 6 CRT __sbh_alloc_new_group(pHeader): finds the first free group bit, commits it with VirtualAlloc and links its 63 lists
+part_of_HeapAlloc	___sbh_resize_block	MSVC 6 CRT __sbh_resize_block(pHeader, pvAlloc, intNew): the new size (intNew + 0x17) & ~0xf within the 0x8000-byte group
+uses_VirtualFree_2	___sbh_heapmin	MSVC 6 CRT __sbh_heapmin: decommits the deferred free group (__sbh_pHeaderDefer, __sbh_indGroupDefer * 0x8000) with VirtualFree
+api_IsBadWritePtr	___sbh_heap_check	MSVC 6 CRT __sbh_heap_check: IsBadWritePtr over the header list, then validates each region
+uses_amsg_exit_20	___loctotime_t	MSVC 6 CRT dtoxtime.c __loctotime_t(yr, mo, dy, hr, mn, sc, dstflag): yr -= 1900, valid only for 70..138, _days[mo] + dy with the leap year test
+helper_EnterCriticalSection_allshl_wrap_LeaveCriticalSec	__getbuf	MSVC 6 CRT _getbuf(stream): _cflush++, malloc(_INTERNAL_BUFSIZ 0x1000); on failure _IONBF (4) and the 2-byte _charbuf
+helper_str_PLAYER_END_str_GLOBAL_END_str_debug_txt_str_S_2	__isatty	MSVC CRT _isatty(fh): fh < _nhandle and osfile & FDEV (0x40)
+uses_InterlockedIncrement_4	_wctomb	MSVC 6 CRT wctomb: the __unguarded_readlc_active / _SETLOCALE_LOCK (0x13) guard around _wctomb_lk
+uses_WideCharToMultiByte	__wctomb_lk	MSVC 6 CRT _wctomb_lk(s, wchar): NULL -> 0; C locale -> one byte if < 0x100; else WideCharToMultiByte
+uses_InterlockedIncrement_5	_mbtowc	MSVC 6 CRT mbtowc: the __unguarded_readlc_active / _SETLOCALE_LOCK (0x13) guard around _mbtowc_lk
+uses_MultiByteToWideChar	__mbtowc_lk	MSVC 6 CRT _mbtowc_lk(pwc, s, n): C locale -> widen one byte; else MultiByteToWideChar
+uses_EnterCriticalSection_6	_ungetc	MSVC 6 CRT ungetc: _lock_file, _ungetc_lk, _unlock_file
+part_of_set_field_0x14_str_KERNEL32_3	__abstract_cw	MSVC CRT ieee87.c _abstract_cw: x87 control word -> abstract (IEM_INVALID 1 -> _EM_INVALID 0x10, IEM_ZERODIVIDE 4 -> 8, IEM_OVERFLOW 8 -> 4, ... plus rounding and precision)
+part_of_set_field_0x14_str_KERNEL32_4	__hw_cw	MSVC CRT ieee87.c _hw_cw: the reverse mapping, abstract -> x87 control word (_EM_INVALID 0x10 -> 1, ...)
+leaf_read_globals_45	__abstract_sw	MSVC CRT ieee87.c _abstract_sw: the x87 status word's exception bits -> abstract, the short form of _abstract_cw
+part_of_add	__ZeroTail	MSVC CRT intrncvt.c _ZeroTail(man, nbit): tests that every mantissa bit from nbit on is zero (nbit / 32 words, 3-word _LDBL12 mantissa)
+uses_add_4	__IncMan	MSVC CRT intrncvt.c _IncMan(man, nbit): adds 1 at bit nbit with carry into the higher words (__addl)
+uses_add_5	__RoundMan	MSVC CRT intrncvt.c _RoundMan(man, precision): if the bit after precision is set and the tail is not zero, _IncMan
+uses_ExceptionList_2	___crtLCMapStringA	MSVC 6 CRT a_map.c __crtLCMapStringA: picks LCMapStringW or LCMapStringA once, under an __except_handler3 frame (strncnt at 004a7760 follows it as in a_map.c)
+uses_ExceptionList_5	___crtGetStringTypeA	MSVC 6 CRT a_str.c __crtGetStringTypeA: GetStringTypeW through MultiByteToWideChar, or GetStringTypeA, under an __except_handler3 frame

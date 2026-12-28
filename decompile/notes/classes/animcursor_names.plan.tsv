@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+004a03b0	OMAnimCursor::vf69	OMAnimCursor	trSetCorralNormalization	engine name OMAnimCursor::trSetCorralNormalization (TLCLLTrinketcore.dll 100147a0, 4 instructions = 4 here): the next method after trMakeAllDirty in both; forwards to the wrapped animation (+0xe8) field +0x34, which OMTrinket::trSetCorralNormalization (10002170) stores
+004a03c0	OMAnimCursor::vf70	OMAnimCursor	trGetCorralNormalization	engine name OMAnimCursor::trGetCorralNormalization (TLCLLTrinketcore.dll 100147b0, 3 instructions = 3 here): reads the wrapped animation's +0x34

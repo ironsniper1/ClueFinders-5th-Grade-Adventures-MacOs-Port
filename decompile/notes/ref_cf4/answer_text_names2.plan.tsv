@@ -1,0 +1,13 @@
+address	expect	class	name	evidence
+0040cd70	Global::uses_FUN_00423ed0_4	Global	dgtAnswer_SetText1	cf4 dgtAnswer_SetText1: text_SetString on text part 3, then updateBox (cf4 multi_RecalcBounds)
+0040d0e0	Global::uses_FUN_00423ed0_10	Global	dgtAnswer_SetText2	cf4 dgtAnswer_SetText2: text_SetString on text part 4, then updateBox
+00412290	Global::uses_get_field_0xe0_3	Global	gtAnswer_GetText	cf4 gtAnswer_GetText: getText of the text part (2)
+0040c9a0	Global::uses_FUN_00423ed0	Global	dgtAnswer_SetFont	role name: sets the font object on text parts 3 and 4 (with the colour index unless -1), then updateBox; the dgtAnswer_SetFontNFNT/TrueType setters pass the font they get
+00412480	Global::uses_FUN_00423ed0_17	Global	gtAnswer_SetFont	role name: sets the font object on the text part (2) with the colour index unless -1, then updateBox
+00412240	Global::uses_get_field_0xe8_2	Global	gtAnswer_GetFont	role name: getFont of the text part (2)
+0040c6b0	Global::uses_str_CharacterSpeechAction_str_RVerticalContainer_47	Global	dgtAnswer_GetText1Offset	role name: copies the point text1OffsetX/Y (+0x1a8) into a function-static point and returns it; the getter partner of dgtAnswer_SetText1Offset
+0040c840	Global::uses_str_CharacterSpeechAction_str_RVerticalContainer_48	Global	dgtAnswer_GetText2Offset	role name: the same for text2OffsetX/Y (+0x1b0)
+00412370	Global::uses_str_CharacterSpeechAction_str_RVerticalContainer_49	Global	gtAnswer_GetTextOffset	role name: the same for RGraphicTextAnswer textOffsetX/Y (+0x188)
+0040c740	Global::do_nothing_5	Global	atexit_destroy_static_004d4870	empty destructor of the function-static point of dgtAnswer_GetText1Offset, registered with _atexit there
+0040c8d0	Global::do_nothing_6	Global	atexit_destroy_static_004d4868	empty destructor of the function-static point of dgtAnswer_GetText2Offset, registered with _atexit there
+00412400	Global::do_nothing_7	Global	atexit_destroy_static_004d48d8	empty destructor of the function-static point of gtAnswer_GetTextOffset, registered with _atexit there

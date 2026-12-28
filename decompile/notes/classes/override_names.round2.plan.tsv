@@ -1,0 +1,27 @@
+address	expect	class	name	evidence
+004104d0	RGridContainer::uses_FUN_0040fe50_2	RGridContainer	copy	override: slot 1 of RGridContainer, where the base RContainer has copy
+00411a00	RGridContainer::part_of_FUN_00411a00	RGridContainer	SetDefaultCursor	override: slot 63 of RGridContainer, where the base RContainer has SetDefaultCursor
+0041c460	RVerticalContainer::uses_FUN_0041bb20_2	RVerticalContainer	copy	override: slot 1 of RVerticalContainer, where the base RContainer has copy
+00436580	RIWS2Map::uses_FUN_27	RIWS2Map	SetDefaultCursor	override: slot 63 of RIWS2Map, where the base OMMultiTrinket has SetDefaultCursor
+004376f0	Global::return_0_11	RIWS2Map	copy	override: slot 1 of RIWS2Map, where the base OMMultiTrinket has copy
+0043fa30	Global::return_0_13	Class_004ca56c	copy	override: slot 1 of Class_004ca56c, where the base OMMultiTrinket has copy
+00457b30	Global::uses_FUN_00457c70_FUN_4	Class_004ca95c	pause	override: slot 7 of Class_004ca95c, where the base Action has pause
+00457b80	Global::uses_FUN_00457c70_FUN_5	Class_004ca95c	resume	override: slot 8 of Class_004ca95c, where the base Action has resume
+0045aca0	BackPackAddItemAction::uses_FUN_00428e40	BackPackAddItemAction	pause	override: slot 7 of BackPackAddItemAction, where the base Action has pause
+0045acf0	BackPackAddItemAction::uses_FUN_00428fb0	BackPackAddItemAction	resume	override: slot 8 of BackPackAddItemAction, where the base Action has resume
+0045b0b0	BackPackCloseAction::uses_FUN_00428e40_2	BackPackCloseAction	pause	override: slot 7 of BackPackCloseAction, where the base Action has pause
+0045b100	BackPackCloseAction::uses_FUN_00428fb0_2	BackPackCloseAction	resume	override: slot 8 of BackPackCloseAction, where the base Action has resume
+0045b590	BackPackOpenAction::uses_FUN_00428e40_3	BackPackOpenAction	pause	override: slot 7 of BackPackOpenAction, where the base Action has pause
+0045b5e0	BackPackOpenAction::uses_FUN_00428fb0_3	BackPackOpenAction	resume	override: slot 8 of BackPackOpenAction, where the base Action has resume
+0045bee0	Global::do_nothing_32	CacheDLLAction	pause	override: slot 7 of CacheDLLAction, where the base Action has pause
+0045bf00	Global::do_nothing_33	CacheDLLAction	resume	override: slot 8 of CacheDLLAction, where the base Action has resume
+0045c1a0	Global::do_nothing_34	UncacheDLLAction	pause	override: slot 7 of UncacheDLLAction, where the base Action has pause
+0045c1c0	Global::do_nothing_35	UncacheDLLAction	resume	override: slot 8 of UncacheDLLAction, where the base Action has resume
+0045c4c0	Global::do_nothing_36	CacheResourceAction	pause	override: slot 7 of CacheResourceAction, where the base Action has pause
+0045c4e0	Global::do_nothing_37	CacheResourceAction	resume	override: slot 8 of CacheResourceAction, where the base Action has resume
+0045c7c0	Global::do_nothing_38	UncacheResourceAction	pause	override: slot 7 of UncacheResourceAction, where the base Action has pause
+0045c7e0	Global::do_nothing_39	UncacheResourceAction	resume	override: slot 8 of UncacheResourceAction, where the base Action has resume
+0045e9d0	IWS2MapAction::uses_RIWS2Map_play_pause	IWS2MapAction	pause	override: slot 7 of IWS2MapAction, where the base Action has pause
+0045ea20	IWS2MapAction::uses_RIWS2Map_play_resume	IWS2MapAction	resume	override: slot 8 of IWS2MapAction, where the base Action has resume
+00463110	SndWaveAction::uses_FUN_00457c70_FUN_14	SndWaveAction	pause	override: slot 7 of SndWaveAction, where the base Action has pause
+00463160	SndWaveAction::uses_FUN_00457c70_FUN_15	SndWaveAction	resume	override: slot 8 of SndWaveAction, where the base Action has resume

@@ -1,0 +1,134 @@
+struct	offset	name	evidence
+Class_004c819c	0x12c	homeX	read by Class_004c819c::get_homeX @ 00409fd0; stored by Class_004c819c::set_homeX @ 0040a2c0
+Class_004c819c	0x130	homeY	read by Class_004c819c::get_homeY @ 0040a000; stored by Class_004c819c::set_homeY @ 0040a300
+Class_004c819c	0x138	isUsingHotPoint	read by Class_004c819c::get_isUsingHotPoint @ 0040a0f0; stored by Class_004c819c::set_isUsingHotPoint @ 0040a3a0
+Class_004c819c	0x13c	attribute	read by Class_004c819c::get_attribute @ 00409ea0
+Class_004c819c	0x140	extraBottom	read by Class_004c819c::get_extraBottom @ 00409ee0
+Class_004c819c	0x144	extraLeft	read by Class_004c819c::get_extraLeft @ 00409f10
+Class_004c819c	0x148	extraRight	read by Class_004c819c::get_extraRight @ 00409f40
+Class_004c819c	0x14c	extraTop	read by Class_004c819c::get_extraTop @ 00409f70
+Class_004c819c	0x154	value	read by Class_004c819c::get_value @ 0040a180; stored by Class_004c819c::set_value @ 0040a430
+Class_004c819c	0x160	hotPointX	read by Class_004c819c::get_hotPointX @ 0040a030; stored by Class_004c819c::set_hotPointX @ 0040a340
+Class_004c819c	0x164	hotPointY	read by Class_004c819c::get_hotPointY @ 0040a070; stored by Class_004c819c::set_hotPointY @ 0040a370
+Class_004c819c	0x168	isUsed	read by Class_004c819c::get_isUsed @ 0040a0b0
+Class_004c819c	0x16c	goHomeSound	read by Class_004c819c::get_goHomeSound @ 00409fa0; stored by Class_004c819c::set_goHomeSound @ 0040a290
+Class_004c819c	0x16e	pickUpSound	read by Class_004c819c::get_pickUpSound @ 0040a120; stored by Class_004c819c::set_pickUpSound @ 0040a3d0
+Class_004c819c	0x170	snapSound	read by Class_004c819c::get_snapSound @ 0040a150; stored by Class_004c819c::set_snapSound @ 0040a400
+Class_004c8308	0x12c	lockCorrectAnswers	read by Class_004c8308::get_lockCorrectAnswers @ 0040b700; stored by Class_004c8308::set_lockCorrectAnswers @ 0040b7a0
+Class_004c8308	0x130	rejectIncorrectAnswers	read by Class_004c8308::get_rejectIncorrectAnswers @ 0040b730; stored by Class_004c8308::set_rejectIncorrectAnswers @ 0040b7d0
+Class_004c8308	0x150	answerCount	read by Class_004c8308::get_answerCount @ 0040b640
+Class_004c8308	0x154	enabled	read by Class_004c8308::get_enabled @ 0040b670
+Class_004ca9d4	0x3c	actionCount	read by Class_004ca9d4::get_actionCount @ 00459150
+Class_004cb6b4	0x34	isCorralled	read by OMMultiTrinket::get_isCorralled @ 004229c0; stored by OMMultiTrinket::set_isCorralled @ 00422d00
+OMAnimation	0x100	soundSync	read by RAnimation::get_soundSync @ 00426080; stored by RAnimation::set_soundSync @ 004264d0
+OMAnimation	0x10c	frameNotification	read by OMAnimation::get_frameNotification @ 0048ec80
+OMAnimation	0x110	repeatCount	read by RAnimation::get_repeatCount @ 00426050
+OMAnimation	0x12c	framerate	read by RAnimation::get_framerate @ 00425fe0; stored by RAnimation::set_framerate @ 00426460
+OMAnimation	0x154	sequence	read by OMAnimation::get_sequence @ 0048e910
+OMAnimation	0x184	drawDirection	read by OMAnimation::get_drawDirection @ 0048ecd0
+OMAnimation	0xfc	soundOn	read by OMAnimation::get_soundOn @ 0048e4e0
+OMMultiTrinket	0xd4	tracking	read by OMMultiTrinket::get_tracking @ 004229f0; stored by OMMultiTrinket::set_tracking @ 00422d30
+OMMultiTrinket	0xd8	userData	read by OMMultiTrinket::get_userData @ 00422a20; stored by OMMultiTrinket::set_userData @ 00422dc0
+RAnimation	0x1b8	frameNotification	read by RAnimation::get_frameNotification @ 00425fb0
+RAnimation	0x1bc	tracking	read by RAnimation::get_tracking @ 004260b0; stored by RAnimation::set_tracking @ 00426500
+RAnimation	0x1c0	userData	read by RAnimation::get_userData @ 004260e0; stored by RAnimation::set_userData @ 00426530
+RAttributeContainer	0x158	anchorAnswerAtPoint	read by RAttributeContainer::get_anchorAnswerAtPoint @ 00407a30; stored by RAttributeContainer::set_anchorAnswerAtPoint @ 00407c30
+RAttributeContainer	0x15c	doPixelCompare	read by RAttributeContainer::get_doPixelCompare @ 00407b50; stored by RAttributeContainer::set_doPixelCompare @ 00407ce0
+RAttributeContainer	0x160	highlighted	read by RAttributeContainer::get_highlighted @ 00407b80
+RAttributeContainer	0x164	attribute	read by RAttributeContainer::get_attribute @ 00407b10
+RAttributeContainer	0x168	answerAnchorPointX	read by RAttributeContainer::get_answerAnchorPointX @ 00407a60; stored by RAttributeContainer::set_answerAnchorPointX @ 00407c60
+RAttributeContainer	0x16c	answerAnchorPointY	read by RAttributeContainer::get_answerAnchorPointY @ 00407a90; stored by RAttributeContainer::set_answerAnchorPointY @ 00407c90
+RBackPack	0x130	closedHSEnabled	read by RBackPack::get_closedHSEnabled @ 004293c0; stored by RBackPack::set_closedHSEnabled @ 00429620
+RBackPack	0x13c	droppedItemX	read by RBackPack::get_droppedItemX @ 00429480
+RBackPack	0x140	droppedItemY	read by RBackPack::get_droppedItemY @ 004294b0
+RBackPack	0x144	droppedItemW	read by RBackPack::get_droppedItemW @ 00429450
+RBackPack	0x148	droppedItemH	read by RBackPack::get_droppedItemH @ 004293f0
+RBackPack	0x1d4	droppedItemID	read by RBackPack::get_droppedItemID @ 00429420
+RCharacter	0x12c	animateSettled	read by RCharacter::get_animateSettled @ 0042ddf0
+RCharacter	0x134	registerAnimsToSettle	read by RCharacter::get_registerAnimsToSettle @ 0042de50; stored by RCharacter::set_registerAnimsToSettle @ 0042e2e0
+RCharacter	0x138	registerFidgetsToSettle	read by RCharacter::get_registerFidgetsToSettle @ 0042de80; stored by RCharacter::set_registerFidgetsToSettle @ 0042e310
+RCharacter	0x13c	registerSpeechToSettle	read by RCharacter::get_registerSpeechToSettle @ 0042deb0; stored by RCharacter::set_registerSpeechToSettle @ 0042e340
+RCharacter	0x1c4	settlePoseID	read by RCharacter::get_settlePoseID @ 0042dee0
+RDatasetBank	0x20	numLevels	read by RDatasetBank::get_numLevels @ 00432660
+RDialog	0x138	selectedButton	read by RDialog::get_selectedButton @ 004315a0
+RDoubleGraphicTextAnswer	0x174	isSolid	read by RDoubleGraphicTextAnswer::get_isSolid @ 0040df70; stored by RDoubleGraphicTextAnswer::set_isSolid @ 0040e750
+RDoubleGraphicTextAnswer	0x178	text1MarginBottom	read by RDoubleGraphicTextAnswer::get_text1MarginBottom @ 0040e050
+RDoubleGraphicTextAnswer	0x17c	text1MarginLeft	read by RDoubleGraphicTextAnswer::get_text1MarginLeft @ 0040e080
+RDoubleGraphicTextAnswer	0x180	text1MarginRight	read by RDoubleGraphicTextAnswer::get_text1MarginRight @ 0040e0b0
+RDoubleGraphicTextAnswer	0x184	text1MarginTop	read by RDoubleGraphicTextAnswer::get_text1MarginTop @ 0040e0e0
+RDoubleGraphicTextAnswer	0x188	text2MarginBottom	read by RDoubleGraphicTextAnswer::get_text2MarginBottom @ 0040e220
+RDoubleGraphicTextAnswer	0x18c	text2MarginLeft	read by RDoubleGraphicTextAnswer::get_text2MarginLeft @ 0040e250
+RDoubleGraphicTextAnswer	0x190	text2MarginRight	read by RDoubleGraphicTextAnswer::get_text2MarginRight @ 0040e280
+RDoubleGraphicTextAnswer	0x194	text2MarginTop	read by RDoubleGraphicTextAnswer::get_text2MarginTop @ 0040e2b0
+RDoubleGraphicTextAnswer	0x1a8	text1OffsetX	read by RDoubleGraphicTextAnswer::get_text1OffsetX @ 0040e110
+RDoubleGraphicTextAnswer	0x1ac	text1OffsetY	read by RDoubleGraphicTextAnswer::get_text1OffsetY @ 0040e140
+RDoubleGraphicTextAnswer	0x1b0	text2OffsetX	read by RDoubleGraphicTextAnswer::get_text2OffsetX @ 0040e2e0
+RDoubleGraphicTextAnswer	0x1b4	text2OffsetY	read by RDoubleGraphicTextAnswer::get_text2OffsetY @ 0040e310
+RGraph	0xd0	isOutlineVisible	read by RGraph::get_isOutlineVisible @ 00434110; stored by RGraph::set_isOutlineVisible @ 004342c0
+RGraph	0xd4	noDisplayedPoints	read by RGraph::get_noDisplayedPoints @ 00434240
+RGraphicAnswer	0x174	isSolid	read by RGraphicAnswer::get_isSolid @ 0040f4e0; stored by RGraphicAnswer::set_isSolid @ 0040f5f0
+RGraphicTextAnswer	0x174	isSolid	read by RGraphicTextAnswer::get_isSolid @ 00412ff0; stored by RGraphicTextAnswer::set_isSolid @ 00413430
+RGraphicTextAnswer	0x178	textMarginBottom	read by RGraphicTextAnswer::get_textMarginBottom @ 004130d0
+RGraphicTextAnswer	0x17c	textMarginLeft	read by RGraphicTextAnswer::get_textMarginLeft @ 00413100
+RGraphicTextAnswer	0x180	textMarginRight	read by RGraphicTextAnswer::get_textMarginRight @ 00413130
+RGraphicTextAnswer	0x184	textMarginTop	read by RGraphicTextAnswer::get_textMarginTop @ 00413160
+RGraphicTextAnswer	0x188	textOffsetX	read by RGraphicTextAnswer::get_textOffsetX @ 00413190
+RGraphicTextAnswer	0x18c	textOffsetY	read by RGraphicTextAnswer::get_textOffsetY @ 004131c0
+RGridContainer	0x158	isGridVisible	read by RGridContainer::get_isGridVisible @ 004118f0; stored by RGridContainer::set_isGridVisible @ 004119c0
+RGridContainer	0x17c	fillColorIndex	read by RGridContainer::get_fillColorIndex @ 00411890
+RGridContainer	0x188	gridColorIndex	read by RGridContainer::get_gridColorIndex @ 004118c0
+RHotSpot	0xd0	outlined	read by RHotSpot::get_outlined @ 00437df0; stored by RHotSpot::set_outlined @ 00437e90
+RHotSpot	0xd4	userData	read by RHotSpot::get_userData @ 00437e20; stored by RHotSpot::set_userData @ 00437ed0
+RIWS2Map	0x130	lineSpeed	read by RIWS2Map::get_lineSpeed @ 004361f0; stored by RIWS2Map::set_lineSpeed @ 004363b0
+RIWS2Map	0x134	lineWidth	read by RIWS2Map::get_lineWidth @ 00436220; stored by RIWS2Map::set_lineWidth @ 004363e0
+RIWS2Map	0x14c	lineDrawColorIndex	read by RIWS2Map::get_lineDrawColorIndex @ 00436190
+RIWS2Map	0x158	lineRightColorIndex	read by RIWS2Map::get_lineRightColorIndex @ 004361c0
+RIWS2Map	0x164	lineWrongColorIndex	read by RIWS2Map::get_lineWrongColorIndex @ 00436250
+RIWS2Map	0x1cc	mapGraphicID	read by RIWS2Map::get_mapGraphicID @ 00436280; stored by RIWS2Map::set_mapGraphicID @ 004364b0
+RLapTrap	0x158	selectedLocation	read by RLapTrap::get_selectedLocation @ 0043eb10
+RPButton	0x1b8	clickSoundID	read by RPButton::get_clickSoundID @ 00498f00
+RPButton	0x1c8	playDelay	read by RPButton::get_playDelay @ 00498f40; stored by RPButton::set_playDelay @ 00498f60
+RPreData	0x34	fileExists	read by RPreData::get_fileExists @ 0049bac0
+RPreData	0x38	areaLevel	read by RPreData::get_areaLevel @ 0049bbd0
+RPuzzle	0x14	answerHomeType	read by RPuzzle::get_answerHomeType @ 004175f0; stored by RPuzzle::set_answerHomeType @ 00417980
+RPuzzle	0x18	lockCorrectAnswers	read by RPuzzle::get_lockCorrectAnswers @ 004176b0; stored by RPuzzle::set_lockCorrectAnswers @ 00417a90
+RPuzzle	0x1c	processFlyovers	read by RPuzzle::get_processFlyovers @ 004176e0; stored by RPuzzle::set_processFlyovers @ 00417ac0
+RPuzzle	0x20	rejectIncorrectAnswers	read by RPuzzle::get_rejectIncorrectAnswers @ 00417740; stored by RPuzzle::set_rejectIncorrectAnswers @ 00417f30
+RPuzzle	0x24	scrambleAnswers	read by RPuzzle::get_scrambleAnswers @ 00417770; stored by RPuzzle::set_scrambleAnswers @ 00417f60
+RPuzzle	0xe0	puzzleTextColorIndex	read by RPuzzle::get_puzzleTextColorIndex @ 00417710; stored by RPuzzle::set_puzzleTextColorIndex @ 00417e20
+RQueue	0x64	repeatCount	read by RQueue::get_repeatCount @ 00461800; stored by RQueue::set_repeatCount @ 00461830
+RRandomAction	0x64	useAllBeforeRepeat	read by RRandomAction::get_useAllBeforeRepeat @ 00462160; stored by RRandomAction::set_useAllBeforeRepeat @ 00462190
+RSelList	0x108	selectedTextColor	read by RSelList::get_selectedTextColor @ 0049f8b0
+RSelList	0x110	entryIsNew	read by RSelList::get_entryIsNew @ 0049ee30
+RSelList	0x114	entryIsValid	read by RSelList::get_entryIsValid @ 0049f7c0
+RSelList	0x118	notifyDeleted	read by RSelList::get_notifyDeleted @ 0049f890
+RSelList	0x128	listIsFull	read by RSelList::get_listIsFull @ 0049f820
+RSelList	0x12c	visibleLines	read by RSelList::get_visibleLines @ 0049f960; stored by RSelList::set_visibleLines @ 0049fac0
+RSelList	0x130	canAddChar	read by RSelList::get_canAddChar @ 0049f750
+RSelList	0xd8	highlightedBackgroundColor	read by RSelList::get_highlightedBackgroundColor @ 0049f7e0
+RSelList	0xe4	listBackgroundColor	read by RSelList::get_listBackgroundColor @ 0049f800
+RSelList	0xf0	matchedTextColor	read by RSelList::get_matchedTextColor @ 0049f850
+RSelList	0xfc	normalTextColor	read by RSelList::get_normalTextColor @ 0049f870
+RSmackerMovie	0x110	collecting	read by RSmackerMovie::get_collecting @ 0049a0b0
+RSndWave	0x114	borderLineWidth	read by RSndWave::get_borderLineWidth @ 0049d070
+RSndWave	0x118	waveLineWidth	read by RSndWave::get_waveLineWidth @ 0049d0d0; stored by RSndWave::set_waveLineWidth @ 0049d220
+RSndWave	0x180	pauseFlag	read by RSndWave::get_pauseFlag @ 0049d0b0
+RSndWave	0xe4	hScale	read by RSndWave::get_hScale @ 0049d090; stored by RSndWave::set_hScale @ 0049d190
+RStackingContainer	0x158	highlighted	read by RStackingContainer::get_highlighted @ 0041b450
+RStackingContainer	0x160	solvedAnswerCount	read by RStackingContainer::get_solvedAnswerCount @ 0041b480; stored by RStackingContainer::set_solvedAnswerCount @ 0041b540
+RStackingContainer	0x164	value	read by RStackingContainer::get_value @ 0041b4b0; stored by RStackingContainer::set_value @ 0041b570
+RStackingContainer	0x168	droppedSound	read by RStackingContainer::get_droppedSound @ 0041b420; stored by RStackingContainer::set_droppedSound @ 0041b4e0
+RText	0xd4	center	read by RText::get_center @ 004978a0
+RText	0xe4	userData	read by RText::get_userData @ 00497a50; stored by RText::set_userData @ 00497cd0
+RText	0xf0	pointX	read by RText::get_pointX @ 00497970; stored by RText::set_pointX @ 00497c60
+RText	0xf4	pointY	read by RText::get_pointY @ 00497990; stored by RText::set_pointY @ 00497c90
+RText	0xf8	colorIndex	read by RText::get_colorIndex @ 004978c0
+RVerticalContainer	0x158	highlighted	read by RVerticalContainer::get_highlighted @ 0041ced0
+RVerticalContainer	0x15c	deltaZ	read by RVerticalContainer::get_deltaZ @ 0041cea0
+RVerticalContainer	0x180	slideSound	read by RVerticalContainer::get_slideSound @ 0041cf00; stored by RVerticalContainer::set_slideSound @ 0041cf90
+RVMASimulator	0x104	predatorFrameNumber	read by RVMASimulator::get_predatorFrameNumber @ 00446c20; stored by RVMASimulator::set_predatorFrameNumber @ 00446df0
+RVMASimulator	0x10c	preyCount	read by RVMASimulator::get_preyCount @ 00446c50; stored by RVMASimulator::set_preyCount @ 00446e30
+RVMASimulator	0x114	preyFrameNumber	read by RVMASimulator::get_preyFrameNumber @ 00446c80; stored by RVMASimulator::set_preyFrameNumber @ 00446e60
+RVMASimulator	0x118	simLength	read by RVMASimulator::get_simLength @ 00446cb0; stored by RVMASimulator::set_simLength @ 00446ea0
+RVMASimulator	0xd0	isGridVisible	read by RVMASimulator::get_isGridVisible @ 00446bc0; stored by RVMASimulator::set_isGridVisible @ 00446d80
+RVMASimulator	0xfc	predatorCount	read by RVMASimulator::get_predatorCount @ 00446bf0; stored by RVMASimulator::set_predatorCount @ 00446dc0

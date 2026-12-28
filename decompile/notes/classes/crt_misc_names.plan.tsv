@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+004a352a	Global::call_cintrindisp2	Global	_CIfmod	MSVC CRT _CIfmod [likely]: the intrinsic entry that calls __cintrindisp2 with its table (0x4d21e0); hsv_ToRGB and palette_HSVToEntry call it exactly where cf4 hsv_ToRGB calls rtl_fmod
+004a3520	Global::call_ctrandisp2	Global	fmod	MSVC CRT fmod [likely]: the (double, double) entry that only calls __ctrandisp2, right before _CIfmod as in fmod.obj
+004a3a7f	Global::call_exit	Global	WinMainCRTStartup_except_handler	role name: the __except handler of the startup code (entry): _exit(GetExceptionCode()); Ghidra split it off the startup function
+004a4240	Global::call_set_field_0x14_7	Global	__threadstart_except_filter	role name: the __except filter of __threadstart: _XcptFilter(GetExceptionCode(), GetExceptionInformation())
+004a4254	Global::call_exit_2	Global	__threadstart_except_handler	role name: the __except handler of __threadstart: _exit(GetExceptionCode()); next to __endthread

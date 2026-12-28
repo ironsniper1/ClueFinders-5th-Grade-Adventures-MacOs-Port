@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+00493040	Global::helper_str_include_str_Unquote_24s	Global	mpsc_SkipBlanks	cf4 mpsc_SkipBlanks [sure]: the same body (skips chars outside ! .. ~, stops at CR unless the flag is set, returns whether a printable char follows); sits next to YThread::getToken as in cf4
+00494dc0	Global::uses_strchr_14	Global	mpsc_ExprTier1Segment	cf4 mpsc_ExprTier1Segment: calls mpsc_SplitOperators with the first operator table and mpsc_ExprTier2Segment, then pushes the operator and 's' onto the code stack DAT_004d9034, as in cf4
+00494e10	Global::uses_strchr_15	Global	mpsc_ExprTier2Segment	cf4 mpsc_ExprTier2Segment: the same with the second operator table and mpsc_ExprLeaf
+00494e60	Global::uses_strchr_16	Global	mpsc_ExprLeaf	cf4 mpsc_ExprLeaf: handles a parenthesised segment by splitting its inside again (strips '(' and ')'), else a leaf value
+00495210	OMApp::part_of_FUN_timeGetTime_2	OMApp	OMList_IterNext_00495210	OMList template name, same as OMList_IterNext_00495ac0: moves the iterator to node->next when it is not null; used by ~YThread
+00495710	OMApp::part_of_FUN_timeGetTime_3	OMApp	OMList_IterRemove_00495710	OMList template name: the same body as OMList_IterRemove_00495860 (unlinks the node, fixes the iteration stack, count--, frees it, returns its data); used by ~YThread
+00495200	Global::set_field_0x74c	YThread	yThread_ClearWaitFlag	role name: clears +0x74c; YThread::step sets +0x74c to 1 and installs this as the OMLinkToObj<YThread> link that ends the wait

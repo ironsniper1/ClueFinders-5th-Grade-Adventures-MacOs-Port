@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+004b378f	Global::uses_InitializeCriticalSection_7	Global	_fstat	MSVC C runtime _fstat: validates the low-level handle against the handle table (errno 9 = EBADF), __lock_fhandle, GetFileType (char device sets st_mode 0x2000, pipe 0x1000), otherwise fills the _stat fields from GetFileInformationByHandle; loader_FileSize reads st_size from it

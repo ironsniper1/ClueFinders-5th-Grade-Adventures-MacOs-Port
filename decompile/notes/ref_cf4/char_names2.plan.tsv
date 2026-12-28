@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+0042bc90	Global::uses_FUN_0042f9d0	RCharacter	char_RunDueFidget	cf4 char_RunDueFidget: walks the fidget groups, finds one whose due tick (+0xc) has passed, picks a random entry (rand) and starts its animation part (setFrame), then reschedules; the character constructors install it as their OMTask callback

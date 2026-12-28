@@ -1,0 +1,58 @@
+address	expect	class	name	evidence
+004a447a	Global::uses_HeapAlloc	Global	__heap_alloc	MSVC 6 CRT _heap_alloc(size): size <= __sbh_threshold -> _lock(_HEAP_LOCK 9), __sbh_alloc_block, _unlock; else HeapAlloc
+004aaf3d	Global::uses_api_HeapReAlloc_HeapAlloc	Global	___sbh_alloc_block	MSVC 6 CRT __sbh_alloc_block: the small-block allocator called by _heap_alloc under the heap lock
+004a4648	Global::uses_EnterCriticalSection_3	Global	_fscanf	MSVC 6 CRT fscanf: _lock_file, _input, _unlock_file
+004a4675	Global::uses_GetLocalTime	Global	_time	MSVC 6 CRT time(): GetLocalTime and GetSystemTime, with the daylight flag cached per minute
+004a4751	Global::uses_str_KERNEL32_2	Global	__cinit	MSVC 6 CRT _cinit: calls _fpmath through _FPinit if linked, then _initterm over the C and C++ initializer tables
+004a4875	Global::helper_str_KERNEL32_GetCurrentProcess	Global	__initterm	MSVC CRT _initterm(begin, end): calls every non-NULL function pointer in the table
+004a477e	Global::helper_entry_str_not_found	Global	_exit	MSVC CRT exit(code) = doexit(code, 0, 0)
+004a47a0	Global::call_GetCurrentProcess	Global	__cexit	MSVC CRT _cexit() = doexit(0, 0, 1)
+004a47af	Global::call_GetCurrentProcess_2	Global	__c_exit	MSVC CRT _c_exit() = doexit(0, 1, 1)
+004a47be	Global::uses_GetCurrentProcess	Global	_doexit	MSVC 6 CRT doexit(code, quick, retcaller): _lockexit, TerminateProcess for a DLL detach (_C_Termination_Done), then the onexit and terminator tables
+004a488f	Global::uses_EnterCriticalSection_4	Global	_ftell	MSVC 6 CRT ftell: _lock_file, _ftell_lk, _unlock_file
+004a48b1	Global::helper_str_Script_too_long_EnterCriticalSection	Global	__ftell_lk	MSVC 6 CRT _ftell_lk: negative _cnt reset to 0, then the file position adjusted for the buffer
+004a4a1a	Global::uses_InterlockedIncrement_2	Global	_toupper	MSVC 6 CRT toupper: C locale -> 'a'..'z' - 0x20, else __unguarded_readlc_active++ and _toupper_lk
+004a4a89	Global::uses_ExceptionList_12	Global	__toupper_lk	MSVC 6 CRT _toupper_lk: the locale-aware upper-casing called by toupper
+004a4e74	Global::uses_wrap_LeaveCriticalSection_17	Global	__flsbuf	MSVC 6 CRT _flsbuf(ch, stream): no _IOWRT|_IORW (0x82) or a string stream (_IOSTRG 0x40) -> _IOERR (0x20); else flush and store
+004a56cd	Global::uses_wrap_LeaveCriticalSection_18	Global	_write_char	MSVC 6 CRT output.c write_char(ch, f, pnumwritten): --_cnt < 0 ? _flsbuf : *_ptr++
+004a5702	Global::part_of_aullrem	Global	_write_multi_char	MSVC 6 CRT output.c write_multi_char(ch, num, f, pnumwritten): write_char num times, stop at -1
+004a5733	Global::part_of_aullrem_2	Global	_write_string	MSVC 6 CRT output.c write_string(s, len, f, pnumwritten): write_char per character, stop at -1
+004a576b	Global::part_of_aullrem_3	Global	_get_int_arg	MSVC 6 CRT output.c get_int_arg(va_list*): *pargptr += 4, returns the int
+004a5778	Global::part_of_aullrem_4	Global	_get_int64_arg	MSVC 6 CRT output.c get_int64_arg(va_list*): *pargptr += 8, returns the __int64
+004a5788	Global::part_of_aullrem_5	Global	_get_short_arg	MSVC 6 CRT output.c get_short_arg(va_list*): *pargptr += 4, returns the low short
+004a61bb	Global::uses_ExceptionList_14	Global	__hextodec	MSVC 6 CRT input.c _hextodec(c): isdigit(c) ? c : (c & ~0x20) - 7
+004a61f2	Global::call_str_not_found_str_Script_too_long_str_PLAYER_END	Global	__inc	MSVC 6 CRT input.c _inc(stream) = _getc_lk: --_cnt < 0 ? _filbuf : *_ptr++
+004a620c	Global::part_of_allshl	Global	__un_inc	MSVC 6 CRT input.c _un_inc(ch, stream): ch != EOF -> _ungetc_lk
+004ac608	Global::helper_EnterCriticalSection_allshl	Global	__ungetc_lk	MSVC CRT _ungetc_lk: called by input.c's _un_inc
+004a6223	Global::uses_strchr_12	Global	__whiteout	MSVC 6 CRT input.c _whiteout(counter, stream): ++*counter and _inc while isspace
+004a62cb	Global::uses_wrap_InitializeCriticalSection	Global	__mtinit	MSVC 6 CRT _mtinit: _mtinitlocks, __tlsindex = TlsAlloc, calloc the main thread's 0x74-byte _tiddata, TlsSetValue, _initptd
+004a6da0	Global::wrap_InitializeCriticalSection	Global	__mtinitlocks	MSVC 6 CRT _mtinitlocks: InitializeCriticalSection of the statically allocated locks
+004a631f	Global::uses_TlsFree	Global	__mtterm	MSVC 6 CRT _mtterm: _mtdeletelocks, TlsFree(__tlsindex)
+004a6dc9	Global::uses_DeleteCriticalSection	Global	__mtdeletelocks	MSVC 6 CRT _mtdeletelocks: deletes (and frees, except the static ones) every lock in _locktable
+004a63b7	Global::uses_TlsGetValue	Global	__freeptd	MSVC 6 CRT _freeptd(ptd): NULL -> TlsGetValue(__tlsindex); frees the per-thread buffers, then the _tiddata
+004a64dc	Global::uses_InterlockedIncrement_3	Global	__forcdecpt	MSVC 6 CRT cvt.c _forcdecpt: makes sure a formatted number has a decimal point (tolower(*p) != 'e', skip digits)
+004a6536	Global::callback_of_str_KERNEL32	Global	__cropzeros	MSVC 6 CRT cvt.c _cropzeros: finds the decimal point (__decimal_point) and drops trailing zeros
+004a6584	Global::callback_of_str_KERNEL32_2	Global	__positive	MSVC 6 CRT cvt.c _positive(double*): *arg >= 0.0
+004a65da	Global::part_of_cfltcvt	Global	__cftoe	MSVC 6 CRT cvt.c _cftoe(pvalue, buf, ndigit, caps): _fltout2, _fptostr, then _cftoe2
+004a663b	Global::uses_str_February_str_Sunday_3	Global	__cftoe2	MSVC 6 CRT cvt.c _cftoe2: shift for %g, sign, mantissa digits and the exponent
+004a66fd	Global::part_of_cfltcvt_2	Global	__cftof	MSVC 6 CRT cvt.c _cftof(pvalue, buf, ndigit): _fltout2, _fptostr with decpt + ndigit, then _cftof2
+004a6752	Global::uses_memset	Global	__cftof2	MSVC 6 CRT cvt.c _cftof2: the %f layout, adding a '0' when %g rounding put decpt - 1 == ndigit
+004a67f9	Global::uses_memset_2	Global	__cftog	MSVC 6 CRT cvt.c _cftog: _fltout2, then %e or %f depending on the exponent (decpt - 1)
+004acd6e	Global::helper_cfltcvt_memset_2	Global	__fltout2	MSVC CRT _fltout2: the double -> STRFLT conversion called by _cftoe, _cftof, _cftog
+004accf7	Global::helper_cfltcvt_memset	Global	__fptostr	MSVC CRT _fptostr: the digit string called by _cftoe, _cftof, _cftog
+004a68dd	Global::uses_ExceptionList_VirtualFree	Global	__shift	MSVC 6 CRT cvt.c _shift(s, dist): dist != 0 -> memmove(s + dist, s, strlen(s) + 1)
+004a3e20	Global::helper_ExceptionList_VirtualFree	Global	_memmove	MSVC CRT memmove: called by cvt.c _shift (memmove(s + dist, s, ...)); copies backwards when the ranges overlap
+004a6981	Global::uses_wrap_LeaveCriticalSection	Global	__close	MSVC 6 CRT _close(fh): fh < _nhandle and FOPEN -> _lock_fhandle, _close_lk, _unlock_fhandle; else errno EBADF
+004ad78d	Global::uses_InitializeCriticalSection_3	Global	__lock_fhandle	MSVC CRT _lock_fhandle: called by _close for an open handle
+004a69de	Global::uses_CloseHandle	Global	__close_lk	MSVC 6 CRT _close_lk(fh): _get_osfhandle; stdout and stderr sharing one handle are not closed twice; CloseHandle
+004ad6a4	Global::uses_set_field_0x14_6	Global	__get_osfhandle	MSVC CRT _get_osfhandle: called by _close_lk for handles 1 and 2
+004a6ec3	Global::str_LC_COLLATE	Global	_setlocale	MSVC 6 CRT setlocale(category 0..5): _lock(_SETLOCALE_LOCK 0x13), __setlc_active++, wait for __unguarded_readlc_active, then set one or all categories
+004a7109	Global::part_of_str_LC_COLLATE	Global	__setlocale_set_cat	MSVC 6 CRT _setlocale_set_cat: _expandlocale, then malloc a copy of the locale name
+004a7224	Global::str_LC_COLLATE_2	Global	__setlocale_get_all	MSVC 6 CRT _setlocale_get_all: builds the composite "LC_COLLATE=...;" string in a malloc(0x351) buffer
+004a72dd	Global::uses_strcmp	Global	__expandlocale	MSVC 6 CRT _expandlocale: "C" -> the C locale, else parse and look up the language, country and code page
+004a73f8	Global::uses_str_LC_COLLATE_str_Microsoft_Visual_C_Runtime_Lib	Global	__strcats	MSVC 6 CRT _strcats(dest, n, ...): strcat of n strings
+004ace90	Global::helper_str_LC_COLLATE_str_Microsoft_Visual_C_Runtime_Lib	Global	_strcat	MSVC CRT strcat: called by _strcats
+004a741d	Global::uses_memset_3	Global	__lc_strtolc	MSVC 6 CRT __lc_strtolc: memset the 0x88-byte LC_STRINGS, then split "language_country.codepage"
+004a74e9	Global::part_of_strcmp	Global	__lc_lctostr	MSVC 6 CRT __lc_lctostr: strcpy the language, then _strcats "_" country and "." code page
+004a7760	Global::part_of_ExceptionList	Global	_strncnt	MSVC 6 CRT a_map.c strncnt(s, n): length of s, at most n
+004a7885	Global::call_fclose_lk_str_Script_too_long	Global	__ftbuf	MSVC 6 CRT _ftbuf(flag, stream): undoes _stbuf (_IOFLRTN 0x1000 -> _flush, clear the temporary buffer)

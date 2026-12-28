@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0044ec10	Global::call_str_THADV_INI	Global	cfg_GetUserIniPath_fwd	cf4 cfg_GetUserIniPath_fwd: the same body (calls cfg_GetUserIniPath, returns its path buffer DAT_004d7050)
+0044bab0	Global::leaf_read_globals_42	RBackPack	backpack_ItemResourceId	cf4 backpack_ItemResourceId [likely]: the same table lookup (short at table + i*8); 5th Grade's table at DAT_004d057c has 7 entries and returns 0 outside 0..6 (cf4: 29 entries, -1); backpack_BuildParts calls it
+004487a0	Global::uses_set_field_0xc	Global	app_OnCloseRequest	role name: the link app_CreateMainWindows installs four times on the main window and app: goes to black (effects_GoToBlack), deletes the current RSmackerMovie and stops the app (OMApp::stop)
+0044dc10	Global::uses_str_ResumeSound_2	Global	sfx_SetVolume	role name: finds the sound-effect entry by id (sfx_EntryEquals) in DAT_004d6c1c and calls its sound's vtable +0x18, the volume setter sndWave_LoadAndPlay uses with 100

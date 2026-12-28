@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+0048b920	Global::uses_BitBlt_str_signal	Global	canvas_RowPointer	cf4 canvas_RowPointer: the same body (lock the mem canvas, depth < 9 installs the 8-bit run callbacks, else pixel_SelectWriter; row pointer from top-down or bottom-up)
+0048b9a0	Global::part_of_BitBlt_str_signal	Global	pixel_SelectWriter	cf4 pixel_SelectWriter: for a new canvas, bytes per pixel = depth/8 and installs pixel_Write16/24/32 (2/3/4), then computes the channel masks and shifts
+0048b830	Global::call_set_field_0x0	Global	rle_FillRun	cf4 rle_FillRun: pixel_FillRun with the palette entry (index*0xc) of the colour
+0048b860	Global::uses_set_field_0x0_2	Global	pixel_FillRun	cf4 pixel_FillRun: writes a run of one colour with the selected pixel writer (colour packed from the palette entry with the channel shifts/masks)
+0048b8e0	Global::uses_set_field_0x0_3	Global	rle_CopyRun	cf4 rle_CopyRun: rle_FillRun(1) for each literal pixel, stepping bytes-per-pixel
+0048ba60	Global::callback_of_BitBlt_str_signal	Global	pixel_Write24	cf4 pixel_Write24: *p = *p & keepMask | value
+0048ba80	Global::set_field_0x0_3	Global	pixel_Write32	cf4 pixel_Write32: *p = value; installed by pixel_SelectWriter for 4 bytes per pixel
+00488450	Global::set_field_0x0_2	Global	pixel_Write16	cf4 pixel_Write16: installed by pixel_SelectWriter for 2 bytes per pixel
+0048ba90	Global::callback_of_BitBlt_str_signal_2	Global	rle_CopyRun8	role name: the 8-bit copy-run callback canvas_RowPointer installs (cf4 uses rtl_memcpy_fwd there); plain copy, or with the shadow table DAT_004d8f5c set, remaps matching colours through the shade tables
+0048bb20	Global::callback_of_BitBlt_str_signal_3	Global	rle_FillRun8	role name: the 8-bit fill-run callback canvas_RowPointer installs (cf4 uses memset_fwd there); plain fill, or remapped through the shade tables

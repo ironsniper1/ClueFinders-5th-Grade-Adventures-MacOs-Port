@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0040ca20	Global::uses_FUN_00423ed0_2	RDoubleGraphicTextAnswer	dgtAnswer_SetFontNFNT	role name: called by RDoubleGraphicTextAnswer::set_font; text_SetFontNFNT (and colour) on both text children (ids 3 and 4), then updateBox
+0040caa0	Global::uses_FUN_00423ed0_3	RDoubleGraphicTextAnswer	dgtAnswer_SetFontTrueType	role name: called by RDoubleGraphicTextAnswer::set_font; text_SetFontTrueType (and colour) on both text children (ids 3 and 4), then updateBox
+004124d0	Global::uses_FUN_00423ed0_18	RGraphicTextAnswer	gtAnswer_SetFontNFNT	role name: called by RGraphicTextAnswer::set_font; text_SetFontNFNT (and colour) on the text child (id 2), then updateBox
+00412520	Global::uses_FUN_00423ed0_19	RGraphicTextAnswer	gtAnswer_SetFontTrueType	role name: called by RGraphicTextAnswer::set_font; text_SetFontTrueType (and colour) on the text child, then updateBox

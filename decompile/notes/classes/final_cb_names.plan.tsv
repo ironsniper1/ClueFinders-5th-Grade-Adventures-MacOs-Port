@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+0047b630	Global::callback_of_operator_new	Global	searchPath_FreeAll_term	role name: the shutdown function static_init_term_004d8a18 registers: empties the search-path list DAT_004d8a24 (count 004d8a3c) that searchPath_Add fills, freeing each entry (searchPath_FreeEntry) and node
+0047bb00	Global::part_of_operator_new	Global	searchPath_FreeEntry	role name: frees a search-path entry: its string (+0) and each of the +8 strings in the array at +0xc, then the array
+00479ab0	Global::callback_of_str_OM_OMWindowChildClass_6	Global	canvas_EnumAttachedSurfaces_cb	role name: the callback attachToFlipChain and detachFromFlipChain pass to the DirectDraw surface's vtable +0x24 (IDirectDrawSurface::EnumAttachedSurfaces, slot 9): stores the surface in the current list item's +0x70, steps the iterator and recurses into the attached surface's own enumeration
+0045ac80	Global::do_nothing_26	Global	action_HaltNop_cb	role name: the no-op function three halt methods install as the OMLinkToFct callback (pcStack_4 = it); a single RET
+0045bec0	Global::do_nothing_31	Global	action_HaltNop_cb_2	role name: the same no-op OMLinkToFct callback in another halt method
+00498100	Global::uses_str_System_font_7	Global	stampRecord_Init	role name: bkPushStampRect calls it on a new record: copies the rect and creates an 8-bit OMMemCanvas (0x98 bytes) of the rect's size to save the background under the stamp

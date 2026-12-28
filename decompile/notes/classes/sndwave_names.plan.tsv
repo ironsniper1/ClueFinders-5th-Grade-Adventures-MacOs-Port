@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+004986b0	Global::helper_FUN_004197f0_RPButton_factory	Global	anim_GetLoaderHook	role name: returns DAT_004d8f54, the animation loader hook rsc_Init sets to rsc_LoadASEQ (4th Grade sets its own with anim_SetHook_*); RPButton::factory and iws2map_AddAnimation read it
+00498cb0	Global::part_of_timeGetTime_FUN_0043f020	Global	anim_GetCueWaveLoaderHook	role name: returns DAT_004d8f78, the cue-wave loader hook rsc_Init sets to rsc_LoadCueWave (OMAnimation::trUpdate checks it before playing a cue sound)
+0049c040	Global::call_fclose_lk	Global	preData_Close	role name: closes the file preData_OpenForWrite opened (DAT_004da034), if any; returns whether fclose succeeded
+0049c650	Global::str_finished_8	Global	sndWave_OnFinished	role name: the finished link sndWave_LoadAndPlay installs on its OMWaveSound: clears the playing ID (+0xd8), schedules the repeat delay (+0x134), passes "finished" to the script and fires the finished link (+0x184)
+0049cb10	RSndWave::uses_set_field_0x18_FUN_0044ce70	RSndWave	sndWave_LoadAndPlay	role name: stops and frees the current sound, loads the wave through the wave loader hook DAT_004da054, wraps it in an OMWaveSound with finished link sndWave_OnFinished, sets volume 100 and one loop, and plays it; called by RSndWave::play_start
+0049c6b0	?	RSndWave	sndWave_SetPaused	role name: stores pauseFlag and pauses (sound vtable +0x24) or resumes (+0x28, restarting the tick +0xec) the current OMWaveSound; RSndWave::set_pauseFlag calls it

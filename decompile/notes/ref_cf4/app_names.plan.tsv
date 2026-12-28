@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+00448100	Global::uses_str_OM_APP_ICON_SMALL	Global	app_CreateMainWindows	cf4 app_CreateMainWindows: creates the OMApp (rect 0,0,0x280,0x1e0) and the EffectsWindow centred on the screen, then installs the window and app links (keyDown, close, activated, deactivated, resume, suspend) as cf4's does
+004484c0	Global::uses_str_paused	Global	app_ShowPauseDialog	cf4 app_ShowPauseDialog: fires paused (cf4 scene_BroadcastPaused), then opens the pause/quit RDialog with a link to app_OnPauseDialogClosed; app_CreateMainWindows installs it as the close link
+00448820	Global::uses_str_exittingGame	Global	app_OnPauseDialogClosed	cf4 app_OnPauseDialogClosed: deletes the dialog and animation; button 0x1011 = quit (fireExittingGame, OMApp::stop), otherwise resume
+00448750	Global::uses_api_GetCursorPos_GetAsyncKeyState_2	Global	app_PauseSoundOnDeactivate	cf4 app_PauseSoundOnDeactivate: the same body (snd_PauseAll, then the window's mouseUp if the button is down); installed as the deactivated and suspend link
+00448730	Global::callback_of_str_OM_APP_ICON_SMALL	Global	app_ResumeSoundOnActivate	role name, the partner of app_PauseSoundOnDeactivate: SoundManager::resume, then InvalidateBackground; installed as the activated and resume link
+00448930	Global::uses_str_spacebarPressed	Global	app_OnKeyDown	role name: installed with keyDownSetLink on the main window; fires spacebar/return pressed and opens app_ShowPauseDialog for the Pause key (0xe804)

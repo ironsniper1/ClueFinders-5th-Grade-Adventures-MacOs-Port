@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+00439ed0	Global::uses_FUN_0043e7a0	RLapTrap	laptrap_PickIdle	cf4 laptrap_PickIdle: the same body (after the idle time +0x148, if no sound is playing (+0x13c == -1) rand()%3 picks idle 1/2/3 through laptrap_PlaySoundThen; else waits 0x1a4 more ticks)
+00421000	Global::uses_FUN_004210a0	Global	multi_GetPartDzByTrinket	cf4 multi_GetPartDzByTrinket: finds the part entry for a trinket (isTrinketRecordByTrinket over the part list +0x100) and returns its z offset (+8), or 0
+00448040	Global::call_DestroyCursor_FUN_00447df0_5	Global	app_RestoreDefaultCursor	role name: sets the main window canvas's cursor back to the default cursor (g_obj_004cb43c) and clears the window's custom-cursor flag (+0x9c); called by app_CreateMainWindows and StartTransition
+00447df0	Global::part_of_FUN_00447df0	Global	app_SetCursorUnderMouse	role name: sets the window's custom-cursor flag (+0x9c), then gives the spot cursor of the trinket under the mouse (trCoverTest), else the cursor in DAT_004d8f40
+00439d80	RLapTrap::uses_FUN_004197f0_RPButton_factory_4	RLapTrap	laptrap_AddButtonAt	cf4 laptrap_AddButtonAt: new RPButton for a sequence, set at (x, y), added as a part, the click link stored, state 3 = disabled (not touchy, frame 3); laptrap_State2 calls it for each map button
+0043e6e0	RLapTrap::uses_RSmackerMovie_play_start	RLapTrap	laptrap_PlayMovie	role name: creates an RSmackerMovie and play_start with an OMLinkToObj<RLapTrap> done link to 0043e6b0
+0043e6b0	Global::part_of_FUN_0043e6b0	RLapTrap	laptrap_OnMovieDone	role name: the done link of laptrap_PlayMovie; deletes the movie kept at +0x154 and clears it

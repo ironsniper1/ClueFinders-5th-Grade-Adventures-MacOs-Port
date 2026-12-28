@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+004026ad	Action::helper_FUN_00458ab0_FUN_0045ff50	Action	Action_DestructorStub	role name: an entry in the incremental-link jump stub area that Ghidra did not mark as a thunk; its decompiled body is the same as Action::~Action @ 00457ce0 line for line (only the stack variable names differ); the 25 Action subclass destructors call it
+00409420	RAnswer::uses_DeleteMenu_str_CURSOR_3	RAnswer	answer_SetAttribute	role name: RAnswer: frees attribute and stores a new copy of the string; set_attribute calls it
+0040de80	Global::leaf_read_globals_write_fields_9	OMPoint	operator=	engine name OMPoint::operator= [likely] (ompp32x.tlc 10001b70, 9 instructions): the same 9-instruction body, self check then copy of the two words; an out-of-line copy in the game code

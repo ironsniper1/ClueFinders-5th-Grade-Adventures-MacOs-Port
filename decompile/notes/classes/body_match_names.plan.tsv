@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+0041f830	OMApp::leaf_read_globals_write_fields_loop_2	OMApp	OMList_IterFind_0041f830	OMList template name: the same normalised body as OMList_IterFind_00487c80 (walk from the head until node data == the argument); used on the app task list next to removeTask
+0041f800	OMApp::leaf_read_globals_write_fields_20	OMApp	OMList_IterInit_0041f800	OMList template name: iterator {node, list} set to (list->head, list), the same as the other OMList_IterInit copies
+0041c7b0	Global::leaf_read_globals_read_fields_loop_2	Global	vContainer_EntryNameEquals	role name: the same normalised body as rsc_ArchiveNameEquals (string compare of *entry with the name); RVerticalContainer::isSolved uses it over its entries
+00428e40	Global::leaf_read_fields_13	RBackPack	backpack_ForwardAnimLink_14c	role name: the same body shape as the multi_ForwardChildLink_* handlers: calls vtable +0x14c of the animation at +0x1c4 when there is one
+00428fb0	Global::leaf_read_fields_14	RBackPack	backpack_ForwardAnimLink_150	role name: the same, vtable +0x150
+004970d0	Global::uses_DeleteMenu_str_CURSOR_80	RText	text_SetLinkD0	role name, the convention of answer_SetLink114 and property_SetLinkC: the same normalised body (replace the link at +0xd0 with a clone of the argument)
+004970c0	Global::get_field_0xd0_2	RText	text_GetLinkD0	role name: returns +0xd0, the link text_SetLinkD0 stores; sits right before it

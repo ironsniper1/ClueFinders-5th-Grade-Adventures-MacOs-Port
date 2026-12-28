@@ -1,0 +1,119 @@
+address	expect	class	name	evidence
+00426b30	Global::leaf_read_fields_7	OMTrinket	trFlyOn	OMTrinket slot 43; OMMultiTrinket's engine name for slot 43 is trFlyOn (44 trFlyOff); 4th Grade slot 43 = InvokeFlyOnLink. Calls the link at +0xc0 (4th Grade +0xb4, every link here is 0xc later)
+00426b50	OMTrinket::trFlyOn	OMTrinket	trFlyOff	OMTrinket slot 44 (fix: the DLL alignment had put trFlyOn here); OMMultiTrinket slot 44 = trFlyOff and 4th Grade slot 44 = InvokeFlyOffLink; calls the link at +0xc4 (4th Grade +0xb8)
+00426b70	Global::leaf_read_fields_9	OMTrinket	keyDown	OMTrinket slot 45; OMMultiTrinket's engine name keyDown; 4th Grade InvokeFocusLink (the focus trinket's link, +0xac there, +0xb8 here)
+00434be0	Global::part_of_FUN_00434be0	OMTrinket	mouseDown	OMTrinket slot 46; engine name of slot 46 in OMMultiTrinket/RAnimation/MapButton/RPButton; 4th Grade InvokeMouseDownLink (+0x9c there, +0xa8 here)
+00434c00	Global::leaf_read_fields_15	OMTrinket	mouseUp	OMTrinket slot 47; engine name mouseUp; 4th Grade InvokeMouseUpLink (+0xa0 there, +0xac here)
+00426b90	Global::leaf_read_fields_10	OMTrinket	mouseMove	OMTrinket slot 48; engine name mouseMove; 4th Grade InvokeMouseMoveLink (link +0xb0)
+00426bb0	Global::leaf_read_fields_11	OMTrinket	mouseDblClick	OMTrinket slot 49; engine name mouseDblClick (OMMultiTrinket); 4th Grade InvokeDblClickLink (link +0xb4)
+00437b00	RHotSpot::fireMouseUp	RHotSpot	mouseUp	RHotSpot's override of slot 47 (mouseUp): trSetTracking(0,0), sobPass 'mouseUp', the mouse-up link +0xac
+00437ad0	RHotSpot::call_FUN_0043f630	RHotSpot	mouseDown	RHotSpot's override of slot 46 (mouseDown); 4th Grade same slot InvokeMouseDownLink
+00438380	BigOleButton::part_of_FUN_13	BigOleButton	mouseMove	BigOleButton's override of slot 48 (mouseMove)
+00438400	BigOleButton::part_of_FUN_14	BigOleButton	mouseUp	BigOleButton's override of slot 47 (mouseUp)
+00439250	AutoLevelCheckBox::part_of_FUN_15	AutoLevelCheckBox	mouseMove	AutoLevelCheckBox's override of slot 48 (mouseMove)
+004392e0	AutoLevelCheckBox::str_isAutoLevelingEnabled_2	AutoLevelCheckBox	mouseUp	AutoLevelCheckBox's override of slot 47 (mouseUp; it toggles isAutoLevelingEnabled)
+0043f060	RPButton::part_of_FUN_0043f060	RPButton	mouseDblClick	RPButton's override of slot 49 (mouseDblClick)
+0049de50	RSelList::vf49	RSelList	mouseDblClick	RSelList's override of slot 49 (mouseDblClick); fires entrySelected
+0049def0	RSelList::vf46	RSelList	mouseDown	RSelList's override of slot 46 (mouseDown)
+00408380	Global::do_nothing_2	OMMultiTrinket	SetDefaultCursor	4th Grade name of slot 63 (OMTrinket's is pure in both games); this empty one is in OMMultiTrinket and its subclasses
+00437f50	RHotSpot::uses_api_GetPaletteEntries_21	RHotSpot	SetDefaultCursor	4th Grade name of slot 63; RHotSpot's override
+00497d50	RText::vf63	RText	SetDefaultCursor	4th Grade name of slot 63; RText's override
+0049aa70	RSmackerMovie::vf63	RSmackerMovie	SetDefaultCursor	4th Grade name of slot 63; RSmackerMovie's override
+0049dbf0	RSelList::vf63	RSelList	SetDefaultCursor	4th Grade name of slot 63; RSelList's override
+0040b800	Global::uses_FUN_0040af70_4	RContainer	trOffset	slot 51 of RContainer/RAttributeContainer/RStackingContainer; OMTrinket's engine name for slot 51 is trOffset (4th Grade OffsetBy)
+00406ea0	Global::do_nothing	RAttributeContainer	unplaceAnswer	RAttributeContainer's empty slot 75; RContainer slot 75 is unplaceAnswer (4th Grade RemoveAnswer)
+00408cc0	Global::part_of_FUN_00408cc0	RAnswer	Disable	4th Grade name of RAnswer slot 67: trSetMovable(0) and trSetTouchy(0)
+0040a460	Global::part_of_FUN_0040a460	RAnswer	Enable	4th Grade name of RAnswer slot 70: trSetMovable(1) and trSetTouchy(1)
+00409220	Global::part_of_FUN	RAnswer	ReturnHome	4th Grade name of RAnswer slot 68: when not held (+0x134), trSetXY to the home position (+0x12c, +0x130) and trSetZ(+0x150)
+004097f0	Global::uses_FUN	RAnswer	SnapIntoPlace	4th Grade name of RAnswer slot 69: centres the answer in the given rectangle with trSetXY
+00426e10	Global::get_field_0x188_2	OMAnimation	IsModified	4th Grade name of slot 101 of OMAnimation and its subclasses (returns +0x188)
+00406ec0	RAttributeContainer::uses_FUN_0040a900_2	RAttributeContainer	copy	slot 1 (Action's engine name copy; 4th Grade Clone): operator_new + copy constructor + sobClone
+0040a700	Global::return_0_3	RAnswer	copy	slot 1 (copy; 4th Grade Clone); returns 0 (not copyable)
+0040bf60	Global::return_0_4	RContainer	copy	slot 1 (copy; 4th Grade Clone); returns 0
+0040c400	RDoubleGraphicTextAnswer::uses_FUN_004200c0_4	RDoubleGraphicTextAnswer	copy	slot 1 (copy; 4th Grade Clone)
+0040f080	RGraphicAnswer::uses_FUN_004200c0_5	RGraphicAnswer	copy	slot 1 (copy; 4th Grade Clone)
+00412180	RGraphicTextAnswer::uses_FUN_004200c0_7	RGraphicTextAnswer	copy	slot 1 (copy; 4th Grade Clone)
+0041ab00	RStackingContainer::uses_FUN_004200c0_9	RStackingContainer	copy	slot 1 (copy; 4th Grade Clone)
+00420910	Global::uses_FUN_0041fed0_2	OMMultiTrinket	copy	slot 1 (copy; 4th Grade Clone): operator_new(300) + OMMultiTrinket copy constructor + sobClone
+00429ad0	Global::return_0_7	RBackPack	copy	slot 1 (copy; 4th Grade Clone); returns 0
+0042b6e0	RCharacter::uses_FUN_0042ec00_2	RCharacter	copy	slot 1 (copy; 4th Grade Clone)
+004318a0	Global::return_0_8	RDialog	copy	slot 1 (copy; 4th Grade Clone); returns 0
+00437a20	RHotSpot::uses_FUN_29	RHotSpot	copy	slot 1 (copy; 4th Grade Clone)
+0043efc0	Global::return_0_12	RLapTrap	copy	slot 1 (copy; 4th Grade Clone); returns 0
+00496bf0	RText::vf1	RText	copy	slot 1 (copy; 4th Grade Clone)
+0049b050	RSmackerMovie::vf1	RSmackerMovie	copy	slot 1 (copy; 4th Grade Clone)
+0049f740	RSelList::vf1	RSelList	copy	slot 1 (copy; 4th Grade Clone)
+0049b930	RKbdInp::vf1	RKbdInp	copy	slot 1 of an OMScriptableObject (copy; 4th Grade Clone)
+004197d0	Global::return_0_6	RPuzzle	copy	slot 1 of an OMScriptableObject (copy; 4th Grade Clone); returns 0
+00445f90	Global::return_0_15	RScenePort	copy	slot 1 (copy; 4th Grade Clone); returns 0
+00457540	Global::return_0_17	RWorldPort	copy	slot 1 (copy; 4th Grade Clone); returns 0
+00418ba0	Global::do_nothing_10	OMScriptableObject	sobGetInfo	OMScriptableObject's slot 2 (its own table holds it); OMTrinket overrides it as sobGetInfo (engine name); 4th Grade ToString
+00450000	Property::uses_FUN_0044fed0	Property	clone	4th Grade Clone (slot 1): operator_new(0x14) and the Property constructor from this one's fields
+00450300	IntProperty::uses_FUN_0044fed0_4	IntProperty	clone	4th Grade Clone (slot 1)
+00450610	StringProperty::uses_FUN_0044fed0_7	StringProperty	clone	4th Grade Clone (slot 1)
+004500c0	Property::calls_unnamed_read_globals_read_fields_38	Property	ToString	4th Grade name of slot 2 (the base calls the link at +0xc)
+00450420	IntProperty::call_RAnimation_get_framerate_str_mouseDown_2	IntProperty	ToString	4th Grade name of slot 2 (IntProperty formats with sprintf)
+00450700	StringProperty::leaf_copy_read_globals_read_fields_3	StringProperty	ToString	4th Grade name of slot 2 (StringProperty copies its string)
+00450170	Property::part_of_FUN_18	Property	SetFromString	4th Grade name of slot 3 (the base calls the link at +0x10)
+00450450	IntProperty::call_RScenePort_play_addGlobalTimer_RSndWave_registerS_3	IntProperty	SetFromString	4th Grade name of slot 3
+00450740	StringProperty::part_of_FUN_19	StringProperty	SetFromString	4th Grade name of slot 3
+00459910	Global::do_nothing_19	ActionContainer	actionAdded	ActionContainer's empty slot 10; RCompositeAction/RRandomAction override it as actionAdded; 4th Grade OnChildAdded (base empty)
+00459930	Global::do_nothing_20	ActionContainer	actionRemoved	ActionContainer's empty slot 11; RRandomAction overrides it as actionRemoved
+00461df0	RRandomAction::call_str_finished_5	RRandomAction	actionFinished	RRandomAction's slot 12 (actionFinished in RQueue/RCompositeAction; 4th Grade OnChildFinished): clears +0x60, Action::finished
+00459ec0	AnimAction::leaf_read_fields_19	AnimAction	pause	slot 7 = Action::pause (4th Grade Pause)
+00459ee0	AnimAction::leaf_read_fields_20	AnimAction	resume	slot 8 = Action::resume (4th Grade Resume)
+0045cdd0	CharacterAnimAction::uses_RCharacter_play_pause	CharacterAnimAction	pause	slot 7 = Action::pause; calls RCharacter play_pause
+0045ce20	CharacterAnimAction::uses_RCharacter_play_resume	CharacterAnimAction	resume	slot 8 = Action::resume; calls RCharacter play_resume
+0045d2b0	CharacterSpeechAction::uses_RCharacter_play_pause_2	CharacterSpeechAction	pause	slot 7 = Action::pause
+0045d300	CharacterSpeechAction::uses_RCharacter_play_resume_2	CharacterSpeechAction	resume	slot 8 = Action::resume
+0045e630	Global::do_nothing_45	EmptyAction	pause	slot 7 = Action::pause (EmptyAction's is empty)
+0045e650	Global::do_nothing_46	EmptyAction	resume	slot 8 = Action::resume (EmptyAction's is empty)
+0045f2d0	MoveXAction::uses_FUN_00457c70_FUN_8	MoveXAction	pause	slot 7 = Action::pause
+0045f320	MoveXAction::uses_FUN_00457c70_FUN_9	MoveXAction	resume	slot 8 = Action::resume
+0045f980	MoveYAction::uses_FUN_00457c70_FUN_10	MoveYAction	pause	slot 7 = Action::pause
+0045f9d0	MoveYAction::uses_FUN_00457c70_FUN_11	MoveYAction	resume	slot 8 = Action::resume
+004600f0	MoveXYAction::uses_FUN_00457c70_FUN_12	MoveXYAction	pause	slot 7 = Action::pause
+00460140	MoveXYAction::uses_FUN_00457c70_FUN_13	MoveXYAction	resume	slot 8 = Action::resume
+00460ad0	MovieAction::leaf_write_fields_22	MovieAction	pause	slot 7 = Action::pause
+00460b00	MovieAction::leaf_write_fields_23	MovieAction	resume	slot 8 = Action::resume
+0047a160	OMCursor::vf2	OMCursor	unInstall	OMCursor slot 2 (empty base); OMTCursor overrides it as unInstall (engine name)
+0047a170	OMCursor::vf3	OMCursor	vActivate	OMCursor slot 3; OMTCursor's override is vActivate
+0047a180	OMCursor::vf4	OMCursor	vDeactivate	OMCursor slot 4; OMTCursor's override is vDeactivate
+0047a140	OMCursor::vf5	OMCursor	HideSystemCursor	4th Grade name of OMCursor slot 5: scSetVisible(0)
+0047a150	OMCursor::vf6	OMCursor	vShow	OMCursor slot 6: scSetVisible(1); OMTCursor's override is vShow (4th Grade ShowSystemCursor)
+00487b30	OMTBackground::vf1	OMTBackground	bkSetRes_2	OMTBackground slot 1 (empty base); AOBackground's override is bkSetRes_2 (the second bkSetRes overload)
+00487b20	OMTBackground::vf2	OMTBackground	bkSetRes	OMTBackground slot 2 (empty base); AOBackground's override is bkSetRes
+00487b50	OMTBackground::vf4	OMTBackground	bkPushStampRect	OMTBackground slot 4 (empty base); AOBackground's override is bkPushStampRect
+00487b70	OMTBackground::vf7	OMTBackground	BuildPalette	4th Grade name of OMTBackground slot 7
+0041fa30	Global::call_SetPaletteEntries_2	AOBackground	BuildPalette	4th Grade name of slot 7; AOBackground's override sets palette entries
+0046e8b0	OMMemCanvas::vf10	OMMemCanvas	deactivatePalette	OMCanvas slot 10; OMWndCanvas's override is deactivatePalette (activatePalette is slot 9 in both)
+0046eb10	OMSound::vf12	OMSound	OnStopped	4th Grade name of OMSound slot 12: invokes the link at +0x8 (between the engine's beginning (11) and resumed (14))
+0046eb70	OMSound::vf13	OMSound	OnPaused	4th Grade name of OMSound slot 13: invokes the link at +0xc
+0046f9e0	OMWaveSound::vf2	OMWaveSound	Play	4th Grade name of slot 2: resets the device, loads (slot 4) and queues
+00470150	OMWaveSound::vf3	OMWaveSound	Stop	4th Grade name of slot 3: unprepares this sound's queued headers
+0046f5c0	OMWaveSound::vf4	OMWaveSound	Load	4th Grade name of slot 4: sets the loaded flag +0x18 and reads the data from the stream
+0046f6e0	OMWaveSound::vf5	OMWaveSound	Unload	4th Grade name of slot 5: clears +0x18 and frees the data
+0046ff20	OMWaveSound::vf6	OMWaveSound	SetVolume	4th Grade name of slot 6: clamps to 0..100 into +0x14 and rebuilds the volume table
+00471e20	OMWaveSound::vf7	OMWaveSound	GetVolume	4th Grade name of slot 7: returns +0x14
+00471e30	OMWaveSound::vf8	OMWaveSound	GetDurationMs	4th Grade name of slot 8: samples * 1000 / rate
+0046f800	OMWaveSound::vf9	OMWaveSound	Pause	4th Grade name of slot 9: sets the paused flag +0x28
+0046fcd0	OMWaveSound::uses_waveOutPause_2	OMWaveSound	Resume	4th Grade name of slot 10: clears the paused flag +0x28 and requeues
+004713c0	OMWaveSound::vf15	OMWaveSound	DrainQueue	4th Grade name of slot 15: services the queue while fewer than 2 buffers are pending
+00478250	OMResMgrFileRes::vf1	OMResMgrFileRes	CreateStream	4th Grade name of slot 1: operator_new(0x40) and an OMIStreamRes for the resource
+00478040	OMResMgrFileDLL16::vf1	OMResMgrFileDLL16	CreateStream	4th Grade name of slot 1: operator_new(0x58) and an OMIStreamDLL16
+00478210	OMResMgrFileRes::vf2	OMResMgrFileRes	enumResTypes	role name: forwards to OMIStreamRes::enumResTypes (4th Grade's LookupById does not fit this body)
+00478230	OMResMgrFileRes::vf3	OMResMgrFileRes	enumResIDs	role name: forwards to OMIStreamRes::enumResIDs
+00478000	OMResMgrFileDLL16::vf2	OMResMgrFileDLL16	enumResTypes	role name: forwards to OMIStreamDLL16::enumResTypes
+00478020	OMResMgrFileDLL16::vf3	OMResMgrFileDLL16	enumResIDs	role name: forwards to OMIStreamDLL16::enumResIDs
+00476b90	OMIStreamFile::vf4	OMIStreamFile	clone	4th Grade Clone (slot 4): operator_new(0x3c) and the copy constructor
+00474370	OMIStreamDLL16::vf4	OMIStreamDLL16	clone	4th Grade Clone (slot 4)
+004809f0	OMIStreamRes::vf4	OMIStreamRes	clone	4th Grade Clone (slot 4)
+00482e80	OMSDataProperty::vf1	OMSDataProperty	SetValue	4th Grade name of slot 1: passes the value to the link at +0xc and returns 1
+00483d10	OMScriptableObjectProperty::vf1	OMScriptableObjectProperty	SetValue	4th Grade name of slot 1 (the base)
+00483d40	OMScriptableObjectProperty::vf3	OMScriptableObjectProperty	Invoke	4th Grade name of slot 3 (the base)
+00482070	OMSEventProperty::vf3	OMSEventProperty	Invoke	4th Grade name of slot 3: invokes the link at +0xc
+00482470	OMSMethodProperty::vf3	OMSMethodProperty	Invoke	4th Grade name of slot 3: prepareParameters, then the link at +0xc
+0046a2b0	OMWindow::vf16	OMWindow	UpdateFrame	4th Grade name of OMWindow slot 16 (empty here)
+0046a710	OMTask::vf0	OMTask	Run	4th Grade name of OMTask's only slot: invokes the link at +0x8
+00409dd0	Global::do_nothing_4	OMLinkToFct	setTarget	role name: slot 3 of the 5-slot link tables (setTarget, as ApplyLinkSlotNames names it); empty for OMLinkToFct
+00409df0	Global::return_0_2	OMLinkToFct	getTarget	role name: slot 4 of the link tables (getTarget); returns 0 for OMLinkToFct

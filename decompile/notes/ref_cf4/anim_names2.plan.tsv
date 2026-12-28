@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+004880f0	Global::helper_str_System_font_FUN_0042ed10_FUN_004197f0	Global	palette_GetCurrent	cf4 palette_GetCurrent: the same body (*DAT_004d8f90, or 0 when unset); anim_StartSequence calls it at the same place as cf4

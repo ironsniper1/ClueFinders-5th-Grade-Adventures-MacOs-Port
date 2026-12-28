@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+004971c0	RText::helper_FUN_00423ed0_2	RText	setFont	engine name RText::setFont [likely] (TLCLLShelldll.dll has three RText::setFont overloads): when the font object differs it releases the old one (releaseFont), stores it in font and re-lays out the text; text_SetFontNFNT / text_SetFontTrueType sit right after it
+004972c0	Global::call_OffsetRect_3	RText	setPoint	engine name RText::setPoint [likely] (TLCLLShelldll.dll 10020850): stores the point at +0xf0 / +0xf4 and re-lays out the text
+00497130	Global::unreferenced_leaf_compute	RText	getPoint	engine name RText::getPoint [likely] (TLCLLShelldll.dll 1001f7f0, 2 instructions here and there): returns this + 0xf0, the point setPoint stores
+00497e10	OMTrinket::uses_OffsetRect_6	RText	text_UpdateRect	role name: setCenter, setFont, setPoint and the text setters call it: gets the text's extent from the font (vtable +0x1c), offsets it to the point (centred when center is set) and sets the trinket rect (trSetRect)

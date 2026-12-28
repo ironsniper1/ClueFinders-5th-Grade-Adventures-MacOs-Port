@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+004a9f99	Global::uses_wrap_LeaveCriticalSection_5	Global	__commit	MSVC CRT _commit(fh): EBADF (9) for a bad handle, __lock_fhandle, FlushFileBuffers on __get_osfhandle, GetLastError on failure
+004ae45c	Global::part_of_memset_4	Global	_fix_grouping	MSVC CRT initmon.c fix_grouping: turns the grouping string's digits into values and removes the ';' separators
+004ae33a	Global::part_of_memset_3	Global	__get_lc_lconv	MSVC CRT initmon.c _get_lc_lconv [likely]: fills the monetary lconv fields with ___getlocaleinfo (LOCALE_SINTLSYMBOL 0x15, LOCALE_SCURRENCY 0x14, ...); right after __init_monetary, which calls it
+004acdca	Global::part_of_cfltcvt_memset	Global	___dtold	MSVC CRT __dtold(_LDOUBLE *, double *): converts a double to the 80-bit form: zero, denormal (exponent 0x3c01) and inf / NaN (0x7fff) cases, explicit integer bit 0x80000000
+004ae7c0	Global::helper_str_LC_COLLATE_memset	Global	_strcspn	MSVC CRT strcspn: builds the 32-byte bitmap of the control string and counts the leading chars not in it; the setlocale code calls it with its separator sets
+004ae726	Global::return_0_32	Global	___init_collate	MSVC CRT initcoll.c __init_collate [likely]: returns 0; between __init_ctype and _strcmp
+004a73f5	Global::return_0_31	Global	___init_dummy	MSVC CRT setlocale.c __init_dummy [likely]: returns 0; between __expandlocale and __strcats, the setlocale.c functions

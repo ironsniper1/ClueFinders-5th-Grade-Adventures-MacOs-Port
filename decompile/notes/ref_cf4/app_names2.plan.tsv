@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+0049b850	Global::part_of_str_OM_APP_ICON_SMALL_5	Global	kbd_SetMainWindow	cf4 kbd_SetMainWindow: stores the window (DAT_004d9e88, whose keyDown link RKbdInp code sets) and is the first call app_CreateMainWindows makes with the new EffectsWindow, as in cf4
+00444100	Global::uses_FUN_00409e60	Global	scene_SetMainWindow	cf4 scene_SetMainWindow: stores the EffectsWindow in DAT_004d5c70 (the window play_iris/play_wipe use) right after kbd_SetMainWindow in app_CreateMainWindows, as in cf4; here it also moves a window link (+0x120) to the new window

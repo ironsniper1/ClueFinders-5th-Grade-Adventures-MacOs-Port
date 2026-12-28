@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+0046c380	Global::uses_wrap_GetWindow_9	Global	app_WndProc	cf4 app_WndProc: window procedure of the main window, the same prototype uint (HWND, UINT, WPARAM, uint) ending in DefWindowProcA; calls app_TranslateKey for keys
+0046d390	Global::part_of_wrap_GetWindow_11	Global	app_TranslateKey	cf4 app_TranslateKey: the same prototype (int *, int); reads the event (OMEventGet), maps the special keys and passes the key on (OMEventSet, OMWindow::xkeyDown); only app_WndProc calls it
+00469010	Global::str_OM_OMWindowChildClass_3	Global	win_WndProc	cf4 win_WndProc: window procedure of every OMWindow, the same unusual Ghidra prototype HICON (HWND, UINT, HDC, HWND); gets the OMWindow with GetWindowLongA
+0046a760	Global::uses_FUN_004305b0_4	Global	task_Reprioritize	cf4 task_Reprioritize: stores the new priority (+4), removes the task from the app task list (+0x40) and re-inserts it sorted
+0046c150	Global::wrap_FreeLibrary	Global	ddraw_FreeLibrary	role name: frees DAT_004d87ac, the module loaded with LoadLibraryA("DDRAW.DLL"), and clears it

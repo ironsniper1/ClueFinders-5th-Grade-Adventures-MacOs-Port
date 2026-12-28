@@ -1,0 +1,15 @@
+address	expect	class	name	evidence
+00441150	Global::do_nothing_14	Global	rsc_InitHook_nop	role name: an empty function rsc_Init calls (through its ILT thunk 0040159b) between installing the speech-start link and setting the DLL directory; a placeholder hook
+004490d0	Global::do_nothing_15	Global	startup_PreRunHook_nop	role name: an empty function startup_Main calls (thunk 00402dc9) after Script::registerGeneralCommands and before globalTimer_InstallTask
+0044e540	Global::do_nothing_16	Global	startup_ShutdownHook_nop	role name: an empty function startup_Main calls last on both shutdown paths (thunk 0040292d), after worldport_SaveAndClose; 4th Grade's startup also ends its shutdown with a call to an empty function
+00413d40	Global::call_DeleteMenu_str_CURSOR_4	Global	xml_FreeEntry_cb	role name: the callback ~OMXMLNode passes (thunk 004015e1) to OMList_ForEach_00419490 over its +0x48 list: frees the entry's +0x18 block; the sibling callbacks are xml_FreeAttribute_cb and xml_FreeString_cb
+00431a80	Global::return_0x4d47a8	Global	tokenizer_EmptyString_v5	role name: slot 5 of Class_004c96a4's vtable (004c96b8, through thunk 0040351c): returns DAT_004d47a8, the empty-string buffer tokenizer_GetWord writes into
+00431aa0	Global::return_0x1_2	Global	tokenizer_True_v6	role name: slot 6 of Class_004c96a4's vtable (004c96bc, through thunk 00403797): returns 1
+0046d750	Global::return_0x1_3	Global	WinMain_GetOne	role name: WinMain stores its result (1) in DAT_004d879c, which nothing else reads; the engine DLL has the same 2-instruction function right after its WinMain (ompp32x.tlc FUN_1000b9f0)
+0040b0e0	Global::get_field_0x150	Global	unreferenced_get_field_0x150	dead code: only its ILT thunk 00402d6f points at it and nothing references the thunk; returns +0x150 (an out-of-line copy of an RContainer inline accessor)
+00415c90	Global::get_field_0x2c	Global	unreferenced_get_field_0x2c	dead code: only its ILT thunk 0040313e points at it and nothing references the thunk; returns +0x2c
+0041eb30	Global::calls_unnamed_read_globals_loop	Global	unreferenced_calls_unnamed_read_globals_loop	dead code: only its ILT thunk 0040209a points at it and nothing references the thunk; (ptr, size, count, fn) calls fn count times, the shape of an MSVC vector constructor / destructor iterator
+0041ef30	Global::call_DeleteMenu_str_CURSOR_6	Global	unreferenced_call_DeleteMenu_str_CURSOR_6	dead code: only its ILT thunk 0040142e points at it and nothing references the thunk; frees the block at (+0x108)+4 and clears it
+0044eef0	Global::leaf_small	Global	unreferenced_leaf_small_2	dead code: only its ILT thunk 00403bf7 points at it and nothing references the thunk; returns -1
+00497170	Global::get_field_0xd8	Global	unreferenced_get_field_0xd8	dead code: nothing references it; returns RText +0xd8
+004a3ad2	Global::do_nothing_72	Global	unreferenced_do_nothing_72	dead code: nothing references it and the instruction before it is a call that does not return; a single RET in the C runtime after _fast_error_exit

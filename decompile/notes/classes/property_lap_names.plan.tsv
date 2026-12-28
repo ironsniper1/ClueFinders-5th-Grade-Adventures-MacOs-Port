@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+00450040	Global::get_field_0x8_28	Global	property_GetName	role name: returns +8, the copy of the name the Property constructor makes (cf4 property_NameEquals compares this field, cf4 Property::get_f8, with the string); sits in the Property block between clone and ToString
+00450060	Global::get_field_0xc_3	Global	property_GetLinkC	role name: returns +0xc, the getter link that cf4 property_SetLinkC replaces and Property::ToString calls; the pair of property_SetLinkC
+004500a0	Global::get_field_0x10	Global	property_GetLink10	role name: returns +0x10, the setter link that cf4 property_SetLink10 replaces and Property::SetFromString calls; the pair of property_SetLink10
+00439cb0	RLapTrap::uses_FUN_004197f0_RPButton_factory_3	RLapTrap	laptrap_AddButton	cf4 laptrap_AddButton [sure]: new RPButton for a sequence (0x1d0 bytes here), click sound set, added as a part, frame 3 when the state is 3 (disabled); the same body as the already named laptrap_AddButtonAt, which follows it, without the trSetXY call
+00459890	Global::part_of_FUN_23	Global	vcall_0x30	role name, same convention as vcall_8 / vcall_0xc: only calls this's vtable +0x30
+004333c0	Global::part_of_str_defaultFilter	Global	text_CopyLine	role name: copies chars up to CR or LF (or the end) into the buffer, zero-terminates it, then skips the line breaks; used by str_defaultFilter

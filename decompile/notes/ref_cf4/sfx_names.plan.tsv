@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+0046eaa0	Global::helper_FUN_0044ce70_FUN_00445cc0	OMSound	sound_SetLoopCount	4th Grade name (OMSound::sound_SetLoopCount): stores the count at +0x20 when -1 or > 0; sfx_Play calls it with 1 and -1 (loop) at the same two places 4th Grade's sfx_Play calls sound_SetLoopCount
+0044e1b0	Global::callback_of_FUN_0044ce70	Global	sfx_OnFinished	4th Grade name: the function sfx_Play wraps in an OMLinkToFct and gives OMSound::finishedSetLink, where 4th Grade's sfx_Play passes sfx_OnFinished; invokes the record's link (+0xc), unlinks the record from the active list DAT_004d6c1c, frees it
+0044e170	Global::helper_FUN_0044ce70_str_ResumeSound	Global	sfx_FreeRecord	4th Grade name (cf4 0044d380): same body (deleting destructors of the sound +4 and resource +8, operator_delete of the link +0xc); called by sfx_Kill and sfx_OnFinished as in 4th Grade

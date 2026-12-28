@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+00431c30	Global::uses_strchr_3	Global	tokenizer_CountWords	role name: counts the words in the string, a word being a run of chars that are neither whitespace (when the flag at +4 is set) nor in the delimiter set at +8 (strchr); a method of Class_004c96a4, the text splitter next to RDatasetBank
+00431af0	Global::uses_strchr_2	Global	tokenizer_GetWord	role name: skips to the n-th word by the same rules and copies it (at most 0x4f chars) into the buffer DAT_004d47a8
+00431d60	Global::uses_DeleteMenu_str_CURSOR_30	Global	datasetBank_FreeTables	role name: ~RDatasetBank calls it: deletes each object of the table at +0x14 (count +0x1c) and frees the nested tables at +0x24 (count +0x20)

@@ -1,0 +1,18 @@
+address	expect	class	name	evidence
+004aa996	Global::helper_frnd_copysign	Global	_sptype	MSVC CRT _sptype: classifies a double into 1 +inf, 2 -inf, 3 quiet NaN, 4 signalling NaN, 0 otherwise, the values of the CRT T_PINF / T_NINF / T_QNAN / T_SNAN; _ceil and _floor switch on it
+004aa9f0	Global::helper_frnd_copysign_2	Global	_decomp	MSVC CRT _decomp: (double, int *exp): splits a double into mantissa and exponent, normalising denormals (exponent starts at -0x3fd)
+004aaace	Global::helper_frnd_copysign_3	Global	_ctrlfp	MSVC CRT _ctrlfp [likely]: reads and sets the x87 control word (Ghidra only shows the read); _ceil and the other math functions call it on entry (_maskfp) and on every return (_rstorfp)
+004aa909	Global::helper_RaiseException_copysign	Global	_set_exp	MSVC CRT _set_exp: (double, int exp): replaces the exponent field with exp + 0x3fe
+004aa946	Global::call_RaiseException_copysign	Global	_add_exp	MSVC CRT _add_exp: (double, int exp): adds exp to the current exponent and calls _set_exp
+004aa8ca	Global::helper_RaiseException_frnd	Global	_errcode	MSVC CRT _errcode: maps the exception flags to the matherr codes 5 (_TLOSS), 1 (_DOMAIN), 2 (_SING), 3 (_OVERFLOW), 4 (_UNDERFLOW)
+004aa13a	Global::helper_frnd	Global	_handle_qnan1	MSVC CRT _handle_qnan1: (opcode, x): calls __umatherr when no matherr is installed, else errno = EDOM (0x21), restores the control word and returns x; _ceil passes opcode 0xc (_FpCodeCeil)
+004aa18e	Global::uses_return	Global	_handle_qnan2	MSVC CRT _handle_qnan2: the two-argument version, returns x + y
+004aa1ee	Global::helper_frnd_2	Global	_except1	MSVC CRT _except1: __handle_exc, else __raise_exc, then _errcode, __umatherr or __set_errno, restore the control word
+004aa286	Global::uses_RaiseException_2	Global	_except2	MSVC CRT _except2: the two-operand version of _except1
+004b20ff	Global::uses_copysign	Global	ldexp	MSVC CRT ldexp: (double, int); its NaN path calls _handle_qnan2 with opcode 0x19 = 25 = _FpCodeLdexp
+004afd6d	Global::call_copysign	Global	_scalb	MSVC CRT _scalb [likely]: (double, long) that only calls ldexp
+004afd83	Global::uses_frnd_4	Global	_logb	MSVC CRT _logb: its NaN path calls _handle_qnan1 with opcode 0x25 = 37 = _FpCodeLogb
+004afe6a	Global::uses_RaiseException_3	Global	_nextafter	MSVC CRT _nextafter: (double, double); its NaN path calls _handle_qnan2 with opcode 0x26 = 38 = _FpCodeNextafter
+004b0141	Global::part_of_frnd	Global	_fpclass	MSVC CRT _fpclass: returns the _FPCLASS_* bits (0x200 +inf, 4 -inf, 2 quiet NaN, 1 signalling NaN, 0x80 / 0x10 denormals, 0x40 / 0x20 zeros, 0x100 / 8 normals)
+004ac0dc	Global::uses_frnd_3	Global	_d_inttype	MSVC CRT _d_inttype: 0 for a non-integer (or special by _fpclass), 1 for an odd integer, 2 for an even one (via __frnd of y and y / 2)
+004abfac	Global::uses_frnd_5	Global	_powhlp	MSVC CRT _powhlp [likely]: (double x, double y, double *result): the pow special-case helper that calls _d_inttype

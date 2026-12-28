@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+004439d0	Global::str_effectFinished	Global	fireEffectFinished	role name: the event 'effectFinished' passes it to every object in the listener list DAT_004d5c4c (a ForEach inlined over that OMList)
+00443a50	Global::str_exittingGame	Global	fireExittingGame	role name: the event 'exittingGame' (spelled as in the game) passes it to every object in the listener list DAT_004d5c4c (a ForEach inlined over that OMList)
+00443cb0	Global::str_backgroundClicked	Global	fireBackgroundClicked	role name: the event 'backgroundClicked' passes it to every object in the listener list DAT_004d5c4c (a ForEach inlined over that OMList)
+00443dc0	Global::str_paused	Global	firePaused	role name: the event 'paused' passes it to every object in the listener list DAT_004d5c4c (a ForEach inlined over that OMList)
+00443ff0	Global::str_resumed	Global	fireResumed	role name: the event 'resumed' passes it to every object in the listener list DAT_004d5c4c (a ForEach inlined over that OMList)
+00443b10	Global::str_spacebarPressed	Global	fireSpacebarOrReturnPressed	role name: reads the key; 0x20 fires 'spacebarPressed', otherwise 'returnPressed', each passed to every object in the listener list DAT_004d5c4c
+00441f50	Global::str_DLLCached	Global	fireDLLCached	role name: records the cached DLL entry (DAT_004d5be4), releases its pending stream, then passes 'DLLCached' to every object in the listener list DAT_004d5b84
+00442120	Global::str_resourceCached	Global	fireResourceCached	role name: records the cached resource entry (DAT_004d5be8), releases its pending stream, then passes 'resourceCached' to every object in the listener list DAT_004d5b84
+0049b7e0	Global::str_keyPressed	Global	fireKeyPressed	role name: stores the key at this+0x14 and sobPass(this, 'keyPressed')
+00439e60	Global::str_backpackAddItem_2	Global	playBackpackAddItem	role name: sobPlay(g_worldPort, 'backpackAddItem') with the item number (sprintf %d of param_1) as its parameter

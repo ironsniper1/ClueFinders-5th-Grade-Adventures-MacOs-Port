@@ -1,0 +1,2 @@
+address	old	new	evidence
+004a2b6a	call_amsg_exit	_purecall	the MSVC CRT pure-virtual stub: it only calls _amsg_exit(0x19) (_RT_PUREVIRT = 25), and it fills the abstract slots of OMCanvas, OMFont, OMIStream, OMSound, OMTrinket and others

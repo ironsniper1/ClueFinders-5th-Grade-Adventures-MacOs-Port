@@ -1,0 +1,42 @@
+address	class	name	evidence
+00421a70	OMMultiTrinket	getChildById	walks the child list at +0x100 and returns the object of the entry whose id (+0xc) matches
+00497110	RText	getColorIndex	returns +0xf8, read by RText::get_colorIndex; called on child 3 by get_textColorIndex
+00497120	RText	getFont	returns +0xe8, the font object whose virtuals give ascent, descent and leading
+00497140	RText	getText	returns +0xe0, the string RText::get_textWidth measures
+00497150	RText	getWrap	returns +0xdc; called on the text child by get_textWrap, get_text1Wrap, get_text2Wrap
+00497160	RText	getCenter	returns +0xd4, read by RText::get_center; called on the text child by get_textIsCentering
+00497180	RText	setColorIndex	stores +0xf8 and redraws; called by RText::set_colorIndex
+004971a0	RText	setCenter	stores +0xd4 and re-lays out; called by RText::set_center
+00497380	RText	setWrap	stores +0xdc and redraws; called on the text child by set_textWrap
+0048b4d0	OMAnimation	getFrame	called by OMAnimation::get_frame and on the graphic child by get_graphicFrameNumber
+0048b450	OMAnimation	setFrame	virtual slot 88 (+0x160), called by OMAnimation::set_frame and on the graphic child by set_graphicFrameNumber
+0040c5d0	RDoubleGraphicTextAnswer	getTextColorIndex	helper of script property textColorIndex (RDoubleGraphicTextAnswer::get_textColorIndex @ 0040dfa0); child id 3
+0040c610	RDoubleGraphicTextAnswer	getText1IsCentering	helper of script property text1IsCentering (RDoubleGraphicTextAnswer::get_text1IsCentering @ 0040e020); child id 3
+0040c760	RDoubleGraphicTextAnswer	getText1Wrap	helper of script property text1Wrap (RDoubleGraphicTextAnswer::get_text1Wrap @ 0040e170); child id 3
+0040c7a0	RDoubleGraphicTextAnswer	getText2IsCentering	helper of script property text2IsCentering (RDoubleGraphicTextAnswer::get_text2IsCentering @ 0040e1f0); child id 4
+0040c8f0	RDoubleGraphicTextAnswer	getText2Wrap	helper of script property text2Wrap (RDoubleGraphicTextAnswer::get_text2Wrap @ 0040e340); child id 4
+0040cb30	RDoubleGraphicTextAnswer	setGraphic1FrameNumber	helper of script property graphic1FrameNumber (RDoubleGraphicTextAnswer::set_graphic1FrameNumber @ 0040e630); child id 1
+0040cb60	RDoubleGraphicTextAnswer	setGraphic1ID	helper of script property graphic1ID (RDoubleGraphicTextAnswer::set_graphic1ID @ 0040e660)
+0040cc00	RDoubleGraphicTextAnswer	setGraphic1OffsetZ	helper of script property graphic1OffsetZ (RDoubleGraphicTextAnswer::set_graphic1OffsetZ @ 0040e690); child id 1,3
+0040cc30	RDoubleGraphicTextAnswer	setGraphic2FrameNumber	helper of script property graphic2FrameNumber (RDoubleGraphicTextAnswer::set_graphic2FrameNumber @ 0040e6c0); child id 2
+0040cc60	RDoubleGraphicTextAnswer	setGraphic2ID	helper of script property graphic2ID (RDoubleGraphicTextAnswer::set_graphic2ID @ 0040e6f0)
+0040cd00	RDoubleGraphicTextAnswer	setGraphic2OffsetZ	helper of script property graphic2OffsetZ (RDoubleGraphicTextAnswer::set_graphic2OffsetZ @ 0040e720); child id 2,4
+0040cd30	RDoubleGraphicTextAnswer	setTextColorIndex	helper of script property textColorIndex (RDoubleGraphicTextAnswer::set_textColorIndex @ 0040e7d0); child id 3,4
+0040cdb0	RDoubleGraphicTextAnswer	setText1IsCentering	helper of script property text1IsCentering (RDoubleGraphicTextAnswer::set_text1IsCentering @ 0040e840); child id 3
+0040d0b0	RDoubleGraphicTextAnswer	setText1Wrap	helper of script property text1Wrap (RDoubleGraphicTextAnswer::set_text1Wrap @ 0040e9d0); child id 3
+0040d120	RDoubleGraphicTextAnswer	setText2IsCentering	helper of script property text2IsCentering (RDoubleGraphicTextAnswer::set_text2IsCentering @ 0040ea40); child id 4
+0040d420	RDoubleGraphicTextAnswer	setText2Wrap	helper of script property text2Wrap (RDoubleGraphicTextAnswer::set_text2Wrap @ 0040ebd0); child id 4
+0040f0d0	RGraphicAnswer	getGraphicFrameNumber	helper of script property graphicFrameNumber (RGraphicAnswer::get_graphicFrameNumber @ 0040f4b0); child id 1
+0040f140	RGraphicAnswer	setGraphicFrameNumber	helper of script property graphicFrameNumber (RGraphicAnswer::set_graphicFrameNumber @ 0040f590); child id 1
+0040f170	RGraphicAnswer	setGraphicID	helper of script property graphicID (RGraphicAnswer::set_graphicID @ 0040f5c0)
+00412260	RGraphicTextAnswer	getGraphicFrameNumber	helper of script property graphicFrameNumber (RGraphicTextAnswer::get_graphicFrameNumber @ 00412fc0); child id 1
+004122b0	RGraphicTextAnswer	getTextColorIndex	helper of script property textColorIndex (RGraphicTextAnswer::get_textColorIndex @ 00413070); child id 2
+004122d0	RGraphicTextAnswer	getTextIsCentering	helper of script property textIsCentering (RGraphicTextAnswer::get_textIsCentering @ 004130a0); child id 2
+00412420	RGraphicTextAnswer	getTextWrap	helper of script property textWrap (RGraphicTextAnswer::get_textWrap @ 004131f0); child id 2
+00412590	RGraphicTextAnswer	setGraphicFrameNumber	helper of script property graphicFrameNumber (RGraphicTextAnswer::set_graphicFrameNumber @ 004133d0); child id 1
+004125c0	RGraphicTextAnswer	setGraphicID	helper of script property graphicID (RGraphicTextAnswer::set_graphicID @ 00413400)
+004126a0	RGraphicTextAnswer	setTextColorIndex	helper of script property textColorIndex (RGraphicTextAnswer::set_textColorIndex @ 004134c0); child id 2
+004126d0	RGraphicTextAnswer	setTextIsCentering	helper of script property textIsCentering (RGraphicTextAnswer::set_textIsCentering @ 004134f0); child id 2
+004129d0	RGraphicTextAnswer	setTextWrap	helper of script property textWrap (RGraphicTextAnswer::set_textWrap @ 00413680); child id 2
+0042d510	RCharacter	setSettlePoseID	helper of script property settlePoseID (RCharacter::set_settlePoseID @ 0042e370); child id 1
+0048e780	OMAnimation	setSoundOn	helper of script property soundOn (OMAnimation::set_soundOn @ 0048e430)

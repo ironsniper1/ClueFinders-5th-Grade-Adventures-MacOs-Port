@@ -1,0 +1,7 @@
+address	name	class	votes	round	evidence
+0041f9b0	call_FreeResource	AOBackground	1	1	the only vtable that holds it is AOBackground's (slot 004c8e48[2])
+0041f9e0	call_OMAnimation_factory_FUN_00445cc0	AOBackground	1	1	the only vtable that holds it is AOBackground's (slot 004c8e48[1])
+0041fa10	get_field_0x18_2	AOBackground	1	1	the only vtable that holds it is AOBackground's (slot 004c8e48[3])
+0041fa30	call_SetPaletteEntries_2	AOBackground	1	1	the only vtable that holds it is AOBackground's (slot 004c8e48[7])
+00463d60	uses_FUN_00463d90	VerbAction	1	1	the only vtable that holds it is VerbAction's (slot 004cb044[0])
+00464400	uses_FUN_67	VerbAction	1	1	the only vtable that holds it is VerbAction's (slot 004cb044[9])

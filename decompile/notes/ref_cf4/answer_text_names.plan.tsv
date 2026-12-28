@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+0040c5f0	Global::uses_get_field_0xe0	Global	dgtAnswer_GetText1	cf4 dgtAnswer_GetText1: getText of text part 3; sits beside dgtAnswer_SetFontNFNT (0040ca20)
+0040c780	Global::uses_get_field_0xe0_2	Global	dgtAnswer_GetText2	cf4 dgtAnswer_GetText2: getText of text part 4
+00412660	Global::uses_FUN_00423ed0_20	Global	gtAnswer_SetText	cf4 gtAnswer_SetText: text_SetString on the text part (2), then updateBox (cf4 multi_RecalcBounds); beside gtAnswer_SetFontNFNT (004124d0)
+0040c510	Global::uses_get_field_0xe8	Global	dgtAnswer_GetFont	role name: getFont of text part 3 (the font the dgtAnswer_SetFont* setters change)
+0040c560	Global::call_FUN_00420f90	Global	dgtAnswer_GetLayer1Dz	role name: multi_GetPartDzById(part 1); the getter partner of cf4 dgtAnswer_SetLayer1Z
+0040c5b0	Global::call_FUN_00420f90_2	Global	dgtAnswer_GetLayer2Dz	role name: multi_GetPartDzById(part 2); the getter partner of cf4 dgtAnswer_SetLayer2Z

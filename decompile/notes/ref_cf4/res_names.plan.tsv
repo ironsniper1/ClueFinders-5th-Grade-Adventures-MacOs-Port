@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+0047f2f0	Global::str_CURSOR_2	Global	res_TypeNameToId	cf4 res_TypeNameToId: looks the name up in the type table (CURSOR, BITMAP, ... at 004d13f8) and returns its id; same place after res_Lock/unlock as in cf4
+0047f360	Global::str_BITMAP_2	Global	res_TypeIdToName	cf4 res_TypeIdToName: the reverse lookup in the same table
+0047f3a0	Global::callback_of_str_CURSOR	Global	resEnum_AddId_cb	cf4 resEnum_AddId_cb: the enum callback that appends each numeric id (& 0x7fff, ids with a zero high word) to the result list
+0047f530	Global::uses_str_BITMAP_3	Global	resEnum_AddName_cb	cf4 resEnum_AddName_cb: the enum callback that converts the type id with res_TypeIdToName and appends a copy of the name to the result list
+0047f6f0	Global::uses_FreeLibrary_2	Global	res_FreeStatics	cf4 res_FreeStatics: frees the name buffer, the null-terminated name list and the default OMResFile module

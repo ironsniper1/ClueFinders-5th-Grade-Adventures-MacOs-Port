@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0041c310	RVerticalContainer::str_attribute_5	RVerticalContainer	vContainer_BuildAttributeString	role name: concatenates the "attribute" values of the answers in its list (+0x138) into a new string; get_answerMatchString calls it and isSolved compares entries with it
+0040fe50	RGridContainer::uses_FUN_00411e80	RGridContainer	grid_AddMatchString	role name: appends a copy of the string to the match-string list at +0x18c (sorted insert with OMList_IterInsertAfter); the constructor and play_addAnswerMatch call it
+0041bb20	RVerticalContainer::uses_FUN_00411e80_2	RVerticalContainer	vContainer_AddMatchString	role name: the RVerticalContainer copy of grid_AddMatchString (same body); its constructor and play_addAnswerMatch call it
+0041cfc0	Global::uses_FUN_0040af70_8	Global	answer_CompareDropTop_cb	role name: sort predicate: true when the first answer's drop rect top (answer_GetDropRect + 4) is above the second's

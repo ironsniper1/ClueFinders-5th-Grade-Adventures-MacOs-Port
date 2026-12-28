@@ -1,0 +1,10 @@
+address	expect	class	name	evidence
+0041d240	Global::calls_unnamed_read_globals_read_fields_loop	Global	OMList_FindIf_0041d240	cf4 template name OMList_FindIf: (mode, f0, f1, f2, arg): walks from the head calling f0(), f1(arg) or f2(item, arg) by mode and returns the first item for which it is true
+00424170	Global::calls_unnamed_read_globals_read_fields_loop_2	Global	OMList_FindIfReverse_00424170	role name: the same as OMList_FindIf but walks from the tail (+8) through prev (+4)
+00415b30	Global::uses_do_nothing	Global	OMList_DeleteAll_00415b30	role name: runs a no-op callback over every item (iteration-stack push/pop as in OMList_ForEach), then empties the list, deleting each item and node
+004229a0	Global::leaf_read_globals_write_fields_23	OMPoint	set	engine name OMPoint::set [likely] (ompp32x.tlc 10001bd0, 5 instructions): stores x and y, the same 5-instruction body; called on a local point with the two coordinates
+0046a4b0	Global::part_of_wrap_GetWindow_9	Global	OMList_IterInsertAfter_0046a4b0	OMList template name: inserts a new node (0xc bytes) holding the item after the iterator's node, fixes the iteration stack and count++, the same body as the other OMList_IterInsertAfter copies
+0043ee60	OMApp::uses_operator_new_85	OMApp	OMList_IterInsertAfter_0043ee60	OMList template name: the same insert-after body (new 0xc-byte node after the current one, iteration stack fixed, count++)
+00487d50	OMApp::part_of_str_OM_OMWindowChildClass_8	OMApp	OMList_IterInsertAfter_00487d50	OMList template name: the same insert-after body
+0046a020	Global::part_of_str_OM_OMWindowChildClass	Global	OMList_Clear_0046a020	OMList template name, the same as the other OMList_Clear copies: empties the list (count, head, tail, depth -1) and frees every node, deleting each item through its vtable when the flag is set
+0046a080	Global::part_of_wrap_GetWindow_2	Global	OMList_Contains_0046a080	role name in the OMList template naming: walks from the head and returns whether a node holds the item

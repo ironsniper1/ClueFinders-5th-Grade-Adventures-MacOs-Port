@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+00475150	Global::uses_wrap_LeaveCriticalSection_12	Global	ne_ReadMZHeader	cf4 ne_ReadMZHeader: reads the 0x40-byte MZ header (lseek 0, read 0x40) into DAT_004d8934, with the same per-file copy in the cache record
+00474860	Global::uses_wrap_LeaveCriticalSection_10	Global	ne_ReadResourceTable	role name: reads the NE resource table (from NE header +0x24 to +0x26, past e_lfanew) into DAT_004d893c once, from memory or the file; the part cf4 ne_LoadResourceTable does inline
+00474e80	Global::uses_wrap_LeaveCriticalSection_11	Global	ne_ReadNameTable	role name: reads the name block (offsets shifted by the resource table's alignment) into DAT_004d892c once; the part cf4 ne_LoadNameTable does inline
+004746c0	Global::uses_str_BITMAP_4	Global	ne_LoadResourceTable	cf4 ne_LoadResourceTable [likely]: ne_ReadMZHeader, read the resource table, then the name table and type-name list builders, as in cf4
+00474960	Global::uses_str_BITMAP	Global	ne_ListTypeNames	cf4 ne_ListTypeNames [likely]: walks the resource table and builds the sorted list of type names with res_TypeIdToName
+00474bc0	Global::uses_str_BITMAP_2	Global	ne_LoadNameTable	cf4 ne_LoadNameTable [likely]: reads the name table (ne_ReadNameTable) and builds the sorted name list with res_TypeIdToName
+00474f60	Global::uses_str_CURSOR	Global	ne_LoadResourceTable2	cf4 ne_LoadResourceTable2 [likely] (the second compiled copy): ne_ReadMZHeader, the resource table, res_TypeNameToId, then dll16_FindResType (cf4 ne_FindType) and the name lookup
+00475060	Global::part_of_str_CURSOR	Global	ne_LoadNameTable2	cf4 ne_LoadNameTable2 [likely]: looks a resource up by name or id in the name table (ne_ReadNameTable)
+00474560	Global::uses_wrap_LeaveCriticalSection_9	Global	neFile_DeleteThis	cf4 neFile_DeleteThis [likely]: flushes the info cache, frees the tables, closes the file handle and deletes the record
+00474390	Global::part_of_FUN_00442a30_2	Global	neFile_Construct	cf4 neFile_Construct [likely]: the NE file record {name, tables, handle}, added to the cache list

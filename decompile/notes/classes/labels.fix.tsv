@@ -1,0 +1,3 @@
+address	old	new	evidence
+004cbe90	vtable_OMTCursor	vtable_OMTCursor_OMCursor	the vtable of OMTCursor's OMCursor part (stored at +0xd0); OMTCursor's primary vtable is 004cbeac
+004cbfd4	PTR_vf5_004cbfd4	vtable_OMAnimCursor_OMCursor	the vtable of OMAnimCursor's OMCursor part (stored at +0xd0 by its constructors)

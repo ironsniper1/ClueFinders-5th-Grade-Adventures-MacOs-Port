@@ -1,0 +1,58 @@
+current	name	evidence
+uses_HeapAlloc	__heap_alloc	MSVC 6 CRT _heap_alloc(size): size <= __sbh_threshold -> _lock(_HEAP_LOCK 9), __sbh_alloc_block, _unlock; else HeapAlloc
+uses_api_HeapReAlloc_HeapAlloc	___sbh_alloc_block	MSVC 6 CRT __sbh_alloc_block: the small-block allocator called by _heap_alloc under the heap lock
+uses_EnterCriticalSection_3	_fscanf	MSVC 6 CRT fscanf: _lock_file, _input, _unlock_file
+uses_GetLocalTime	_time	MSVC 6 CRT time(): GetLocalTime and GetSystemTime, with the daylight flag cached per minute
+uses_str_KERNEL32_2	__cinit	MSVC 6 CRT _cinit: calls _fpmath through _FPinit if linked, then _initterm over the C and C++ initializer tables
+helper_str_KERNEL32_GetCurrentProcess	__initterm	MSVC CRT _initterm(begin, end): calls every non-NULL function pointer in the table
+helper_entry_str_not_found	_exit	MSVC CRT exit(code) = doexit(code, 0, 0)
+call_GetCurrentProcess	__cexit	MSVC CRT _cexit() = doexit(0, 0, 1)
+call_GetCurrentProcess_2	__c_exit	MSVC CRT _c_exit() = doexit(0, 1, 1)
+uses_GetCurrentProcess	_doexit	MSVC 6 CRT doexit(code, quick, retcaller): _lockexit, TerminateProcess for a DLL detach (_C_Termination_Done), then the onexit and terminator tables
+uses_EnterCriticalSection_4	_ftell	MSVC 6 CRT ftell: _lock_file, _ftell_lk, _unlock_file
+helper_str_Script_too_long_EnterCriticalSection	__ftell_lk	MSVC 6 CRT _ftell_lk: negative _cnt reset to 0, then the file position adjusted for the buffer
+uses_InterlockedIncrement_2	_toupper	MSVC 6 CRT toupper: C locale -> 'a'..'z' - 0x20, else __unguarded_readlc_active++ and _toupper_lk
+uses_ExceptionList_12	__toupper_lk	MSVC 6 CRT _toupper_lk: the locale-aware upper-casing called by toupper
+uses_wrap_LeaveCriticalSection_17	__flsbuf	MSVC 6 CRT _flsbuf(ch, stream): no _IOWRT|_IORW (0x82) or a string stream (_IOSTRG 0x40) -> _IOERR (0x20); else flush and store
+uses_wrap_LeaveCriticalSection_18	_write_char	MSVC 6 CRT output.c write_char(ch, f, pnumwritten): --_cnt < 0 ? _flsbuf : *_ptr++
+part_of_aullrem	_write_multi_char	MSVC 6 CRT output.c write_multi_char(ch, num, f, pnumwritten): write_char num times, stop at -1
+part_of_aullrem_2	_write_string	MSVC 6 CRT output.c write_string(s, len, f, pnumwritten): write_char per character, stop at -1
+part_of_aullrem_3	_get_int_arg	MSVC 6 CRT output.c get_int_arg(va_list*): *pargptr += 4, returns the int
+part_of_aullrem_4	_get_int64_arg	MSVC 6 CRT output.c get_int64_arg(va_list*): *pargptr += 8, returns the __int64
+part_of_aullrem_5	_get_short_arg	MSVC 6 CRT output.c get_short_arg(va_list*): *pargptr += 4, returns the low short
+uses_ExceptionList_14	__hextodec	MSVC 6 CRT input.c _hextodec(c): isdigit(c) ? c : (c & ~0x20) - 7
+call_str_not_found_str_Script_too_long_str_PLAYER_END	__inc	MSVC 6 CRT input.c _inc(stream) = _getc_lk: --_cnt < 0 ? _filbuf : *_ptr++
+part_of_allshl	__un_inc	MSVC 6 CRT input.c _un_inc(ch, stream): ch != EOF -> _ungetc_lk
+helper_EnterCriticalSection_allshl	__ungetc_lk	MSVC CRT _ungetc_lk: called by input.c's _un_inc
+uses_strchr_12	__whiteout	MSVC 6 CRT input.c _whiteout(counter, stream): ++*counter and _inc while isspace
+uses_wrap_InitializeCriticalSection	__mtinit	MSVC 6 CRT _mtinit: _mtinitlocks, __tlsindex = TlsAlloc, calloc the main thread's 0x74-byte _tiddata, TlsSetValue, _initptd
+wrap_InitializeCriticalSection	__mtinitlocks	MSVC 6 CRT _mtinitlocks: InitializeCriticalSection of the statically allocated locks
+uses_TlsFree	__mtterm	MSVC 6 CRT _mtterm: _mtdeletelocks, TlsFree(__tlsindex)
+uses_DeleteCriticalSection	__mtdeletelocks	MSVC 6 CRT _mtdeletelocks: deletes (and frees, except the static ones) every lock in _locktable
+uses_TlsGetValue	__freeptd	MSVC 6 CRT _freeptd(ptd): NULL -> TlsGetValue(__tlsindex); frees the per-thread buffers, then the _tiddata
+uses_InterlockedIncrement_3	__forcdecpt	MSVC 6 CRT cvt.c _forcdecpt: makes sure a formatted number has a decimal point (tolower(*p) != 'e', skip digits)
+callback_of_str_KERNEL32	__cropzeros	MSVC 6 CRT cvt.c _cropzeros: finds the decimal point (__decimal_point) and drops trailing zeros
+callback_of_str_KERNEL32_2	__positive	MSVC 6 CRT cvt.c _positive(double*): *arg >= 0.0
+part_of_cfltcvt	__cftoe	MSVC 6 CRT cvt.c _cftoe(pvalue, buf, ndigit, caps): _fltout2, _fptostr, then _cftoe2
+uses_str_February_str_Sunday_3	__cftoe2	MSVC 6 CRT cvt.c _cftoe2: shift for %g, sign, mantissa digits and the exponent
+part_of_cfltcvt_2	__cftof	MSVC 6 CRT cvt.c _cftof(pvalue, buf, ndigit): _fltout2, _fptostr with decpt + ndigit, then _cftof2
+uses_memset	__cftof2	MSVC 6 CRT cvt.c _cftof2: the %f layout, adding a '0' when %g rounding put decpt - 1 == ndigit
+uses_memset_2	__cftog	MSVC 6 CRT cvt.c _cftog: _fltout2, then %e or %f depending on the exponent (decpt - 1)
+helper_cfltcvt_memset_2	__fltout2	MSVC CRT _fltout2: the double -> STRFLT conversion called by _cftoe, _cftof, _cftog
+helper_cfltcvt_memset	__fptostr	MSVC CRT _fptostr: the digit string called by _cftoe, _cftof, _cftog
+uses_ExceptionList_VirtualFree	__shift	MSVC 6 CRT cvt.c _shift(s, dist): dist != 0 -> memmove(s + dist, s, strlen(s) + 1)
+helper_ExceptionList_VirtualFree	_memmove	MSVC CRT memmove: called by cvt.c _shift (memmove(s + dist, s, ...)); copies backwards when the ranges overlap
+uses_wrap_LeaveCriticalSection	__close	MSVC 6 CRT _close(fh): fh < _nhandle and FOPEN -> _lock_fhandle, _close_lk, _unlock_fhandle; else errno EBADF
+uses_InitializeCriticalSection_3	__lock_fhandle	MSVC CRT _lock_fhandle: called by _close for an open handle
+uses_CloseHandle	__close_lk	MSVC 6 CRT _close_lk(fh): _get_osfhandle; stdout and stderr sharing one handle are not closed twice; CloseHandle
+uses_set_field_0x14_6	__get_osfhandle	MSVC CRT _get_osfhandle: called by _close_lk for handles 1 and 2
+str_LC_COLLATE	_setlocale	MSVC 6 CRT setlocale(category 0..5): _lock(_SETLOCALE_LOCK 0x13), __setlc_active++, wait for __unguarded_readlc_active, then set one or all categories
+part_of_str_LC_COLLATE	__setlocale_set_cat	MSVC 6 CRT _setlocale_set_cat: _expandlocale, then malloc a copy of the locale name
+str_LC_COLLATE_2	__setlocale_get_all	MSVC 6 CRT _setlocale_get_all: builds the composite "LC_COLLATE=...;" string in a malloc(0x351) buffer
+uses_strcmp	__expandlocale	MSVC 6 CRT _expandlocale: "C" -> the C locale, else parse and look up the language, country and code page
+uses_str_LC_COLLATE_str_Microsoft_Visual_C_Runtime_Lib	__strcats	MSVC 6 CRT _strcats(dest, n, ...): strcat of n strings
+helper_str_LC_COLLATE_str_Microsoft_Visual_C_Runtime_Lib	_strcat	MSVC CRT strcat: called by _strcats
+uses_memset_3	__lc_strtolc	MSVC 6 CRT __lc_strtolc: memset the 0x88-byte LC_STRINGS, then split "language_country.codepage"
+part_of_strcmp	__lc_lctostr	MSVC 6 CRT __lc_lctostr: strcpy the language, then _strcats "_" country and "." code page
+part_of_ExceptionList	_strncnt	MSVC 6 CRT a_map.c strncnt(s, n): length of s, at most n
+call_fclose_lk_str_Script_too_long	__ftbuf	MSVC 6 CRT _ftbuf(flag, stream): undoes _stbuf (_IOFLRTN 0x1000 -> _flush, clear the temporary buffer)

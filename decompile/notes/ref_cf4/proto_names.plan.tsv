@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0044f050	Global::part_of_FUN_0044ef10_2	Global	rgb_ToHSV	cf4 rgb_ToHSV: the only function with this prototype in either game, (uint, ushort, undefined4, float *, float *, float *) returning void, cdecl; converts the colour to the three float outputs
+00466440	Global::uses_BitBlt	Global	canvas_BlitRaw	cf4 canvas_BlitRaw: the only function with this prototype in either game (int *, int *, int *, int *, uint, int); calls only BitBlt
+004752e0	Global::part_of_str_CURSOR_6	Global	ne_FindNameInfo	cf4 ne_FindNameInfo: the only function with this prototype in either game (ushort, ushort *, int); in the NE reader right after ne_ReadMZHeader, as in cf4
+0048eb90	Global::part_of_BitBlt_str_signal_2	Global	anim_EncodeRLERow	cf4 anim_EncodeRLERow: the only function with this prototype in either game (char *, char *, int, char) returning int

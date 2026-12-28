@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+004ad44a	Global::uses_ExceptionList_16	Global	___STRINGTOLD	MSVC CRT __STRINGTOLD(_LDOUBLE *, const char **end, const char *str, int mult12): ___strgtold12 into a 12-byte value, then __ld12told, adding the overflow flag (2) when it returns 1; the same body as the CRT source
+004aaab1	Global::part_of_RaiseException	Global	__statfp	MSVC CRT _statfp [likely]: returns the x87 status word; first of the four fpctrl functions around _ctrlfp
+004aaabf	Global::part_of_RaiseException_2	Global	__clrfp	MSVC CRT _clrfp [likely]: returns the x87 status word (and clears the exceptions, which Ghidra does not show); between _statfp and _ctrlfp
+004aaaf1	Global::part_of_return_0_RaiseException	Global	__set_statfp	MSVC CRT _set_statfp [likely]: the fpctrl function after _ctrlfp; its x87 work is invisible to Ghidra, so the body shows as empty
+004a0040	Global::callback_of_api_GetCursorPos_GetAsyncKeyState	Global	vcall_0x110	role name, same convention as vcall_8 / vcall_0xc: only calls this's vtable +0x110

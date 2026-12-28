@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+00438a50	BigOleButtonGroup::str_currentLevel_3	BigOleButtonGroup	bigOle_OnLevelButton	role name: the BigOleButtonGroup constructor links it to its level buttons with ids 1, 2 and 3; it stores the chosen id (+0x134), reads currentLevel, visitedCount and the *Solved properties from g_worldPort, and opens the level dialogs (RDialog 0x101d/0x101e)
+00438a10	Global::uses_str_currentLevel	BigOleButtonGroup	bigOle_OnLevelDialogDone	role name: the link given to the level dialogs bigOle_OnLevelButton opens; removes the dialog (dumpTrinkets 5) and calls laptrap_ShowCurrentLevel when button 0x1011 was pressed

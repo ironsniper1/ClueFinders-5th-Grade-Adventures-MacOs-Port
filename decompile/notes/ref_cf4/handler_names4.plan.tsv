@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0041f2b0	Global::uses_FUN_0041f800_2	EffectsWindow	effects_StartWipe	role name: the only callee doing the work of RScenePort::play_wipe (called on the effects window DAT_004d5c70); starts an EffectsWindow::startTransition and records the start tick (+0x170)
+0041eb90	Global::uses_FUN_0041f060_2	EffectsWindow	effects_StartIris	role name: called by RScenePort::play_iris on the effects window DAT_004d5c70 with the iris arguments read from the script
+0044c400	Global::helper_FUN_00442c10	Global	rsc_IdEquals	cf4 rsc_IdEquals: returns *entry == id; the list-search test of rsc_AddCueId, rsc_RemoveCueId and rsc_LoadCueWave/2, as cf4's rsc_IdEquals is for its cue functions
+0047b930	Global::part_of_str_InstallCursors_3	Global	searchPath_InitEntry	cf4 searchPath_InitEntry: the only callee of searchPath_Add with work in it (Match-Cf4Handlers pairing); copies the path with a trailing separator and builds the directory's file list (FindFirstFile), as cf4's does

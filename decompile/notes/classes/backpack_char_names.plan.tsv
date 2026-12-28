@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+00427120	Global::uses_FUN_00429a30	RBackPack	~RBackPack	the destructor body: restores vtable_RBackPack, frees the parts and lists; the only callee of RBackPack::scalar_deleting_destructor
+00428080	RBackPack::str_Geneva	RBackPack	backpack_BuildParts	role name: creates the backpack's parts (animations from the loader hook DAT_004d8f54, Geneva text) and installs their press/release/take links (backpack_OnPartPressed, backpack_OnPartReleased, backpack_TakeItem)
+00428e70	Global::uses_FUN_004220d0_2	RBackPack	backpack_OnPartPressed	role name: a part link backpack_BuildParts installs: raises the part, disables touch, starts tracking and sets the grab cursor 0xfde
+00428ee0	Global::uses_FUN_004220d0_3	RBackPack	backpack_OnPartReleased	role name: the matching release link: enables touch, stops tracking, sets cursor 0xfe1 and updates the slot animation frame
+00427ff0	Global::uses_FUN_004297c0	RBackPack	backpack_TakeItem	role name: a part link backpack_BuildParts installs: decrements the item count of the slot, refreshes the count text, hides the slot when fewer than 2 are left and plays sound 0x867 through the sound hook
+0042c0b0	Global::leaf_read_globals_21	RCharacter	char_GetPartCursor1	role name: returns DAT_004d4ae0, the cursor char_SetPartCursor1 stores and char_StaticInitPartCursor1 initialises (the partner of char_GetPartCursor2)
+0042c050	Global::leaf_read_globals_18	RCharacter	char_GetHook_4d4b1c	role name: returns DAT_004d4b1c, a static only this getter and char_SetHook_4d4b1c touch (cf4 has the same kind of unused char_SetHook_4b2fa4)
+0042c110	Global::leaf_set_globals_26	RCharacter	char_SetHook_4d4b1c	role name: stores DAT_004d4b1c (see char_GetHook_4d4b1c)

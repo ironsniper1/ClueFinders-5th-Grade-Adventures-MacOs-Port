@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+0044ec30	Global::call_str_The_ClueFinders_5th_Grade_Adventures	Global	cfg_GetUserPath	role name: OMPathGetUserPath into the buffer DAT_004d7478 and returns it; every RPreData file helper builds its path from it
+0049bae0	RPreData::uses_str_The_ClueFinders_5th_Grade_Adventures_5	RPreData	preData_Open	role name: (mode) 0 = preData_Load, 1 = preData_OpenForWrite on the object's file name (+0x14); called by the RPreData constructor and get_areaLevel
+0049bd60	Global::uses_str_The_ClueFinders_5th_Grade_Adventures_2	Global	preData_Load	role name: clears the area table (DAT_004d9e90..), opens user path + name with "rt" and reads it line by line with fgets
+0049bcd0	Global::uses_str_The_ClueFinders_5th_Grade_Adventures	Global	preData_OpenForWrite	role name: opens user path + name with "wt" into DAT_004da034; returns whether it opened
+0049bea0	Global::uses_EnterCriticalSection_11	Global	preData_WriteEntry	role name: sprintf "%d %d\n" and fwrite to the file preData_OpenForWrite opened
+0049bef0	Global::uses_str_The_ClueFinders_5th_Grade_Adventures_3	Global	preData_FileExists	role name: opens user path + name with "r" and closes it again; returns whether it opened
+0049bfb0	Global::uses_str_The_ClueFinders_5th_Grade_Adventures_4	Global	preData_Delete	role name: closes the read file if open and removes user path + name
+0049bf90	Global::part_of_RPreData_get_areaLevel	Global	preData_GetAreaLevel	role name: (area 0..0x31) the level stored for an area in the table preData_Load fills, or 0 when unset; the value get_areaLevel returns

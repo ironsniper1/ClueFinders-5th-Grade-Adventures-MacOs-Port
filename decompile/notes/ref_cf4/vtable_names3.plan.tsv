@@ -1,0 +1,22 @@
+address	expect	class	name	evidence
+00433510	Global::return_0_9	RDatasetBank	copy	slot 1 of an OMScriptableObject (Action's engine name copy; 4th Grade Clone); returns 0
+00434c40	Global::return_0_10	RGraph	copy	slot 1 (copy); returns 0
+00442d70	Global::return_0_14	RResourcePort	copy	slot 1 (copy); returns 0
+00447d70	Global::return_0_16	RVMASimulator	copy	slot 1 (copy); returns 0
+0049bcc0	RPreData::vf1	RPreData	copy	slot 1 (copy)
+0049d060	RSndWave::vf1	RSndWave	copy	slot 1 (copy)
+004a0060	Global::return_0_30	OMTCursor	copy	slot 1 of OMTCursor and OMAnimCursor (copy); returns 0
+00434590	RGraph::part_of_FUN_10	RGraph	SetDefaultCursor	slot 63 (SetDefaultCursor, 4th Grade's name for it; OMTrinket's is pure)
+004471f0	RVMASimulator::uses_FUN_00447d40	RVMASimulator	SetDefaultCursor	slot 63 (SetDefaultCursor)
+0049d050	RSndWave::vf63	RSndWave	SetDefaultCursor	slot 63 (SetDefaultCursor)
+004a0290	OMAnimCursor::vf63	OMAnimCursor	SetDefaultCursor	slot 63 (SetDefaultCursor)
+00438340	BigOleButton::call_FUN_0043f630_2	BigOleButton	mouseDown	BigOleButton's slot 46 (mouseDown), also its slot 49 (mouseDblClick), as MapButton::mouseDown is
+00439210	AutoLevelCheckBox::uses_FUN_0043f630_2	AutoLevelCheckBox	mouseDown	AutoLevelCheckBox's slot 46 (mouseDown), also its slot 49, as MapButton::mouseDown is
+00410b00	Global::return_0_5	RGridContainer	isFull	RGridContainer's slot 72 (RContainer slot 72 is isFull); returns 0
+0041c440	Global::do_nothing_11	RVerticalContainer	unplaceAnswer	RVerticalContainer's empty slot 75 (RContainer slot 75 is unplaceAnswer)
+0049fc90	Global::call_wrap_ShowCursor_3	OMTCursor	HideSystemCursor	slot 5 of OMTCursor's and OMAnimCursor's OMCursor table: overrides OMCursor::HideSystemCursor (4th Grade's name), hiding the Windows cursor
+0043f960	Global::calls_unnamed_read_globals_read_fields_36	Class_004ca6b0	invokeWithArg	role name: slot 0 of the 5-slot link tables, as ApplyLinkSlotNames names it (Class_004ca6b0 is the link of Class_004ca56c)
+0043f930	Global::calls_unnamed_read_fields_39	Class_004ca6b0	invoke	role name: slot 1 of the link tables
+0043f9f0	Global::set_field_0x8_25	Class_004ca6b0	setTarget	role name: slot 3 of the link tables; stores the target at +0x8
+0043fa10	Global::get_field_0x8_26	Class_004ca6b0	getTarget	role name: slot 4 of the link tables; returns +0x8
+0049ffa0	OMLinkToObj<OMTCursor>::vf0	OMLinkToObj<OMTCursor>	invokeWithArg	role name: slot 0 of the link tables

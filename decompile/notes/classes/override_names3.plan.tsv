@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+004a02a0	OMAnimCursor::vf17	OMAnimCursor	box	override: slot 17 of OMAnimCursor, where the base OMTCursor has box
+004a0300	OMAnimCursor::vf51	OMAnimCursor	trOffset	override: slot 51 of OMAnimCursor, where the base OMTCursor has trOffset
+004a0360	OMAnimCursor::vf30	OMAnimCursor	trGetVisible	override: slot 30 of OMAnimCursor, where the base OMTCursor has trGetVisible
+004a03a0	OMAnimCursor::vf53	OMAnimCursor	trMakeAllDirty	override: slot 53 of OMAnimCursor, where the base OMTCursor has trMakeAllDirty

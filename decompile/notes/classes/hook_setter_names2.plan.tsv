@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+0041ea70	Global::uses_OMAnimation_factory_FreeResource_2	Global	aoBackground_LoadPalette	role name: loads a palette through the hook DAT_004d4988 (installed as rsc_LoadRRGB), fills a 256-entry table and passes it to the filter hook DAT_004d498c; called by AOBackground::AOBackground and the pause screen
+0041eb70	Global::leaf_set_globals_14	Global	aoBackground_SetPaletteLoader	role name: the startup code installs rsc_LoadRRGB with it; the global is read by aoBackground_LoadPalette
+0041efa0	Global::leaf_set_globals_15	Global	aoBackground_SetPaletteFilter	role name: given the palette filter 0044ef10 by the startup code; the global is called by aoBackground_LoadPalette on the loaded palette
+0043e890	Global::leaf_set_globals_41	RLapTrap	laptrap_SetPaletteFilter	role name: given the same palette filter (0044ef10); the global is called by laptrap_CreateAnimPart on the part's palette
+00448d40	Global::leaf_set_globals_49	Global	font_SetNfntLoader	role name: the startup code installs rsc_LoadNFNT with it; the global is read by the font lookup 004493a0
+004493a0	Global::uses_FUN_00448d90	Global	font_GetById	role name: looks the font id up in the font list (DAT_004d6b84) and returns it, else loads it (OMNFNTFont / OMSysFont) through the NFNT loader hook

@@ -1,0 +1,8 @@
+address	expect	class	name	evidence
+0044ba20	Global::leaf_read_globals_read_fields_loop_8	Global	areaIdFromName	role name: looks param_1 up in the 16-byte table at 004d05b0 {id, name[12]} = IWS1 2, IWS2 3, WWS1 5, WWS2 6, IBA 1, WBA 4, VBA 7, HUB 11, IMA 13, WMA 14, VMA 15, ICLUE1-5 17-24, SIGNIN 26, END 27 (read from the EXE), and returns the id (0 at the end of the table); used by BigOleButtonGroup currentLevel and RLapTrap
+004a03d0	Global::helper_str_not_found_str_Script_too_long_4	Global	buf_ReadValue	role name: (dst, &cursor, size, swap) copies size bytes from *cursor, byte-swaps 4- and 2-byte values when swap is set, advances the cursor by size
+0040af70	Global::uses_FUN_00457c70_FUN	Global	sobRef_Get	role name: (ref {handle +0, object +4}) returns the cached object, or YHeap::getSob(handle) when it is 0; 0 for a null ref
+0041ff70	Global::uses_FUN_00457c70_FUN_2	Global	sobRef10_Get	role name: same as sobRef_Get on the reference embedded at this+0x10 {handle +0x10, object +0x14}
+00407ef0	Global::call_MoveWindow_BitBlt_str_signal	OMRect	OMRect	copy constructor: OMRect::operator=(this, other) then returns this
+004a0050	OMTCursor::vf0	OMTCursor	scalar_deleting_destructor_adjustor	role name (MSVC adjustor thunk): moves this back to the start of the object (this - 0x18) and calls OMTCursor::scalar_deleting_destructor; slot 0 of a secondary vtable
+004a0280	OMLinkToObj<OMTCursor>::vf5	OMAnimCursor	scalar_deleting_destructor_adjustor	role name (MSVC adjustor thunk): moves this back to the start of the object and calls OMAnimCursor::scalar_deleting_destructor; moved out of OMLinkToObj<OMTCursor>, whose table only shares the slot

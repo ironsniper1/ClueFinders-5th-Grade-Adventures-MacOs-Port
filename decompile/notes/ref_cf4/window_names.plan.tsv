@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+00468e60	Global::wrap_GetWindow	Global	window_FindOwnedChild	cf4 window_FindOwnedChild: the same body (walk the main window's children (GW_CHILD/GW_HWNDNEXT) for the one owned (GW_OWNER) by the given window)
+00468eb0	Global::uses_wrap_GetWindow_6	Global	win_RestackAll	cf4 win_RestackAll: BeginDeferWindowPos sized (count + count) * 2 over every window in z order, EndDeferWindowPos
+0046c170	Global::str_About_2	Global	app_SetupSystemMenu	cf4 app_SetupSystemMenu: GetSystemMenu(main window, revert) then GetSystemMenu again, deleting items and adding the About entry
+0046d760	Global::uses_str_StringFileInfo_040904E4_ProductVersion	Global	app_FindRunningInstance	cf4 app_FindRunningInstance: builds the window class name from app_GetVersionInfo strings into DAT_004d8798, FindWindowA, restores and fronts the other instance
+0046dc70	Global::uses_sndPlaySoundA	Global	snd_PlaySystemSound	cf4 snd_PlaySystemSound: snd_StopSystemSound, then sndPlaySoundA(file, async flag)
+0046dca0	Global::call_sndPlaySoundA	Global	snd_PlaySystemSoundResource_fwd	cf4 snd_PlaySystemSoundResource_fwd: forwards to snd_PlaySystemSoundResource
+0046dcc0	Global::uses_sndPlaySoundA_2	Global	snd_PlaySystemSoundResource	cf4 snd_PlaySystemSoundResource: snd_StopSystemSound, a 0x14-byte resource handle for the WAVE resource, play it from memory
+0046dd50	Global::uses_sndPlaySoundA_3	Global	snd_StopSystemSound	cf4 snd_StopSystemSound: sndPlaySoundA(NULL, 0) and frees the resource handle DAT_004d87e8

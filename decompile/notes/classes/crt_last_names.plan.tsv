@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+004a6eab	Global::api_FatalAppExitA_ExitProcess	Global	__lockerr_exit	MSVC CRT mlock.c _lockerr_exit: FatalAppExitA(0, msg) then ExitProcess(255); sits between __unlock and _setlocale, as mlock.c's last function
+004af74c	Global::return_0_33	Global	__matherr	MSVC CRT default _matherr (matherr.c): returns 0; __umatherr and __87except call it where the CRT source calls _matherr
+004b1b1c	Global::uses_ExceptionList_6	Global	___crtGetStringTypeW	MSVC CRT a_str.c __crtGetStringTypeW(dwInfoType, lpSrcStr, cchSrc, lpCharType, code_page, lcid): probes GetStringTypeW once (DAT_004dac88), else converts with WideCharToMultiByte and calls GetStringTypeA under __except_handler3; __init_ctype calls it
+004b1c0c	Global::uses_ExceptionList_20	Global	___crtGetStringTypeW_part2	the piece of ___crtGetStringTypeW that Ghidra split off: the WideCharToMultiByte (flags 0x220) conversion and GetStringTypeA path, inside its SEH frame (same convention as ___crtGetStringTypeA_part2)
+004b1c69	Global::uses_ExceptionList_7	Global	___crtGetStringTypeW_part3	the SEH exit piece of ___crtGetStringTypeW: try level -1, restores ExceptionList, returns 0

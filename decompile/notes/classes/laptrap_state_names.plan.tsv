@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+0043add0	RLapTrap::str_seenLapTrapInPractice	RLapTrap	laptrap_State0	role name in the laptrap_StateN series: sets the LapTrap state (+0x144) to 0 (the main page: reads inGame and seenLapTrapInPractice, part animation 0x15)
+0043dd80	RLapTrap::str_areBackgroundAnimationsOff	RLapTrap	laptrap_State1	role name in the laptrap_StateN series: sets the state to 1 (the settings page with the isBackgroundMusicOff / areBackgroundAnimationsOff toggles, animation 0x13c)
+0043b0a0	RLapTrap::str_MVClosing_smk	RLapTrap	laptrap_State3	role name in the laptrap_StateN series: sets the state to 3 (the clue page: visitedCount, ICLUE1..ICLUE5, animations 0xb5/0xb6)
+0043d180	Global::str_seenProgressLevels	RLapTrap	laptrap_State4	role name in the laptrap_StateN series: sets the state to 4 (the progress page: inGame, Practice_Mode, playerName, seenProgressLevels, animation 0x105)
+0043a790	RLapTrap::uses_FUN_0043ed60_2	RLapTrap	laptrap_State5	role name in the laptrap_StateN series: sets the state to 5 (animation 0x79)
+0043a960	Global::uses_get_field_0x10c	RLapTrap	laptrap_State6	role name in the laptrap_StateN series: sets the state to 6 (animation 999)
+0043a4f0	RLapTrap::uses_FUN_0043ed60	RLapTrap	laptrap_State9	role name in the laptrap_StateN series: sets the state to 9 (animation 0x47)
+0043e8d0	Global::str_areBackgroundAnimationsOff_2	RLapTrap	laptrap_SetMusicOption	cf4 laptrap_SetMusicOption [likely]: the settings toggle callback: cases 0/1 turn the background music on/off (scene_EnableMusic and isBackgroundMusicOff), cases 2/3 set areBackgroundAnimationsOff (new in 5th Grade)

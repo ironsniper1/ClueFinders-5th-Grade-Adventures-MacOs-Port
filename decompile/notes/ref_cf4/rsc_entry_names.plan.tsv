@@ -1,0 +1,9 @@
+address	expect	class	name	evidence
+004429a0	Global::wrap_CharLowerA	Global	str_ToLower	cf4 str_ToLower [sure]: CharLowerA in place, the same one-call body
+00442030	Global::helper_wrap_CharLowerA_str_ENDFILE	Global	rsc_ArchiveNameEquals	cf4 rsc_ArchiveNameEquals [likely]: the list predicate comparing an entry's name (*entry) with the given name; used by the RResourcePort DLL-list functions
+00441f10	Global::uses_wrap_CharLowerA_17	Global	rsc_UnpinEntry	cf4 rsc_UnpinEntry [likely]: (entry, force): when active (+4) and (not locked (+8) or force), deactivates it (OMResMgrDeactivate here instead of cf4 rsc_UnpinFile) and clears +4, the same shape
+004429c0	Global::uses_wrap_CharLowerA_14	Global	rsc_UnloadEntry	cf4 rsc_UnloadEntry [likely]: (entry, force): unloads the cached file unless kept (+0xc), or when forced (OMCachedFile::uncache here), then frees +0x10
+004428b0	Global::uses_wrap_CharLowerA_13	Global	rsc_ReleaseEntry	cf4 rsc_ReleaseEntry [likely]: unloads (OMCachedFile::uncache), unpins (OMResMgrDeactivate) if active, releases the file (OMResMgrStopUsing), drops the cached NE info and frees the name, the same order as cf4
+004420a0	Global::helper_FUN_00442c10_FUN_00442e30	Global	rsc_ResEntryEquals	role name: list predicate for resource entries: equal short id (+0) and equal name (+4); the id-plus-name counterpart of cf4 rsc_IdEquals
+00442950	Global::helper_wrap_CharLowerA_FUN_00442c10_FUN_00442e30	Global	rsc_FreeResEntry	role name: frees a resource entry's name (+4), deletes its object (+0xc) and buffer (+0x10), and clears DAT_004d5be8 when it was the current entry
+004421f0	Global::helper_str_resourceCached_str_DLLCached	Global	sob_PassEvent_fwd	role name: only forwards to OMScriptableObject::sobPass(object, name); str_resourceCached and str_DLLCached use it to fire their events

@@ -1,0 +1,12 @@
+address	expect	class	name	evidence
+0044f800	Global::str_THADV_INI	Global	cfg_GetUserIniPath	4th Grade name (cf4 0044e385, '\4thadv.ini in cwd, else Windows directory'): same calls (getcwd, stat, GetWindowsDirectoryA) for 5THADV.INI
+0044f490	Global::str_Fifth_Grade_Adventures_CD	Global	cfg_ReadIni	4th Grade name (cf4 0044e15d): GetPrivateProfileStringA('Fifth Grade Adventures - CD', key) from the INI in the current directory, as 4th Grade reads 'Fourth Grade Adventures - CD'
+0044ee30	Global::str_5THADV_DAT	Global	save_GetDataFilePath	4th Grade name (cf4 0044db86, '<INI directory>\4THADV.DAT'): calls cfg_GetUserIniPath and builds the 5THADV.DAT path (here through OMPathGetUserPath)
+00452150	Player::str_PLAYER_END	Player	save_ReadPlayerRecord	4th Grade name (cf4 00451dc8): fread of the binary sections into the Player, then key/value lines (save_ReadLine) to PLAYER_END
+00453c70	Global::str_PLAYER_END_2	Player	save_WritePlayerRecord	4th Grade name (cf4 00452dbb, writer counterpart): fwrite of the same sections in the same order, then the property lines and PLAYER_END
+004569f0	Global::helper_str_GLOBAL_END	Global	save_ReadLine	4th Grade name (cf4 004542ce, 'reads one newline-terminated line'): fgets 0x400, peeks one char back with fseek, strips the newline
+00456b20	Global::helper_str_PLAYER_END_str_GLOBAL_END	Global	save_WriteLine	4th Grade name (cf4 00454390): fputs(line) then fputs(newline)
+00456540	Global::str_GLOBAL_END_3	Global	save_WriteAll	4th Grade name (cf4 004541a4, 'global settings, GLOBAL_END, every player'): writes Version, the global settings and GLOBAL_END, then every player record with save_WritePlayerRecord; 5th Grade goes through a _TEMP.DAT file
+00452910	Player::uses_get_field_0x8_7	Player	save_SetPlayerProperty	4th Grade name (cf4 00452374, 'applies one key/value line to the player's property list'): finds the property by name in the list at +0x118 and sets it; called by save_ReadPlayerRecord as in 4th Grade
+00454190	Global::str_GLOBAL_END	Global	save_LoadAll	role name: opens the data file, checks Version, applies the global key/value lines up to GLOBAL_END (each global property's slot 3 = SetFromString), then reads every player record (new Player 0x640, save_ReadPlayerRecord); 4th Grade splits this into save_LoadGlobalSettings and save_LoadPlayers
+00456970	Global::uses_get_field_0x8_4	Global	property_NameEquals	role name: predicate, strcmp(property name +8, name) == 0; used to find properties by name (4th Grade proplist_FindByName)

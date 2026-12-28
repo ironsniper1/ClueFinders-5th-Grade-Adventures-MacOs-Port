@@ -1,0 +1,16 @@
+address	expect	class	name	evidence
+0047fe40	Global::uses_CreateEventA	Global	loader_StartThread	role name: creates the two events (+0x54 signalled, +0x50) and _beginthread with 004802f0, or with 00480100 when +0x34 (copy mode) is set; state +0x40 = 1
+00480100	Global::uses_strchr_6	Global	loader_CopyThreadProc	role name: thread procedure started for copy mode: opens the source with loader_OpenFile, reads with loader_ReadFile and writes with loader_WriteFile (its only caller), signals the events and ends with _endthread
+004802f0	Global::uses_strchr_7	Global	loader_ReadThreadProc	role name: thread procedure started otherwise: opens, sizes (loader_FileSize) and reads the file into the destination, signals the events and ends with _endthread
+0047ff00	Global::uses_api_WaitForSingleObject_SetEvent_10	Global	loader_Wait	role name: waits on the event +0x54, then while not done (+0x40) polls with loader_PollReadState or loader_PollCopyState
+0047ff40	Global::api_WaitForSingleObject_SetEvent_2	Global	loader_PollCopyState	role name: copy-mode state step: when the event is signalled moves the state (+0x40) 2->3, 4->5, 6->7/3; closes the handles when done (0 or 7)
+00480030	Global::api_WaitForSingleObject_SetEvent_3	Global	loader_PollReadState	role name: read-mode state step: 2->3, 4->7/3; closes the handles when done (0 or 7)
+00480470	Global::helper_strchr	Global	loader_OpenFile	role name: _open for writing with 0x8301 (binary, create, truncate, write-only), or for reading (0x8000), seeking to the start offset
+004804e0	Global::helper_strchr_2	Global	loader_CloseFile	role name: _close unless the handle is -1
+00480500	Global::helper_strchr_3	Global	loader_ReadFile	role name: _read unless the handle is -1
+00480520	Global::part_of_strchr_3	Global	loader_WriteFile	role name: _write unless the handle is -1
+00480540	Global::helper_strchr_4	Global	loader_FileSize	role name: fstat (the function auto-named uses_InitializeCriticalSection_7) into a _stat buffer and returns st_size (+0x14); 0 for handle -1
+0047fcc0	Global::call_str_CURSOR_4	Global	dll16_EnumResIDs_fwd	role name: forwards to OMIStreamDLL16::enumResIDs
+0047fce0	Global::call_str_CURSOR_5	Global	res_EnumResIDs_fwd	role name: forwards to OMIStreamRes::enumResIDs
+0047fd00	Global::call_str_BITMAP_2	Global	dll16_EnumResTypes_fwd	role name: forwards to OMIStreamDLL16::enumResTypes
+0047fd20	Global::call_EnumResourceTypesA_3	Global	res_EnumResTypes_fwd	role name: forwards to OMIStreamRes::enumResTypes

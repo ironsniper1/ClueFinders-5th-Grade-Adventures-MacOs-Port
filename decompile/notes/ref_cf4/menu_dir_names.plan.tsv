@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0047c4c0	Global::uses_CreatePopupMenu	Global	popupMenu_Construct	cf4 popupMenu_Construct: CreatePopupMenu, then initialize from that HMENU and the title (here OMPopUpMenu::create)
+0047caa0	Global::uses_InsertMenuA_2	Global	popupMenu_InsertItem	cf4 popupMenu_InsertItem [likely]: the same signature (menu, position, text, link) and the InsertMenuA item insert
+0047cf60	Global::uses_GetMenuItemCount_2	Global	popupMenu_ConstructFromHMENU	role name: constructs the popup menu object around an existing HMENU (OMPopUpMenu::create with it), the partner of popupMenu_Construct
+0047bb40	Global::uses_FindFirstFileA	Global	dir_ListFiles	cf4 dir_ListFiles [likely]: the same steps (directory + the wildcard DAT_004d02cc, FindFirstFileA, collect the names) in the same module, next to searchPath_InitEntry

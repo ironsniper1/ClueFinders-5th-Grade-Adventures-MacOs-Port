@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0044be20	Global::str_InstallCursors	Global	rsc_Init	cf4 rsc_Init: same sequence (search-all flag, search paths scripts\ and the data dir, resource.map, scan the DLLs, then the loader hooks animAction/bg anim/bg palette/font/anim global, scene music, sound action, in cf4's order); cf5 also registers the InstallCursors command here
+0047b620	Global::part_of_str_InstallCursors_2	Global	searchPath_SetSearchAll	cf4 searchPath_SetSearchAll: first call of rsc_Init, stores the flag (1)
+0047b440	Global::part_of_str_InstallCursors	Global	searchPath_Add	cf4 searchPath_Add: rsc_Init calls it for scripts\ and the data dir as cf4's does; adds a directory to the search-path list
+0044c430	Global::str_resource_map	Global	rsc_LoadResourceMap	cf4 rsc_LoadResourceMap: reads <dir>resource.map (the string it uses); rsc_Init calls it on the data dir and falls back to scanning the DLLs, as cf4's does

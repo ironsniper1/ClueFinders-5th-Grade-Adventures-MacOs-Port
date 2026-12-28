@@ -1,0 +1,6 @@
+struct	offset	name	evidence
+Action	0x18	isActive	engine accessor: read by Action::isActive @ 00458220
+Action	0x1c	finishedLink	engine accessor: stored by Action::setFinishedLink @ 00458520
+OMApp	0x20	rect	engine accessor: stored by OMApp::setRect @ 0046d660
+OMTrinket	0x48	rect	engine accessor: stored by OMTrinket::trSetRect @ 00408260; stored by OMTrinket::trSetRect @ 00408290
+OMWndCanvas	0x84	cursor	engine accessor: stored by OMWndCanvas::setCursor @ 00479820

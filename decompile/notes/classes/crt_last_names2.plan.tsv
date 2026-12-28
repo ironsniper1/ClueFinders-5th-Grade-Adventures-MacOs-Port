@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+004a2bed	Global::do_nothing_71	Global	__fpclear	MSVC CRT fpinit.c _fpclear [likely]: an empty function right after __fpmath; the two pointers at 004d21d4 / 004d21d8, which __threadstart and __endthread call (COMPUTED_CALL), point at it, as _FPmtinit / _FPmtterm point at _fpclear in fpinit.c
+004a7973	Global::helper_ctrandisp1_ctrandisp2	Global	ctrandisp_ClearFlag	role name: __ctrandisp1 and __ctrandisp2 call it: clears bit 0 of the dispatch frame byte [EBP-0x2c8] and falls through into cintrindisp_Finish
+004a797a	Global::helper_cintrindisp1_cintrindisp2	Global	cintrindisp_Finish	role name: the shared tail __cintrindisp1 / __cintrindisp2 call (and ctrandisp_ClearFlag falls into): unless the fast flag DAT_004da8fc is set, stores the result and dispatches on the error type byte [EBP-0x90] to the error handling

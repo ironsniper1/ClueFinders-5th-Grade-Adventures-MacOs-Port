@@ -1,0 +1,8 @@
+struct	offset	name	evidence
+RText	0xdc	wrap	stored by RText::setWrap, the text child's wrap flag (script textWrap, text1Wrap, text2Wrap)
+RText	0xe0	text	the string RText::get_textWidth measures and the draw code prints
+RText	0xe8	font	font object; its virtuals +4/+8/+0xc give fontAscent, fontDescent, fontLeading
+OMMultiTrinket	0x100	children	head of the child list walked by OMMultiTrinket::getChildById (node: [0] entry, [2] next)
+Class_004c8e70	0xc	childId	child-list entry: the id OMMultiTrinket::getChildById compares
+Class_004c8e70	0x10	resourceId	child-list entry: resource loaded on first use when object is 0 (-1 when built from an object)
+Class_004c8e70	0x14	object	child-list entry: the child object getChildById returns

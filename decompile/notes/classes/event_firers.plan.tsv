@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+00408cf0	Global::str_dropped	Global	answer_FireDropped	4th Grade name: same body as cf4 answer_FireDropped @ 0041bf30 (held flag 0x134 = 0, nesting counter, sobPass 'dropped', the drop link +0x158 unless deferred, deferred list cleanup)
+00409300	Global::str_pickedUp	Global	answer_FirePickedUp	4th Grade name: same body as cf4 answer_FirePickedUp @ 0041c202 (held flag = 1, pick-up sound callback with +0x16e, sobPass 'pickedUp', the +0x15c link)
+004094a0	Global::str_removedFromContainer	Global	answer_SetContainer	role name: stores the container (+0x168, read by OMScriptableObject::get_field_0x168), firing 'removedFromContainer' for the old one and 'addedToContainer' for the new one (4th Grade registers those with dropped/pickedUp on answers)
+00427830	RBackPack::str_closed	RBackPack	fireClosed	role name: runs the close step, then the link at +0x1c8 or sobPass 'closed'
+00427e70	RBackPack::str_itemAdded	RBackPack	fireItemAdded	role name: updates the backpack, then the link at +0x1c8 or sobPass 'itemAdded'
+00428e00	RBackPack::str_opened	RBackPack	fireOpened	role name: runs the open step, then the link at +0x1c8 or sobPass 'opened'
+004310b0	Global::str_buttonPressed	Global	fireButtonPressed	role name: stores param_1 at +0x138, sobPass 'buttonPressed' with the same nesting counter and deferred list as answer_FireDropped
+00437b00	RHotSpot::str_mouseUp	RHotSpot	fireMouseUp	role name: trSetTracking(0, 0), sobPass 'mouseUp', then the link at +0xac
+0043e680	Global::str_locationSelected	Global	fireLocationSelected	role name: stores param_1 (the location) at +0x158 and sobPasses 'locationSelected'
+0043e870	Global::str_closed_2	RLapTrap	fireClosed	role name: only sobPass 'closed'; RLapTrap::str_seenLapTrapInPractice passes it as the callback of an OMLinkToObj<RLapTrap> on itself

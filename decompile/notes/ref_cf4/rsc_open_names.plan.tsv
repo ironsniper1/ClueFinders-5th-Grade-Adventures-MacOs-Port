@@ -1,0 +1,10 @@
+address	expect	class	name	evidence
+00476e10	Global::part_of_FUN_00442a30_5	Global	rsc_OpenFileDLL16	cf4 rsc_OpenFileDLL16: (name, pin): resMgr_Find, else new OMResMgrFileDLL16(name) (0x10 bytes); the same body
+00476e60	Global::uses_str_help_me_12	Global	rsc_OpenFileDLL16FromStream	cf4 rsc_OpenFileDLL16FromStream: (name, int *stream, pin) with the same param_2[4] < 0x10000 check
+00476ec0	Global::uses_str_help_me_13	Global	rsc_OpenFileDLL16ById	cf4 rsc_OpenFileDLL16ById: (name, short *id, pin), the same prototype
+00476f10	Global::part_of_str_ENDFILE	Global	rsc_OpenFileDLL16FromMemory	cf4 rsc_OpenFileDLL16FromMemory: (name, data, uint size, pin), four arguments as in cf4
+00476f60	Global::uses_str_help_me_14	Global	rsc_OpenFileRes	cf4 rsc_OpenFileRes: (name, pin): resMgr_Find, else new OMResMgrFileRes(name) (0x14 bytes)
+00476fb0	Global::uses_str_help_me_15	Global	rsc_OpenFileResFromStream	cf4 rsc_OpenFileResFromStream: the same param_2[4] < 0x10000 check
+00477010	Global::uses_str_help_me_16	Global	rsc_OpenFileResById	cf4 rsc_OpenFileResById: (name, short *id, pin)
+00477060	Global::uses_str_help_me_17	Global	rsc_OpenFileResFromMemory	cf4 rsc_OpenFileResFromMemory: (name, data, uint size, pin)
+0044ef10	Global::part_of_FUN_0044ef10	Global	palette_FadeStep	cf4 palette_FadeStep [likely]: one step of a palette fade over entries from 10 (0xec entries) through rgb_ToHSV, the same callee as in cf4

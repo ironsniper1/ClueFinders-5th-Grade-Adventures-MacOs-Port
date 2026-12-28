@@ -1,0 +1,12 @@
+address	expect	class	name	evidence
+00466770	Global::api_BitBlt	Global	canvas_Blit_00466770	cf4 canvas_Blit_0046fd44 (the first of three identical copies): BitBlt, or DirectDraw Blt/BltFast retried while WASSTILLDRAWING (-0x7789fde4); same signature, and the three copies sit in the same order right before rect_ClipBlit in both games
+004668f0	Global::api_BitBlt_2	Global	canvas_Blit_004668f0	cf4 canvas_Blit_0046fe10 (the second copy), as above
+00466a70	Global::api_BitBlt_3	Global	canvas_Blit_00466a70	cf4 canvas_Blit_0046fedc (the third copy), as above
+0045da80	Global::uses_timeGetTime	Global	delay_OnTick	cf4 delay_OnTick: the DelayAction tick right after DelayAction::start; when timeGetTime - start (+0x20) reaches the delay (+0x28) it removes its task from the app task list and finishes
+0045e110	Global::uses_timeGetTime_2	Global	randomDelay_OnTick	cf4 randomDelay_OnTick: the same tick for RandomDelayAction, right after RandomDelayAction::start
+0045f230	Global::uses_str_finished_4	Global	moveX_Step	cf4 moveX_Step: the MoveXAction step (right after its halt); moves the trinket by the step (+0x28) towards the target and finishes when it passes it
+0045f8e0	Global::uses_str_finished_5	Global	moveY_Step	cf4 moveY_Step: the same step for MoveYAction
+00460010	Global::uses_str_finished_6	Global	moveXY_Step	cf4 moveXY_Step: the same step for MoveXYAction (right after its halt)
+00463670	PropertyAction::uses_FUN_59	PropertyAction	propertyAction_AddString	role name: appends a heap copy of the string to the PropertyAction's string list; the constructor calls it for the property name and the value; the twin of verb_AddVerb in VerbAction
+00463ae0	Global::call_DeleteMenu_str_CURSOR_19	Global	propertyAction_FreeString	role name: frees one string of the list; ~PropertyAction calls it for each node
+004642a0	Global::call_DeleteMenu_str_CURSOR_20	Global	verb_FreeString	role name: frees one verb string; ~VerbAction calls it for each node

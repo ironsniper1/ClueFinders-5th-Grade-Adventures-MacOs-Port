@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+004163f0	RPuzzle::calls_unnamed_read_globals_write_fields_5	RPuzzle	puzzle_SetFontTT	handler pairing with cf4: second font call of play_setPuzzleTextFont where cf4's calls puzzle_SetFontTT: same as puzzle_SetFontById with a 3-argument font hook

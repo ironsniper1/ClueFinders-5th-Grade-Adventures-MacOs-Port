@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+004598b0	Global::do_nothing_17	Action	pause	the empty default: slot 7 of Action (and only Action, ActionContainer, PropertyAction, VerbAction); Action::play_pause (script method "pause") calls slot 7, and the overrides there are named pause
+004598d0	Global::do_nothing_18	Action	resume	the empty default: slot 8 of Action (and only its subclasses that keep it); Action::play_resume (script method "resume") calls slot 8, and the overrides there are named resume

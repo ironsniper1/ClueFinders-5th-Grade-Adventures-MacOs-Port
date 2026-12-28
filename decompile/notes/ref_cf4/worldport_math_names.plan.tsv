@@ -1,0 +1,10 @@
+address	expect	class	name	evidence
+0044fae0	Global::uses_rand_6	Global	worldport_RandomIndexExcept	cf4 worldport_RandomIndexExcept [sure]: the same body (rand % n, moved on by one if it equals except, 0 for n < 1); placed after rgb_ToHSV as in cf4
+0044fb20	Global::uses_rand_7	Global	worldport_ShuffleArray	cf4 worldport_ShuffleArray: swaps 2n random pairs picked with worldport_RandomIndexExcept, as in cf4 (the puzzle_ShuffleArray twin)
+0044f220	Global::uses_ftol	Global	hsv_ToRGB	cf4 hsv_ToRGB [likely]: hue, saturation, value to 16-bit r, g, b; the same four-argument prototype ending in ushort *, next to rgb_ToHSV and palette_FadeStep as in cf4
+0048f1d0	Global::uses_ftol_4	Global	palette_HSVToEntry	role name: the same HSV to 16-bit RGB conversion writing a palette entry (ushort *); the companion of palette_EntryToHSV
+00447bd0	Global::call_rand	Global	random_Below	role name: rand() % n, 0 when n < 1
+00445cc0	OMApp::leaf_write_fields_19	OMApp	OMList_IterPrev_00445cc0	OMList template name: moves the iterator to node->prev (+4) when not null; the mirror of OMList_IterNext
+004435f0	Global::call_RScenePort_registerScriptMembers_RVMASimulator_re	Global	sob_AddEventProperty_fwd	role name: only forwards to OMScriptableObject::sobAddEventProperty(object, name)
+00443610	Global::call_RScenePort_registerScriptMembers_RVMASimulator_re_2	Global	sob_AddEventPropertyFromEntry_cb	role name: list callback: sobAddEventProperty(object, entry->name (+0x14)); RScenePort::registerScriptMembers passes itself
+0044d2e0	Global::callback_of_str_SetUseEmbeddedAnimationCoordinates	Global	startup_OpenScriptStream_cb	role name: the stream opener passed to YThread for Startup.mps: when OMIStreamFile::getInfo says the file exists (type 1), opens it as a new OMIStreamFile (0x3c bytes)

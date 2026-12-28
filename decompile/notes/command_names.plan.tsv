@@ -1,0 +1,29 @@
+address	class	name	evidence
+004094f0	Command	SetAnswerGoHomeSound	handler of script command SetAnswerGoHomeSound (registered in str_SetAnswerGoHomeSound @ 00408dd0)
+00409540	Command	SetAnswerPickUpSound	handler of script command SetAnswerPickUpSound (registered in str_SetAnswerGoHomeSound @ 00408dd0)
+00409570	Command	SetAnswerSnapSound	handler of script command SetAnswerSnapSound (registered in str_SetAnswerGoHomeSound @ 00408dd0)
+0044c8a0	Command	InstallCursors	handler of script command InstallCursors (registered in str_InstallCursors @ 0044be20)
+0044d360	Command	CloseFile	handler of script command CloseFile (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d390	Command	EndTransition	handler of script command EndTransition (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d3b0	Command	IntersectTest	handler of script command IntersectTest (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d430	Command	MessageBox	handler of script command MessageBox (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d460	Command	OpenFile	handler of script command OpenFile (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d4d0	Command	RandomNumber	handler of script command RandomNumber (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d5b0	Command	RestorePalette	handler of script command RestorePalette (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d5d0	Command	SetCorralTrinketNormalization	handler of script command SetCorralTrinketNormalization (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d600	Command	SetDoubleClicksEnabled	handler of script command SetDoubleClicksEnabled (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d630	Command	SetUseEmbeddedAnimationCoordinates	handler of script command SetUseEmbeddedAnimationCoordinates (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d660	Command	StartTransition	handler of script command StartTransition (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d690	Command	SubstituteFont	handler of script command SubstituteFont (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044d870	Command	WriteToFile	handler of script command WriteToFile (registered in str_SetUseEmbeddedAnimationCoordinates @ 0044cfb0)
+0044e2e0	Command	KillSound	handler of script command KillSound (registered in str_ResumeSound @ 0044e070)
+0044e310	Command	PauseSound	handler of script command PauseSound (registered in str_ResumeSound @ 0044e070)
+0044e390	Command	PlaySound	handler of script command PlaySound (registered in str_ResumeSound @ 0044e070)
+0044e4c0	Command	ResumeSound	handler of script command ResumeSound (registered in str_ResumeSound @ 0044e070)
+00482210	Script	nextArg	pops the next argument string of the running command (DAT_004d8acc); "" when none are left
+00490c30	Script	registerCommand	copies the name and adds {name, functor} to the command list at 004d90c8; called by every registration below
+004a2a53	-	atoi	C runtime: calls atol
+004a29c8	-	atol	C runtime: skips spaces, reads a sign and decimal digits
+00408dd0	Script	registerAnswerSoundCommands	registers the script commands SetAnswerGoHomeSound, SetAnswerPickUpSound, SetAnswerSnapSound
+0044cfb0	Script	registerGeneralCommands	registers the script commands CloseFile, EndTransition, IntersectTest, MessageBox, OpenFile, RandomNumber, RestorePalette, SetCorralTrinketNormalization, SetDoubleClicksEnabled, SetUseEmbeddedAnimationCoordinates, StartTransition, SubstituteFont, WriteToFile
+0044e070	Script	registerSoundCommands	registers the script commands KillSound, PauseSound, PlaySound, ResumeSound

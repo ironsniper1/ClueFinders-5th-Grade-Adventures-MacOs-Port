@@ -1,0 +1,40 @@
+address	expect	class	name	evidence
+004b1630	Global::part_of_amsg_exit_4	Global	__store_str	MSVC 6 CRT strftime.c _store_str(in, out, count): copies in to *out while *count > 0
+004b1657	Global::part_of_amsg_exit_5	Global	__store_num	MSVC 6 CRT strftime.c _store_num(num, digits, out, count): zero-padded decimal digits, written from the right
+004b16c6	Global::part_of_amsg_exit_6	Global	__store_number	MSVC 6 CRT strftime.c _store_number(num, out, count): decimal digits without padding, then reversed
+004b170f	Global::uses_amsg_exit_13	Global	__store_winword	MSVC 6 CRT strftime.c _store_winword(format, tm, out, count, lc_time): the Windows date and time picture words (d, M, y, h, H, m, s, t)
+004b19de	Global::uses_ExceptionList_19	Global	___getlocaleinfo	MSVC 6 CRT inithelp.c __getlocaleinfo(lc_type, lcid, fieldtype, address): LC_INT_TYPE 0 (through __crtGetLocaleInfoW) or LC_STR_TYPE 1, anything else -1
+004b239f	Global::uses_ExceptionList_8	Global	___crtGetLocaleInfoW	MSVC 6 CRT a_loc.c __crtGetLocaleInfoW: GetLocaleInfoW, or GetLocaleInfoA plus MultiByteToWideChar, chosen once, under an __except_handler3 frame
+004b24b2	Global::uses_ExceptionList_9	Global	___crtGetLocaleInfoA	MSVC 6 CRT a_loc.c __crtGetLocaleInfoA: GetLocaleInfoW plus WideCharToMultiByte, or GetLocaleInfoA, chosen once
+004b267d	Global::uses_ExceptionList_10	Global	___crtCompareStringA	MSVC 6 CRT a_cmp.c __crtCompareStringA: CompareStringW through MultiByteToWideChar, or CompareStringA (a strncnt copy follows at 004b28fa as in a_cmp.c)
+004b1ce1	Global::part_of_wrap_GetVersionExA_2	Global	__itoa	MSVC 6 CRT xtoa.c _itoa(val, buf, radix): xtoa(val, buf, radix, radix == 10 && val < 0) (_ltoa has the same code)
+004b1d0e	Global::leaf_read_globals_write_fields_loop_6	Global	_xtoa	MSVC 6 CRT xtoa.c xtoa(val, buf, radix, is_neg): '-' and negate, digits by val % radix, then reversed
+004b1daf	Global::uses_aullrem_3	Global	__i64toa	MSVC 6 CRT xtoa.c _i64toa(val, buf, radix): x64toa(val, buf, radix, radix == 10 && val < 0)
+004b1de0	Global::uses_aullrem_2	Global	_x64toa	MSVC 6 CRT xtoa.c x64toa: the __int64 version of xtoa
+004b1e66	Global::call_aullrem	Global	__ui64toa	MSVC 6 CRT xtoa.c _ui64toa(val, buf, radix) = x64toa(val, buf, radix, 0)
+004b1e90	Global::uses_wrap_FreeLibrary	Global	__stricmp	MSVC 6 CRT _stricmp: C locale (__lc_handle[LC_CTYPE] == 0) -> fold 'A'..'Z' and compare; else through _tolower_lk (TranslateName uses it)
+004b1f60	Global::uses_ExceptionList_21	Global	__strnicmp	MSVC 6 CRT _strnicmp(s1, s2, count): the counted form of _stricmp
+004b2061	Global::uses_amsg_exit_14	Global	_getenv	MSVC 6 CRT getenv: _lock(_ENV_LOCK 0xc), _getenv_lk, _unlock
+004b2082	Global::uses_mbsnbicoll	Global	__getenv_lk	MSVC 6 CRT _getenv_lk: __env_initialized, _environ (or build it from _wenviron with __wtomb_environ), compared with _mbsnbicoll
+004b260f	Global::uses_WideCharToMultiByte_2	Global	___wtomb_environ	MSVC 6 CRT __wtomb_environ: each _wenviron string through WideCharToMultiByte (CP_OEMCP 1) and __crtsetenv
+004b2925	Global::uses_WideCharToMultiByte_3	Global	___crtsetenv	MSVC 6 CRT setenv.c __crtsetenv(option, primary): NULL or no '=' (_mbschr(option, 0x3d)) -> -1
+004b2aac	Global::uses_mbsnbicoll_2	Global	_findenv	MSVC 6 CRT setenv.c findenv(name, len): index in _environ by _mbsnbicoll, or -(count) when missing
+004b2b04	Global::uses_amsg_exit_15	Global	_copy_environ	MSVC 6 CRT setenv.c copy_environ(oldenviron): counts and duplicates the environment array
+004b22e5	Global::uses_InitializeCriticalSection_6	Global	__setmode	MSVC 6 CRT _setmode(fh, mode): _lock_fhandle, _setmode_lk, _unlock_fhandle
+004b233e	Global::helper_InitializeCriticalSection_WriteFile	Global	__setmode_lk	MSVC 6 CRT _setmode_lk(fh, mode): _O_BINARY 0x8000 clears FTEXT (0x80), _O_TEXT 0x4000 sets it, else errno EINVAL
+004b2b6b	Global::uses_strchr_13	Global	__mbschr	MSVC 6 CRT _mbschr: no MBCS code page (__ismbcodepage == 0) -> strchr, else the lead-byte aware scan under _lock(_MB_CP_LOCK 0x19)
+004b3bb7	Global::uses_strrchr_2	Global	__mbsrchr	MSVC 6 CRT _mbsrchr: strrchr, or the lead-byte aware scan under _MB_CP_LOCK
+004b3a22	Global::uses_ExceptionList_23	Global	__mbsicmp	MSVC 6 CRT _mbsicmp: _stricmp when not MBCS, else under _MB_CP_LOCK
+004b3dff	Global::uses_amsg_exit_19	Global	__mbspbrk	MSVC 6 CRT _mbspbrk: strpbrk when not MBCS, else under _MB_CP_LOCK
+004ae800	Global::helper_str_LC_COLLATE_amsg_exit	Global	_strpbrk	MSVC CRT strpbrk (strspn.asm): the 256-bit character map; the non-MBCS path of _mbspbrk
+004b3d84	Global::uses_ExceptionList_24	Global	__mbctolower	MSVC 6 CRT _mbctolower(c): c < 0x100 and _mbctype[c + 1] & _SBUP (0x10) -> _mbcasemap[c]; else the double-byte case
+004b3224	Global::uses_amsg_exit_16	Global	__getcwd	MSVC 6 CRT _getcwd(buf, maxlen): _lock(_ENV_LOCK 0xc), _getdcwd_lk(0, buf, maxlen), _unlock
+004b324b	Global::uses_amsg_exit_17	Global	__getdcwd	MSVC 6 CRT _getdcwd(drive, buf, maxlen): _lock(_ENV_LOCK 0xc), _getdcwd_lk, _unlock
+004b3274	Global::uses_wrap_GetDriveTypeA	Global	__getdcwd_lk	MSVC 6 CRT _getdcwd_lk: drive 0 -> GetCurrentDirectoryA(MAX_PATH 0x104); an invalid drive -> _doserrno ERROR_INVALID_DRIVE
+004b3349	Global::wrap_GetDriveTypeA	Global	__validdrive	MSVC 6 CRT getcwd.c _validdrive(drive): GetDriveTypeA("X:\") not DRIVE_UNKNOWN or DRIVE_NO_ROOT_DIR
+004b3c29	Global::uses_amsg_exit_18	Global	__fullpath	MSVC 6 CRT _fullpath(absPath, relPath, maxLength): NULL or empty relPath -> _getcwd, else GetFullPathNameA
+004b3cce	Global::uses_InterlockedIncrement_7	Global	__getdrive	MSVC 6 CRT _getdrive: GetCurrentDirectoryA, toupper(path[0]) - 'A' + 1 when path[1] == ':'
+004b3d11	Global::uses_set_field_0x14_9	Global	__chdrive	MSVC 6 CRT _chdrive(drive): outside 1..31 -> errno EACCES (0xd), _doserrno ERROR_INVALID_DRIVE (0xf), -1
+004b3438	Global::uses_set_field_0x14_8	Global	__stat	MSVC 6 CRT _stat(name, buf): _mbspbrk(name, "?*") -> errno ENOENT (2), _doserrno ERROR_FILE_NOT_FOUND (2), -1
+004b36f3	Global::part_of_set_field_0x14_2	Global	_IsRootUNCName	MSVC 6 CRT stat.c IsRootUNCName(path): strlen > 4 and "\\server\share" with an optional final slash
+004b3380	Global::uses_strrchr_5	Global	__dtoxmode	MSVC 6 CRT stat.c _dtoxmode(attr, name): skips "X:", a lone '\' or '/' or FILE_ATTRIBUTE_DIRECTORY (0x10) -> _S_IFDIR, then the extension test

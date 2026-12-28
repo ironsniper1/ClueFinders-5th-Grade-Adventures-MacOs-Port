@@ -1,0 +1,2 @@
+address	old	new	evidence
+004a29bd	helper_DeleteMenu_str_CURSOR	operator_delete	the CRT operator delete: a cdecl function that only frees its pointer through the heap (uses_HeapFree); every scalar deleting destructor calls it on this when bit 0 of its flag is set, and constructors of new objects pair with operator_new

@@ -1,0 +1,13 @@
+address	expect	class	name	evidence
+00468830	Global::uses_DeleteMenu_str_CURSOR_44	OMWindow	activatedSetLink	engine name OMWindow::activatedSetLink (ompp32x.tlc export): the link setter for +0x24, the field OMWindow::activated (next to it) fires; the exact-body matcher could not choose because all the setter bodies are identical
+0046eb80	Global::uses_DeleteMenu_str_CURSOR_66	OMSound	pausedSetLink	engine name OMSound::pausedSetLink (ompp32x.tlc export): the link setter for +0xc, the field OMSound::OnPaused (next to it) fires; between finishedSetLink and resumedSetLink as in the export list
+0046ec10	Global::uses_DeleteMenu_str_CURSOR_67	OMSound	resumedSetLink	engine name OMSound::resumedSetLink (ompp32x.tlc export): the link setter for +0x10, the field OMSound::resumed (next to it) fires
+004817e0	Global::uses_DeleteMenu_str_CURSOR_73	OMMenu	initMenuSetLink	engine name OMMenu::initMenuSetLink (ompp32x.tlc export): the link setter for +0x24, the field OMMenu::initMenu (next to it) fires
+004500f0	Global::uses_DeleteMenu_str_CURSOR_36	Global	property_SetLinkC	cf4 property_SetLinkC: the link setter for +0xc, the link Property::ToString fires; IntProperty::clone copies the ToString link through it
+00450130	Global::uses_DeleteMenu_str_CURSOR_37	Global	property_SetLink10	cf4 property_SetLink10: the link setter for +0x10, the link Property::SetFromString fires
+00457910	Global::leaf_read_fields_17	Global	vcall_8	role name: a compiler vcall thunk (jumps through vtable slot +8 of this); used as the member-function pointer of the ToString link IntProperty::clone installs
+00457920	Global::leaf_read_fields_18	Global	vcall_0xc	role name: a compiler vcall thunk (jumps through vtable slot +0xc of this); used as the member-function pointer of the SetFromString link IntProperty::clone installs
+00420a40	Global::part_of_FUN_00420a40	Global	multi_ForwardChildLink_b4	role name: the handler OMMultiTrinket installs as the +0xb4 link of each child trinket; fires the multi-trinket's own +0xb4 link
+00420a60	Global::part_of_FUN_00420a60	Global	multi_ForwardChildLink_a8	role name: the same for the child's +0xa8 link
+00420a80	Global::leaf_read_fields_5	Global	multi_ForwardChildLink_b0	role name: the same for the child's +0xb0 link
+00420aa0	Global::leaf_read_fields_6	Global	multi_ForwardChildLink_ac	role name: the same for the child's +0xac link

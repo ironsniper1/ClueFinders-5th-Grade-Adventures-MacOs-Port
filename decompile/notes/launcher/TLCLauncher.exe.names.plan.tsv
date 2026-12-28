@@ -1,0 +1,199 @@
+address	class	name	evidence
+00405790	RCmdBar	registerScriptMembers	registers hit, stateChange, openClose, open, close, forceClick, lock, state, method, xmlFN, dest, sfxID, cbCreated, sparkle; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+004074e0	RCmdBar	play_openClose	method openClose registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407560	RCmdBar	play_open	method open registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407520	RCmdBar	play_close	method close registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+004078d0	RCmdBar	play_forceClick	method forceClick registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+004077a0	RCmdBar	play_lock	method lock registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407590	RCmdBar	get_state	getter of property state registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+004075c0	RCmdBar	get_method	getter of property method registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407640	RCmdBar	get_xmlFN	getter of property xmlFN registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+004076c0	RCmdBar	get_dest	getter of property dest registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407740	RCmdBar	get_sfxID	getter of property sfxID registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407770	RCmdBar	get_cbCreated	getter of property cbCreated registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+004077d0	RCmdBar	set_sparkle	setter of property sparkle registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00407850	RCmdBar	get_sparkle	getter of property sparkle registered by 00405790; nearest factory: RCmdBar at 004056f0 (+160 bytes); start.mps uses 6 of its 14 members on RCmdBar objects
+00408250	RContent	registerScriptMembers	registers installHit, uninstallHit, playHit, extHit, linkHit, enabled, nodeName, target, initScript, exitScript, parameters, postLaunch, crc, downloadFileSize, brandID, musicID; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a700	RContent	play_enabled	method enabled registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a1e0	RContent	get_nodeName	getter of property nodeName registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a260	RContent	get_target	getter of property target registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a2e0	RContent	get_initScript	getter of property initScript registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a360	RContent	get_exitScript	getter of property exitScript registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a3e0	RContent	get_parameters	getter of property parameters registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a5e0	RContent	get_postLaunch	getter of property postLaunch registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a460	RContent	get_crc	getter of property crc registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a4e0	RContent	get_downloadFileSize	getter of property downloadFileSize registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a560	RContent	get_brandID	getter of property brandID registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040a660	RContent	get_musicID	getter of property musicID registered by 00408250; nearest factory: RContent at 004081c0 (+144 bytes); start.mps uses 10 of its 16 members on RContent objects
+0040b250	RDitty	registerScriptMembers	registers start, finished, waveSingle, waveAlbum, wavePreMix, resPreMex, startPreMix, resSingle, resAlbum, stop, pause, resume, randomWave, randomRes, volume, resFile, repeat, status, cache; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040b860	RDitty	play_waveSingle	method waveSingle registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040b8d0	RDitty	play_waveAlbum	method waveAlbum registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040b8f0	RDitty	play_wavePreMix	method wavePreMix registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040b930	RDitty	play_resPreMex	method resPreMex registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040b970	RDitty	play_startPreMix	method startPreMix registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040b990	RDitty	play_resSingle	method resSingle registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040bac0	RDitty	play_resAlbum	method resAlbum registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040cfb0	RDitty	play_stop	method stop registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040d000	RDitty	play_pause	method pause registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040d040	RDitty	play_resume	method resume registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040bb60	RDitty	play_randomWave	method randomWave registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040bb80	RDitty	play_randomRes	method randomRes registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040cb50	RDitty	set_volume	setter of property volume registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040cb80	RDitty	get_volume	getter of property volume registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040cda0	RDitty	set_resFile	setter of property resFile registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040cdc0	RDitty	get_resFile	getter of property resFile registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040ccb0	RDitty	set_repeat	setter of property repeat registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040cce0	RDitty	get_repeat	getter of property repeat registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040d0f0	RDitty	doNothing	empty function; setter of property status registered by 0040b250; nearest factory: RDitty at 0040b1d0 (+128 bytes); start.mps uses 6 of its 19 members on RDitty objects
+0040d410	RFOButn	registerScriptMembers	registers hit, hitStart, startIdle, pause, simHit, stamp, hitOnMouseUp, idleFrames, idleSFX, flyOverFrames, flyOverSFX, hoverFrames, hoverSFX, flyOffFrames, flyOffSFX, hitFrames, hitSFX, enabled, blink, zBottom, zTop, offset, width, height; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040e390	RFOButn	play_startIdle	method startIdle registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040e480	RFOButn	play_pause	method pause registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040dec0	RFOButn	play_simHit	method simHit registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f5f0	RFOButn	play_stamp	method stamp registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f640	RFOButn	play_hitOnMouseUp	method hitOnMouseUp registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040e570	RFOButn	set_idleFrames	setter of property idleFrames registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040e660	RFOButn	set_idleSFX	setter of property idleSFX registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040e830	RFOButn	set_flyOverFrames	setter of property flyOverFrames registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040e8f0	RFOButn	set_flyOverSFX	setter of property flyOverSFX registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040eac0	RFOButn	set_hoverFrames	setter of property hoverFrames registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040ebb0	RFOButn	set_hoverSFX	setter of property hoverSFX registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040ed80	RFOButn	set_flyOffFrames	setter of property flyOffFrames registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040ee20	RFOButn	set_flyOffSFX	setter of property flyOffSFX registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040eff0	RFOButn	set_hitFrames	setter of property hitFrames registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f0e0	RFOButn	set_hitSFX	setter of property hitSFX registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f360	RFOButn	set_enabled	setter of property enabled registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f470	RFOButn	set_blink	setter of property blink registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f550	RFOButn	set_zBottom	setter of property zBottom registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f5a0	RFOButn	set_zTop	setter of property zTop registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f6a0	RFOButn	set_offset	setter of property offset registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040f710	RFOButn	get_width	getter of property width registered by 0040d410; nearest factory: RFOButn at 0040d340 (+208 bytes); start.mps uses 5 of its 24 members on RFOButn objects
+0040fa40	RHTTP	registerScriptMembers	registers httpUpdate, downloadDone, httpError, haveFileSize, downloadProgress, download, moveFile, fileSize, downloadSpeed, bytesDownloaded, percentDownloaded, timeout, pauseFlag, updateTimer, httpStatus, moveResult, error; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410540	RHTTP	play_download	method download registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410c80	RHTTP	play_moveFile	method moveFile registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410620	RHTTP	get_fileSize	getter of property fileSize registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410660	RHTTP	get_downloadSpeed	getter of property downloadSpeed registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410690	RHTTP	get_bytesDownloaded	getter of property bytesDownloaded registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+004106c0	RHTTP	get_percentDownloaded	getter of property percentDownloaded registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+004104a0	RHTTP	set_timeout	setter of property timeout registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+004104d0	RHTTP	set_pauseFlag	setter of property pauseFlag registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410510	RHTTP	set_updateTimer	setter of property updateTimer registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+004106f0	RHTTP	get_httpStatus	getter of property httpStatus registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410e00	RHTTP	get_moveResult	getter of property moveResult registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00410e30	RHTTP	get_error	getter of property error registered by 0040fa40; nearest factory: RHTTP at 0040f9c0 (+128 bytes); start.mps does not use the class
+00411dd0	RKbdInp	registerScriptMembers	registers key, keyPressed, closeKey, checkCD; nearest factory: RKbdInp at 00412000 (-560 bytes); start.mps uses 4 of its 4 members on RKbdInp objects
+004115d0	RKbdInp	get_key	getter of property key registered by 00411dd0; nearest factory: RKbdInp at 00412000 (-560 bytes); start.mps uses 4 of its 4 members on RKbdInp objects
+004124a0	RSelList	registerScriptMembers	registers canAddChar, canDeleteChar, canMoveHighlightDown, canMoveHighlightUp, canScrollListDown, canScrollListUp, currentEntry, deletedEntry, entryIsNew, entryIsValid, highlightedBackgroundColor, listBackgroundColor, listIsFull, matchedTextColor, normalTextColor, notifyDeleted, selectedTextColor, textFont, textFontID, textSize, textStyle, visibleLines, addChar, addListEntry, deleteChar, deleteEntry, moveHighlightDown, moveHighlightUp, scrollListLineDown, scrollListLineUp, scrollListPageDown, scrollListPageUp, startNewEntry, entrySelected, listFull; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415450	RSelList	get_canAddChar	getter of property canAddChar registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415490	RSelList	get_canDeleteChar	getter of property canDeleteChar registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414180	RSelList	get_canMoveHighlightDown	getter of property canMoveHighlightDown registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004141d0	RSelList	get_canMoveHighlightUp	getter of property canMoveHighlightUp registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414220	RSelList	get_canScrollListDown	getter of property canScrollListDown registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414290	RSelList	get_canScrollListUp	getter of property canScrollListUp registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414760	RSelList	set_currentEntry	setter of property currentEntry registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004142e0	RSelList	get_currentEntry	getter of property currentEntry registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414350	RSelList	get_deletedEntry	getter of property deletedEntry registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004143a0	RSelList	get_entryIsNew	getter of property entryIsNew registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004154e0	RSelList	get_entryIsValid	getter of property entryIsValid registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414ee0	RSelList	set_highlightedBackgroundColor	setter of property highlightedBackgroundColor registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414fb0	RSelList	set_listBackgroundColor	setter of property listBackgroundColor registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415510	RSelList	get_listIsFull	getter of property listIsFull registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415080	RSelList	set_matchedTextColor	setter of property matchedTextColor registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415150	RSelList	set_normalTextColor	setter of property normalTextColor registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415550	RSelList	get_notifyDeleted	getter of property notifyDeleted registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415220	RSelList	set_selectedTextColor	setter of property selectedTextColor registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414880	RSelList	set_textFont	setter of property textFont registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415580	RSelList	get_textFont	getter of property textFont registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004149c0	RSelList	set_textFontID	setter of property textFontID registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414b00	RSelList	set_textSize	setter of property textSize registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004155c0	RSelList	get_textSize	getter of property textSize registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414ba0	RSelList	set_textStyle	setter of property textStyle registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415600	RSelList	get_textStyle	getter of property textStyle registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415670	RSelList	set_visibleLines	setter of property visibleLines registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00415640	RSelList	get_visibleLines	getter of property visibleLines registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00413190	RSelList	play_addChar	method addChar registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00413680	RSelList	play_addListEntry	method addListEntry registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00413890	RSelList	play_deleteChar	method deleteChar registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00413f60	RSelList	play_deleteEntry	method deleteEntry registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004143e0	RSelList	play_moveHighlightDown	method moveHighlightDown registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004144d0	RSelList	play_moveHighlightUp	method moveHighlightUp registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004145b0	RSelList	play_scrollListLineDown	method scrollListLineDown registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414620	RSelList	play_scrollListLineUp	method scrollListLineUp registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414670	RSelList	play_scrollListPageDown	method scrollListPageDown registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004146f0	RSelList	play_scrollListPageUp	method scrollListPageUp registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+00414c40	RSelList	play_startNewEntry	method startNewEntry registered by 004124a0; start.mps uses 25 of its 35 members on RSelList objects and 0 on RKbdInp (the nearest factory, +1184 bytes)
+004157f0	RSignin	registerScriptMembers	registers siLetterPressed, siNewPressed, siCancel, addUser, removeUser, siXMLData, keyPressed, newFOB, okFOB, userCount, userName, backspace; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+004168d0	RSignin	play_addUser	method addUser registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+004166f0	RSignin	play_removeUser	method removeUser registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+00416520	RSignin	get_siXMLData	getter of property siXMLData registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+00416570	RSignin	get_keyPressed	getter of property keyPressed registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+004165b0	RSignin	set_newFOB	setter of property newFOB registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+004165e0	RSignin	set_okFOB	setter of property okFOB registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+00416640	RSignin	get_userCount	getter of property userCount registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+00416680	RSignin	get_userName	getter of property userName registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+00416610	RSignin	set_backspace	setter of property backspace registered by 004157f0; nearest factory: RSignin at 00415750 (+160 bytes); start.mps uses 12 of its 12 members on RSignin objects
+00416f00	RStartup	registerScriptMembers	registers installHit, playHit, linkHit, uninstallHit, extHit, install, uninstall, playProduct, executeLink, EXT, enabled, execute, nodeName, target, parameters, postLaunch, startupXMLData, checkCD; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00417590	RStartup	play_install	method install registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00417740	RStartup	play_uninstall	method uninstall registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00417770	RStartup	play_playProduct	method playProduct registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418340	RStartup	doNothing	empty function; method executeLink registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+004175c0	RStartup	play_EXT	method EXT registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418300	RStartup	play_enabled	method enabled registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00417a10	RStartup	play_execute	method execute registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+004183a0	RStartup	get_nodeName	getter of property nodeName registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418360	RStartup	get_target	getter of property target registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+004183e0	RStartup	get_parameters	getter of property parameters registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418420	RStartup	get_postLaunch	getter of property postLaunch registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418460	RStartup	get_startupXMLData	getter of property startupXMLData registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418490	RStartup	get_checkCD	getter of property checkCD registered by 00416f00; nearest factory: RStartup at 00416e60 (+160 bytes); start.mps uses 17 of its 18 members on RStartup objects
+00418c30	RSysChk	registerScriptMembers	registers result, message; nearest factory: RSysChk at 00418b90 (+160 bytes); start.mps does not use the class
+00418f00	RSysChk	get_result	getter of property result registered by 00418c30; nearest factory: RSysChk at 00418b90 (+160 bytes); start.mps does not use the class
+00418f30	RSysChk	get_message	getter of property message registered by 00418c30; nearest factory: RSysChk at 00418b90 (+160 bytes); start.mps does not use the class
+00419830	RToon	registerScriptMembers	registers finished, hit, rectHit, dblClick, startToon, stopToon, stamp, zTop, visible, rate, frame, status, movable, offset, frames, width, height, hot, touchy, z; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a1c0	RToon	play_startToon	method startToon registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a3a0	RToon	play_stopToon	method stopToon registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041aa20	RToon	play_stamp	method stamp registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041b5e0	RToon	play_zTop	method zTop registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a420	RToon	set_visible	setter of property visible registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a450	RToon	get_visible	getter of property visible registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a4c0	RToon	set_rate	setter of property rate registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a4f0	RToon	get_rate	getter of property rate registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a5c0	RToon	set_frame	setter of property frame registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a570	RToon	get_frame	getter of property frame registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a6b0	RToon	doNothing	empty function; setter of property status registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a680	RToon	get_status	getter of property status registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a6d0	RToon	set_movable	setter of property movable registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a700	RToon	set_offset	setter of property offset registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a630	RToon	get_frames	getter of property frames registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041a850	RToon	get_width	getter of property width registered by 00419830; nearest factory: RToon at 00419740 (+240 bytes); start.mps uses 10 of its 20 members on RToon objects
+0041b940	RWorld	registerScriptMembers	registers hit, addElement, aoHitID; nearest factory: RWorld at 0041b8c0 (+128 bytes); start.mps uses 1 of them on RToon, 0 on RWorld
+0041bca0	RWorld	play_addElement	method addElement registered by 0041b940; nearest factory: RWorld at 0041b8c0 (+128 bytes); start.mps uses 1 of them on RToon, 0 on RWorld
+0041b9e0	RWorld	get_aoHitID	getter of property aoHitID registered by 0041b940; nearest factory: RWorld at 0041b8c0 (+128 bytes); start.mps uses 1 of them on RToon, 0 on RWorld
+004056f0	RCmdBar	factory	factory passed to OMSR("RCmdBar") in 00405680
+004081c0	RContent	factory	factory passed to OMSR("RContent") in 00408150
+0040b1d0	RDitty	factory	factory passed to OMSR("RDitty") in 0040b160
+0040d340	RFOButn	factory	factory passed to OMSR("RFOButn") in 0040d2d0
+0040f9c0	RHTTP	factory	factory passed to OMSR("RHTTP") in 0040f950
+00412000	RKbdInp	factory	factory passed to OMSR("RKbdInp") in 00411320
+00412ba0	RSelList	factory	factory passed to OMSR("RSelList") in 004120c0
+00415750	RSignin	factory	factory passed to OMSR("RSignin") in 004156e0
+00416e60	RStartup	factory	factory passed to OMSR("RStartup") in 00416df0
+00418b90	RSysChk	factory	factory passed to OMSR("RSysChk") in 00418b20
+00419740	RToon	factory	factory passed to OMSR("RToon") in 004196d0
+0041b8c0	RWorld	factory	factory passed to OMSR("RWorld") in 0041b850
+004030d0	Command	Scene	handler of script command Scene (YExtend in 00404810)
+00403490	Command	Launch	handler of script command Launch (YExtend in 00404810)
+00403900	Command	getUserPath	handler of script command getUserPath (YExtend in 00404810)
+004039b0	Command	getStartupMode	handler of script command getStartupMode (YExtend in 00404810)
+004039d0	Command	getStartupData	handler of script command getStartupData (YExtend in 00404810)
+004039f0	Command	getLaunchError	handler of script command getLaunchError (YExtend in 00404810)
+004038d0	Command	redrawScreen	handler of script command redrawScreen (YExtend in 00404810)
+00403a10	Command	getParameter	handler of script command getParameter (YExtend in 00404810)
+00402770	Command	webLink	handler of script command webLink (YExtend in 00404810)
+00403a70	Command	getDayOfYear	handler of script command getDayOfYear (YExtend in 00404810)
+00403ab0	Command	lookForFile	handler of script command lookForFile (YExtend in 00404810)
+00404110	Command	readCommandXML	handler of script command readCommandXML (YExtend in 00404810)
+00403a50	Command	getCmdType	handler of script command getCmdType (YExtend in 00404810)
+00403ae0	Command	ySetSFXVolume	handler of script command ySetSFXVolume (YExtend in 00404810)
+00410170	Command	yHangup	handler of script command yHangup (YExtend in 00404810)
+00403db0	Command	yCheckAdmin	handler of script command yCheckAdmin (YExtend in 00404810)
+004047c0	Command	activateDLLs	handler of script command activateDLLs (YExtend in 00404810)

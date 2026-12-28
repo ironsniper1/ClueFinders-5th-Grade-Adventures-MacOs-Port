@@ -1,0 +1,2 @@
+address	expect	class	name	evidence
+00484c10	OMTrinketWindow::vf30	OMTrinketWindow	twBlt	engine name OMTrinketWindow::twBlt [likely] (TLCLLTrinketcore.dll 10015be0, 226 instructions; 169 here, an older build): the DLL order is twSetPalette, twBlt, blit, eventXYTransform, twSetBlitOffsets, and here it is twSetPalette, this, PresentBackBuffer (the blit), twSetBlitOffsets; slot 30 of the OMTrinketWindow vtable (004cb694) and of a subclass (004c8e08); blits the window's update region (the OMRegion array at +0xf8 indexed by +0x90, HRGN)

@@ -1,0 +1,7 @@
+address	expect	class	name	evidence
+0043eb40	Global::part_of_FUN_0043eb40	Global	laptrap_OnSoundDone_cb	role name: the completion callback laptrap_PlaySoundThen installs (an OMLinkToObj<RLapTrap> to it) when it starts the sound (handle at +0x13c): clears the handle to -1 and runs the follow-up link stored at +0x14c
+0042a1d0	Global::uses_FUN_0042ec00	Global	RCharacter_CopyConstruct	role name: RCharacter::copy allocates 0x1c8 bytes, calls this with the source and passes the result to sobClone; it copies the fields and sets up the two member lists (OMList_Init_0042ec00 / _0042ec30)
+00421880	Global::wrap_DeleteObject	Global	atexit_destroy_region_static	role name: the atexit handler OMMultiTrinket::region registers (_atexit(0x421880)) for its function-static OMRegion DAT_004d49d0: DeleteObject on its region handle
+00453b10	Global::str_backpackRemoveItem	Global	save_RemoveAllGlobalProperties	role name: play_activatePlayer and play_removePlayer call it: removes every property of the two global property lists (+0xf8, +0x118) from the world port (save_RemoveGlobalProperty_cb), then the autoLevel, correctGuess, incorrectGuess, newGame, backpackAddItem and backpackRemoveItem properties
+00415b10	Global::do_nothing_9	Global	OMList_DeleteAll_nop_cb	role name: the no-op callback OMList_DeleteAll_00415b30 passes to the iteration before deleting the items; a single RET
+00413d60	Global::do_nothing_8	Global	OMXMLNode_nop_cb	role name: the no-op callback ~OMXMLNode passes to OMList_ForEach_00419550 over its +0x68 list; a single RET

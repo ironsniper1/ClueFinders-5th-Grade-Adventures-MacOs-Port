@@ -1,0 +1,18 @@
+address	expect	class	name	evidence
+00448b40	Global::call_DeleteMenu_str_CURSOR_15	Global	font_FreeCacheEntry	cf4 font_FreeCacheEntry: the same body (delete the font object, and the name when type 2)
+00448b80	Global::call_DeleteMenu_str_CURSOR_16	Global	font_FreeAliasEntry	cf4 font_FreeAliasEntry: the same body (free both names of an alias record when type 2)
+00448bc0	Global::uses_FUN_00448d60	Global	font_Release	cf4 font_Release: finds the cache entry with font_EntryIsFont, decrements its count (+0x14) and frees it at 0
+00448d60	Global::leaf_read_globals_read_fields_5	Global	font_EntryIsFont	cf4 font_EntryIsFont: entry->font (+4) == font
+00448d90	Global::leaf_read_globals_read_fields_6	Global	font_EntryIsNFNT	cf4 font_EntryIsNFNT: entry type 1 with the id at +8
+00448dc0	Global::leaf_read_globals_read_fields_loop_6	Global	font_EntryIsTrueType	cf4 font_EntryIsTrueType: entry type 2 with the same name, size and style
+00448e50	Global::leaf_read_globals_read_fields_7	Global	font_SpecIsSystem	cf4 font_SpecIsSystem: spec type 0 with the id
+00448e80	Global::leaf_read_globals_read_fields_8	Global	font_SpecIsNFNT	cf4 font_SpecIsNFNT: spec type 1 with the id
+00448eb0	Global::leaf_read_globals_read_fields_loop_7	Global	font_SpecIsTrueType	cf4 font_SpecIsTrueType: spec type 2 with the same name, size and style
+00448f40	Global::uses_FUN_00448b40	Global	font_FreeAll	cf4 font_FreeAll: frees the cache list (font_FreeCacheEntry) and the alias list (font_FreeAliasEntry)
+004490f0	Global::uses_FUN_00448d60_2	Global	font_GetSystem	cf4 font_GetSystem: alias lookup with font_SpecIsSystem, cache lookup with font_EntryIsFont, else a new OMSysFont; rsc_Init installs it as the RText system-font hook read by RText::RText
+004493a0	Global::font_GetById	Global	font_GetNFNT	cf4 font_GetNFNT: alias lookup with font_SpecIsNFNT, cache lookup with font_EntryIsNFNT, else loads an OMNFNTFont through the NFNT loader (replaces the earlier role name font_GetById)
+00449700	Global::uses_FUN_00448dc0	Global	font_GetTrueType	cf4 font_GetTrueType: alias lookup with font_SpecIsTrueType, cache lookup with font_EntryIsTrueType, else a new OMTTFont
+0044c2d0	Global::call_FUN_00448d90	Global	font_GetNFNT_fwd	role name: forwards to font_GetNFNT; rsc_Init installs it as the hook RText::text_SetFontNFNT calls
+0044c3d0	Global::call_FUN_00448dc0	Global	font_GetTrueType_fwd	role name: forwards to font_GetTrueType; rsc_Init installs it as the hook RText::text_SetFontTrueType calls
+004971f0	RText::helper_FUN_00423ed0_3	RText	text_SetFontNFNT	cf4 text_SetFontNFNT: releases the old font, gets the NFNT font through the hook (font_GetNFNT_fwd), stores it in RText.font and re-lays out
+00497220	OMTrinket::uses_api_GetDC_EnumFontFamiliesA_2	RText	text_SetFontTrueType	cf4 text_SetFontTrueType: releases the old font, gets the TrueType font (name, size, style) through the hook (font_GetTrueType_fwd) and re-lays out; called with Geneva and Arial

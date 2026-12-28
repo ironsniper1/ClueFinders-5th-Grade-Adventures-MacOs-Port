@@ -1,0 +1,11 @@
+address	expect	class	name	evidence
+004642c0	VerbAction::uses_FUN_65	VerbAction	verb_Send	4th Grade name (cf4 0044c0f7): VerbAction's slot 4 (halt ~ Halt) calls only it; builds the message from the argument list (+0x24 here) and sends the verb to the target
+00466de0	Global::api_GetPaletteEntries_3	Global	canvas_MakeColorRef	4th Grade name (cf4 0047015e): same body (PALETTERGB / PALETTEINDEX by param_4 == -1 / < 0); the only callee of setBkgdColor ~ FillRect
+004981d0	Global::uses_api_BitBlt_4	Global	saveUnder_Restore	4th Grade name (cf4 004782e4): the only callee of bkPopStampRect ~ RestoreUnder; blits the saved area back with SRCCOPY (0xcc0020)
+004891f0	Global::uses_FreeResource_5	Global	aseq_DrawStreamToCanvas	4th Grade name (cf4 0048e07f): the only callee of bkSetRes ~ DrawStreamTo; draws an animation stream with OMAnimation::splsh
+0046f0e0	Global::uses_FUN_00445cc0_3	OMWaveSound	OMWaveSound	constructor: OMSound::OMSound(this) then vtable_OMWaveSound; 4th Grade OMWaveSound::OMWaveSound (cf4 00458675), callee of start ~ Start
+00464a10	Global::api_SetRectRgn_CreateRectRgn	Global	rgn_SetRect	4th Grade name (cf4 0045d07c): same body (CreateRectRgn when empty, else SetRectRgn)
+0048c4b0	Global::uses_BitBlt_str_signal_3	Global	anim_BlitCelRLE	4th Grade name (cf4 0049049f): the only callee of grDrawPic_3 ~ DrawCel
+0048bbb0	Global::uses_BitBlt_str_signal_2	Global	anim_BlitCelRLEClipped	4th Grade name (cf4 00490cdb): the only callee of grDrawPic_2 ~ DrawCelClipped; clamps to the canvas
+00489fa0	Global::uses_FUN_00445cc0_4	Global	anim_GetCueSound	4th Grade name (cf4 0048ef47): callee 1 of loadSounds ~ anim_PreloadCueSounds; finds or loads the sound for a cue (list +0x19c)
+00409890	Global::calls_unnamed_read_globals_read_fields_7	Global	answer_PlaySnapSound	4th Grade name (cf4 0041c4be): same body (snap sound id +0x170 here, +0x120 there, through the sound hook); callee of SnapIntoPlace in both

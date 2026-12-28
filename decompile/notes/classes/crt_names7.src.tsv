@@ -1,0 +1,40 @@
+current	name	evidence
+part_of_amsg_exit_4	__store_str	MSVC 6 CRT strftime.c _store_str(in, out, count): copies in to *out while *count > 0
+part_of_amsg_exit_5	__store_num	MSVC 6 CRT strftime.c _store_num(num, digits, out, count): zero-padded decimal digits, written from the right
+part_of_amsg_exit_6	__store_number	MSVC 6 CRT strftime.c _store_number(num, out, count): decimal digits without padding, then reversed
+uses_amsg_exit_13	__store_winword	MSVC 6 CRT strftime.c _store_winword(format, tm, out, count, lc_time): the Windows date and time picture words (d, M, y, h, H, m, s, t)
+uses_ExceptionList_19	___getlocaleinfo	MSVC 6 CRT inithelp.c __getlocaleinfo(lc_type, lcid, fieldtype, address): LC_INT_TYPE 0 (through __crtGetLocaleInfoW) or LC_STR_TYPE 1, anything else -1
+uses_ExceptionList_8	___crtGetLocaleInfoW	MSVC 6 CRT a_loc.c __crtGetLocaleInfoW: GetLocaleInfoW, or GetLocaleInfoA plus MultiByteToWideChar, chosen once, under an __except_handler3 frame
+uses_ExceptionList_9	___crtGetLocaleInfoA	MSVC 6 CRT a_loc.c __crtGetLocaleInfoA: GetLocaleInfoW plus WideCharToMultiByte, or GetLocaleInfoA, chosen once
+uses_ExceptionList_10	___crtCompareStringA	MSVC 6 CRT a_cmp.c __crtCompareStringA: CompareStringW through MultiByteToWideChar, or CompareStringA (a strncnt copy follows at 004b28fa as in a_cmp.c)
+part_of_wrap_GetVersionExA_2	__itoa	MSVC 6 CRT xtoa.c _itoa(val, buf, radix): xtoa(val, buf, radix, radix == 10 && val < 0) (_ltoa has the same code)
+leaf_read_globals_write_fields_loop_6	_xtoa	MSVC 6 CRT xtoa.c xtoa(val, buf, radix, is_neg): '-' and negate, digits by val % radix, then reversed
+uses_aullrem_3	__i64toa	MSVC 6 CRT xtoa.c _i64toa(val, buf, radix): x64toa(val, buf, radix, radix == 10 && val < 0)
+uses_aullrem_2	_x64toa	MSVC 6 CRT xtoa.c x64toa: the __int64 version of xtoa
+call_aullrem	__ui64toa	MSVC 6 CRT xtoa.c _ui64toa(val, buf, radix) = x64toa(val, buf, radix, 0)
+uses_wrap_FreeLibrary	__stricmp	MSVC 6 CRT _stricmp: C locale (__lc_handle[LC_CTYPE] == 0) -> fold 'A'..'Z' and compare; else through _tolower_lk (TranslateName uses it)
+uses_ExceptionList_21	__strnicmp	MSVC 6 CRT _strnicmp(s1, s2, count): the counted form of _stricmp
+uses_amsg_exit_14	_getenv	MSVC 6 CRT getenv: _lock(_ENV_LOCK 0xc), _getenv_lk, _unlock
+uses_mbsnbicoll	__getenv_lk	MSVC 6 CRT _getenv_lk: __env_initialized, _environ (or build it from _wenviron with __wtomb_environ), compared with _mbsnbicoll
+uses_WideCharToMultiByte_2	___wtomb_environ	MSVC 6 CRT __wtomb_environ: each _wenviron string through WideCharToMultiByte (CP_OEMCP 1) and __crtsetenv
+uses_WideCharToMultiByte_3	___crtsetenv	MSVC 6 CRT setenv.c __crtsetenv(option, primary): NULL or no '=' (_mbschr(option, 0x3d)) -> -1
+uses_mbsnbicoll_2	_findenv	MSVC 6 CRT setenv.c findenv(name, len): index in _environ by _mbsnbicoll, or -(count) when missing
+uses_amsg_exit_15	_copy_environ	MSVC 6 CRT setenv.c copy_environ(oldenviron): counts and duplicates the environment array
+uses_InitializeCriticalSection_6	__setmode	MSVC 6 CRT _setmode(fh, mode): _lock_fhandle, _setmode_lk, _unlock_fhandle
+helper_InitializeCriticalSection_WriteFile	__setmode_lk	MSVC 6 CRT _setmode_lk(fh, mode): _O_BINARY 0x8000 clears FTEXT (0x80), _O_TEXT 0x4000 sets it, else errno EINVAL
+uses_strchr_13	__mbschr	MSVC 6 CRT _mbschr: no MBCS code page (__ismbcodepage == 0) -> strchr, else the lead-byte aware scan under _lock(_MB_CP_LOCK 0x19)
+uses_strrchr_2	__mbsrchr	MSVC 6 CRT _mbsrchr: strrchr, or the lead-byte aware scan under _MB_CP_LOCK
+uses_ExceptionList_23	__mbsicmp	MSVC 6 CRT _mbsicmp: _stricmp when not MBCS, else under _MB_CP_LOCK
+uses_amsg_exit_19	__mbspbrk	MSVC 6 CRT _mbspbrk: strpbrk when not MBCS, else under _MB_CP_LOCK
+helper_str_LC_COLLATE_amsg_exit	_strpbrk	MSVC CRT strpbrk (strspn.asm): the 256-bit character map; the non-MBCS path of _mbspbrk
+uses_ExceptionList_24	__mbctolower	MSVC 6 CRT _mbctolower(c): c < 0x100 and _mbctype[c + 1] & _SBUP (0x10) -> _mbcasemap[c]; else the double-byte case
+uses_amsg_exit_16	__getcwd	MSVC 6 CRT _getcwd(buf, maxlen): _lock(_ENV_LOCK 0xc), _getdcwd_lk(0, buf, maxlen), _unlock
+uses_amsg_exit_17	__getdcwd	MSVC 6 CRT _getdcwd(drive, buf, maxlen): _lock(_ENV_LOCK 0xc), _getdcwd_lk, _unlock
+uses_wrap_GetDriveTypeA	__getdcwd_lk	MSVC 6 CRT _getdcwd_lk: drive 0 -> GetCurrentDirectoryA(MAX_PATH 0x104); an invalid drive -> _doserrno ERROR_INVALID_DRIVE
+wrap_GetDriveTypeA	__validdrive	MSVC 6 CRT getcwd.c _validdrive(drive): GetDriveTypeA("X:\") not DRIVE_UNKNOWN or DRIVE_NO_ROOT_DIR
+uses_amsg_exit_18	__fullpath	MSVC 6 CRT _fullpath(absPath, relPath, maxLength): NULL or empty relPath -> _getcwd, else GetFullPathNameA
+uses_InterlockedIncrement_7	__getdrive	MSVC 6 CRT _getdrive: GetCurrentDirectoryA, toupper(path[0]) - 'A' + 1 when path[1] == ':'
+uses_set_field_0x14_9	__chdrive	MSVC 6 CRT _chdrive(drive): outside 1..31 -> errno EACCES (0xd), _doserrno ERROR_INVALID_DRIVE (0xf), -1
+uses_set_field_0x14_8	__stat	MSVC 6 CRT _stat(name, buf): _mbspbrk(name, "?*") -> errno ENOENT (2), _doserrno ERROR_FILE_NOT_FOUND (2), -1
+part_of_set_field_0x14_2	_IsRootUNCName	MSVC 6 CRT stat.c IsRootUNCName(path): strlen > 4 and "\\server\share" with an optional final slash
+uses_strrchr_5	__dtoxmode	MSVC 6 CRT stat.c _dtoxmode(attr, name): skips "X:", a lone '\' or '/' or FILE_ATTRIBUTE_DIRECTORY (0x10) -> _S_IFDIR, then the extension test

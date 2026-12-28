@@ -1,0 +1,13 @@
+address	expect	class	name	evidence
+0049af30	Global::get_field_0x60_2	OMWindow	getCanvas	engine name OMWindow::getCanvas (ompp32x.tlc 10004d00 returns OMWndCanvas *): returns +0x60, the OMWndCanvas whose palette app_WndProc selects at WM_PAINT; RSmackerMovie passes the result to canvas_BltRect
+0049b040	RSmackerMovie::get_field_0x28_2	RSmackerMovie	movie_GetWindow	role name: returns +0x28, typed OMWindow * (the window the movie draws into; its canvas is then fetched with OMWindow::getCanvas)
+0049aef0	Global::uses_api_BitBlt_6	Global	canvas_BltRect	role name: OMCanvas::blt with the source given as a rectangle (x1, y1, x2, y2) converted to x, y, width, height
+0049b030	Global::callback_of_RSmackerMovie_play_start	Global	vcall_0xf8	role name, same convention as vcall_8 / vcall_0xc: calls this's vtable +0xf8; the link RSmackerMovie::play_start installs
+004999e0	RSmackerMovie::call_SetPaletteEntries	RSmackerMovie	movie_ApplyPalette	role name: when +0x108 is set, sets the movie palette 0x4d9248 on its window (uses_SetPaletteEntries_2)
+0049bbb0	Global::call_EnterCriticalSection_2	Global	preData_WriteEntry_fwd	role name, the _fwd convention (cf4 cfg_GetUserIniPath_fwd): only forwards its first argument to preData_WriteEntry
+00498fe0	Global::callback_of_FUN_0046f7b0	Global	int_LessEqual_cb	role name: comparator *a <= *b that the RSmackerMovie constructor stores at +0xd4
+00498d90	OMAnimation::helper_FUN_004197f0_RPButton_factory_2	OMAnimation	button_SetClickSoundId	role name: RPButton::set_clickSoundID calls it: when the short sound id changes, deletes the two cached sound objects and stores the new id
+00497f00	Global::part_of_api_GetPaletteEntries_2	Global	text_SkipToChar	role name: advances the string pointer to the first occurrence of the char (or the end); RText's text drawing uses it with space to find word ends
+00497f20	Global::part_of_api_GetPaletteEntries_3	Global	text_SkipChar	role name: advances the string pointer past every leading copy of the char; used with space next to text_SkipToChar
+00496c30	RText::uses_api_GetPaletteEntries_16	RText	text_Draw	role name: draws the text into the canvas: sets font and colour index, then handles plain, centred and wrapped layout (wrap, center, text, font fields); called from two RText vtable slots
+0049c350	RSndWave::uses_api_GetPaletteEntries_18	RSndWave	sndWave_Draw	role name: draws the wave display into the canvas: the border box in the border colour and borderLineWidth, then the waveform in waveLineWidth, or a flat middle line when there is no data (+0xd8)

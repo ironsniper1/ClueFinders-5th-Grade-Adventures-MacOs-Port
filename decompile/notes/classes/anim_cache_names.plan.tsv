@@ -1,0 +1,10 @@
+address	expect	class	name	evidence
+004880a0	Global::part_of_OMAnimation_factory_2	Global	animCache_Find	role name: when the animation cache list (DAT_004d8f8c, count DAT_004d8fa4) is not empty, finds the entry whose ID (+8) matches, touches it (animCache_Touch) and returns it; OMAnimation::factory tries it before loading
+00488100	Global::helper_OMAnimation_factory	Global	animCache_Touch	role name: unlinks the entry from the cache list, increments its use count (+4) and re-inserts it in the order of the list comparator (DAT_004d8f88); used by animCache_Find and the OMAnimation code
+00487fd0	Global::part_of_OMAnimation_factory	Global	animCache_InitEntry	role name: initialises a cache entry for OMAnimation::factory: use count 0 (+4), ID (+8), a 256-entry table (0xc00 bytes, entries cleared to 0/0/0/-1)
+0048a3f0	Global::wrap_timeGetTime_5	Global	anim_TickFrameClock	role name: the link app_CreateMainWindows installs at +0x12c of the main window; every 125 ms (0x7d) of timeGetTime it sets DAT_004d9010, the flag OMAnimation::trUpdate needs before it advances
+0048a420	Global::callback_of_str_OM_APP_ICON_SMALL_3	Global	anim_ClearFrameDue	role name: the link app_CreateMainWindows installs at +0x130 of the main window; clears DAT_004d9010 after the update pass
+0048f9d0	Global::part_of_str_SetUseEmbeddedAnimationCoordinates	Global	script_SetUseEmbeddedAnimCoords	role name: stores the flag DAT_004d91b8; the only callee of the SetUseEmbeddedAnimationCoordinates script command handler
+00481ba0	Global::call_operator_new	Global	static_ctor_buffer_004d8ac8	role name: a CRT initialiser-table function (static_init_term_004d8ac0 registers it) that allocates the 0x100-byte buffer DAT_004d8ac8
+00481c50	Global::call_DeleteMenu_str_CURSOR_25	Global	static_dtor_buffer_004d8ac8	role name: the matching terminator that frees DAT_004d8ac8
+0049c6b0	RSndWave::helper_FUN_00457c70_FUN_RSndWave_set_pauseFlag	RSndWave	sndWave_SetPaused	role name: stores pauseFlag and pauses (sound vtable +0x24) or resumes (+0x28, restarting the tick +0xec) the current OMWaveSound; RSndWave::set_pauseFlag calls it

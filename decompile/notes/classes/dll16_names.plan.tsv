@@ -1,0 +1,6 @@
+address	expect	class	name	evidence
+00474660	Global::uses_wrap_FreeLibrary_3	Global	dll16_FindCachedInfo	role name: finds the cached info record whose name (+0) matches (stricmp) in the list DAT_004d88fc; OMIStreamDLL16 isInfoCached, openDLL and uncacheInfo use it
+00474fd0	Global::uses_strncmp	Global	dll16_FindResType	role name: walks the NE resource table (DAT_004d893c): matches a type by name (length-prefixed string, strncmp) or by id (id | 0x8000), stepping 8 + count*0xc bytes per type
+00475970	Global::uses_wrap_FreeLibrary_4	Global	bkgdFile_Find	role name: finds an OMBkgdLoadedFile in the list DAT_004d8954 by file name (+0x18, stricmp), offset (+0x24) and size (+0x20)
+00475850	Global::uses_api_WaitForSingleObject_SetEvent_12	Global	bkgdFile_Create	role name: for a non-empty file name, constructs an OMBkgdLoadedFile (0x5c bytes) and returns it, or calls the failure link and deletes it when it did not open (+0x10)
+004758d0	Global::uses_api_WaitForSingleObject_SetEvent_13	Global	bkgdFile_Create2	role name: bkgdFile_Create with a second, non-empty name argument passed to the OMBkgdLoadedFile constructor

@@ -1,0 +1,3 @@
+address	expect	class	name	evidence
+00406f10	Global::leaf_read_globals_write_fields	Global	attrContainer_GetAnswerAnchorPoint	role name: copies +0x168 / +0x16c into the output point; the RAttributeContainer structure names +0x168 answerAnchorPointX (the copy constructor copies the same pair); next to attrContainer_GetHeldAttribute
+00407430	Global::leaf_read_globals_write_fields_2	Global	attrContainer_SetAnswerAnchorPoint	role name: stores the point into answerAnchorPointX / Y (+0x168 / +0x16c); right after setAnchorAnswerAtPoint

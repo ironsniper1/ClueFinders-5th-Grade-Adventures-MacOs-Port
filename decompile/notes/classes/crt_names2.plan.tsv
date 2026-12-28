@@ -1,0 +1,21 @@
+address	expect	class	name	evidence
+004a3b18	Global::uses_DeleteFileA	Global	_remove	MSVC CRT remove: DeleteFileA, on failure _dosmaperr(GetLastError()) and -1 (Function ID candidate _remove, 14.3)
+004a3d9e	Global::uses_EnterCriticalSection_2	Global	__lock_file2	MSVC CRT _lock_file2(i, s): i < _IOB_ENTRIES (0x14) -> _lock(_STREAM_LOCKS + i), else EnterCriticalSection(&s->lock) (Function ID candidate, 11.0)
+004a3df0	Global::uses_LeaveCriticalSection_2	Global	__unlock_file2	MSVC CRT _unlock_file2(i, s): the matching _unlock / LeaveCriticalSection
+004a64b3	Global::str_KERNEL32	Global	__ms_p5_mp_test_fdiv	MSVC CRT _ms_p5_mp_test_fdiv: IsProcessorFeaturePresent(PF_FLOATING_POINT_PRECISION_ERRATA) from KERNEL32, else _ms_p5_test_fdiv() (Function ID candidate, 12.7)
+004a2bd6	Global::uses_str_KERNEL32	Global	__fpmath	MSVC 6 CRT _fpmath: _cfltcvt_init(); _adjust_fdiv = _ms_p5_mp_test_fdiv(); _setdefaultprecision() (Function ID candidate, 12.0)
+004a2bee	Global::part_of_str_KERNEL32	Global	__cfltcvt_init	MSVC CRT _cfltcvt_init: called first by _fpmath
+004a6475	Global::part_of_str_KERNEL32_2	Global	__ms_p5_test_fdiv	MSVC CRT _ms_p5_test_fdiv: the fallback of _ms_p5_mp_test_fdiv when IsProcessorFeaturePresent is missing
+004ac6d2	Global::part_of_set_field_0x14_str_KERNEL32	Global	__controlfp	MSVC CRT _controlfp(new, mask) = _control87(new, mask & ~_EM_DENORMAL (0xfff7ffff)) (Function ID candidate, 14.0)
+004ac69d	Global::part_of_set_field_0x14_str_KERNEL32_2	Global	__control87	MSVC CRT _control87: called by _controlfp
+004ad80e	Global::helper_strchr_str_SetUseEmbeddedAnimationCoordinates_str	Global	__open	MSVC CRT _open(path, oflag, pmode) = _sopen(path, oflag, _SH_DENYNO (0x40), pmode) (Function ID candidate, 9.4)
+004ad825	Global::uses_InitializeCriticalSection_4	Global	__sopen	MSVC CRT _sopen: called by _open with _SH_DENYNO
+004aa87d	Global::call_set_field_0x14_3	Global	__set_errno	MSVC CRT fp exception _set_errno(matherr type): _DOMAIN -> errno EDOM (0x21), _SING/_OVERFLOW -> ERANGE (0x22) (Function ID candidate, 13.4)
+004abdc0	Global::helper_fload_withFB_startOneArgErrorHandling	Global	__startTwoArgErrorHandling	Function ID candidate (13.0), right before __startOneArgErrorHandling (004abdd7) as in the CRT; same frame-building shape
+004a84cc	Global::call_switchD_004a7e0d_caseD_3	Global	__safe_fdiv	Function ID candidate (9.0), after the __adj_fdiv_* family as in the CRT Pentium FDIV workaround
+004a84e1	Global::call_switchD_004a7e0d_caseD_4	Global	__safe_fdivr	Function ID candidate (9.0), after __safe_fdiv
+004a7c5f	Global::leaf_fpu_4	Global	__tosnan2	Function ID candidate (14.4), right before __nan2 (004a7c87) in the x87 transcendental helpers
+004aac12	Global::uses_VirtualFree	Global	___sbh_free_block	MSVC 6 CRT __sbh_free_block: called by free when __sbh_find_block finds the region
+004a9549	Global::call_set_field_0x14_2	Global	___doserrno	MSVC CRT __doserrno: _dosmaperr stores the OS error through it first
+004a9540	Global::call_set_field_0x14	Global	__errno	MSVC CRT _errno: _dosmaperr and _set_errno store errno through it
+004b2c02	Global::uses_str_February_str_Sunday_2	Global	__strdup	MSVC CRT _strdup: NULL -> NULL, else malloc(strlen+1) and strcpy

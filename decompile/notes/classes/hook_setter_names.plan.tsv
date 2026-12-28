@@ -1,0 +1,41 @@
+address	expect	class	name	evidence
+0044c210	Global::call_FUN_00442c10	Global	rsc_LoadASEQ	role name: RResourcePort::getResourceStream(id, "ASEQ", -1) (type string read from the EXE at 004d088c)
+0044c240	Global::call_FUN_00442c10_2	Global	rsc_LoadCHOR	role name: getResourceStream(id, "CHOR", -1) (004d0894)
+0044c270	Global::call_FUN_00442c10_3	Global	rsc_LoadNFNT	role name: getResourceStream(id, "NFNT", -1) (004d089c)
+0044c2a0	Global::call_FUN_00442c10_4	Global	rsc_LoadByType	role name: getResourceStream(id, type, -1) with the type as the second argument
+0044c2f0	Global::call_FUN_00442c10_5	Global	rsc_LoadRRGB	role name: getResourceStream(id, "RRGB", -1) (004d08a4)
+0044c320	Global::call_FUN_00442c10_6	Global	rsc_LoadWAVE	role name: getResourceStream(id, "WAVE", arg) (004d0884)
+0044ca10	Global::uses_FUN_0044cf10	Global	cursor_LoadAnimated	cf4 cursor_LoadAnimated: animated cursor (OMTCursor/OMAnimCursor, cached in a list) by id; Command::InstallCursors calls it at the positions of cf4 app_CreateMainWindows' cursor_LoadAnimated calls, with ids 0xfdd..0xfe1 where cf4 has 0x19..0x1d in the same order, and installs it as the cursor loader hook
+004257e0	Global::leaf_set_globals_19	Global	anim_SetDefaultAOCursor	role name for cf4 anim_SetHook_4af524 (same position in the cursor install sequence): sets the global anim_RefreshHover copies into the AO cursor field (+0xcc), as cf4 anim_RefreshHover copies 4af524 into aoCursor
+00425800	Global::leaf_set_globals_20	Global	anim_SetDefaultCursorBC	role name for cf4 anim_SetHook_4af528: sets the global anim_RefreshHover copies into the second cursor field, as cf4 copies 4af528 into cursorBC
+00409520	Global::leaf_set_globals_5	Global	answer_SetDefaultAOCursor	cf4 answer_SetDefaultAOCursor: same position (cursor 0xfe1 = cf4 0x1d); sets the global RAnswer::RAnswer copies into +0xcc
+00408eb0	Global::leaf_read_globals	Global	answer_GetDefaultAOCursor	role name: returns DAT_004d47ec, the global answer_SetDefaultAOCursor sets
+004095a0	Global::leaf_set_globals_6	Global	answer_SetDefaultCursorBC	cf4 answer_SetDefaultCursorBC: same position (cursor 0xfe0 = cf4 0x1c); sets the global RAnswer::RAnswer copies into the second cursor field
+00408ed0	Global::leaf_read_globals_2	Global	answer_GetDefaultCursorBC	role name: returns DAT_004d47b0, the global answer_SetDefaultCursorBC sets
+0042d460	Global::leaf_set_globals_30	Global	char_SetPartCursor2	cf4 char_SetPartCursor2: sets the global RCharacter copies into the lower part-cursor field (+0xcc; cf4 +0xbc), the partner of char_SetPartCursor1 (higher field, as in cf4)
+0042c090	Global::leaf_read_globals_20	Global	char_GetPartCursor2	role name: returns DAT_004d4ac4, the global char_SetPartCursor2 sets
+004255f0	Global::leaf_set_globals_18	Global	anim_SetCursorLoaderHook	role name for cf4 anim_SetHook_4af520 (first of the loader-hook calls, given cursor_LoadAnimated); the global is read by RAnimation::play_setAOCursor
+00425520	Global::leaf_read_globals_13	Global	anim_GetCursorLoaderHook	role name: returns DAT_004d4a28, the global anim_SetCursorLoaderHook sets
+00427e10	Global::leaf_set_globals_21	Global	backpack_SetCursorLoaderHook	cf4 backpack_SetCursorLoaderHook: second loader-hook call, given cursor_LoadAnimated; the global is read by RBackPack code
+00427cf0	Global::leaf_read_globals_14	Global	backpack_GetCursorLoaderHook	role name: returns DAT_004d4a80, the global backpack_SetCursorLoaderHook sets
+0042c130	Global::leaf_set_globals_27	Global	char_SetCursorLoaderHook	role name for cf4 char_SetHook_4b2fa4 (third loader-hook call, given cursor_LoadAnimated); the global is read by RCharacter::play_setAOCursor
+0042c070	Global::leaf_read_globals_19	Global	char_GetCursorLoaderHook	role name: returns DAT_004d4b0c, the global char_SetCursorLoaderHook sets
+004311c0	Global::leaf_set_globals_32	Global	dialog_SetCursorLoaderHook	role name: given cursor_LoadAnimated by Command::InstallCursors; the global is read by RDialog::dialog_AddButton and dialog_SetButtonCursor
+004311a0	Global::leaf_read_globals_25	Global	dialog_GetCursorLoaderHook	role name: returns DAT_004d4b78, the global dialog_SetCursorLoaderHook sets
+00437a90	Global::leaf_set_globals_36	Global	trinket_SetHoverHook	cf4 trinket_SetHoverHook: given cursor_LoadAnimated; the global is the one trinket_RefreshHover calls, as cf4's trinket_RefreshHover calls the hover hook
+00437a70	Global::leaf_read_globals_28	Global	trinket_GetHoverHook	role name: returns DAT_004d4c90, the global trinket_SetHoverHook sets
+00459ea0	Global::leaf_set_globals_51	Global	animAction_SetAseqLoader	role name: the startup code installs rsc_LoadASEQ with it; the global is read by AnimAction::start
+00459e50	Global::leaf_read_globals_43	Global	animAction_GetAseqLoader	role name: returns DAT_004d85d8, the global animAction_SetAseqLoader sets
+0041ea50	Global::leaf_set_globals_13	Global	aoBackground_SetAseqLoader	role name: installed with rsc_LoadASEQ; the global is read by AOBackground::AOBackground
+0041e5b0	Global::leaf_read_globals_11	Global	aoBackground_GetAseqLoader	role name: returns DAT_004d4984, the global aoBackground_SetAseqLoader sets
+0042c150	Global::leaf_set_globals_28	Global	char_SetResourceLoader	role name: installed with rsc_LoadByType; the global is read by RCharacter::playSpeechUsingParts
+0042c0d0	Global::leaf_read_globals_22	Global	char_GetResourceLoader	role name: returns DAT_004d4b10, the global char_SetResourceLoader sets
+00431eb0	Global::leaf_set_globals_33	Global	datasetBank_SetResourceLoader	role name: installed with rsc_LoadByType; the global is read by RDatasetBank::play_load
+00431e90	Global::leaf_read_globals_26	Global	datasetBank_GetResourceLoader	role name: returns DAT_004d4bf4, the global datasetBank_SetResourceLoader sets
+0043e3f0	Global::leaf_set_globals_39	Global	laptrap_SetPaletteLoader	role name: installed with rsc_LoadRRGB; the global is read by laptrap_CreateAnimPart for the part's palette
+0043e100	Global::leaf_read_globals_33	Global	laptrap_GetPaletteLoader	role name: returns DAT_004d58c8, the global laptrap_SetPaletteLoader sets
+00443c20	Global::leaf_set_globals_48	Global	scene_SetWaveLoader	role name: installed with rsc_LoadWAVE; the global is read by scene_StartMusic
+00443af0	Global::leaf_read_globals_40	Global	scene_GetWaveLoader	role name: returns DAT_004d5c74, the global scene_SetWaveLoader sets
+00462a80	Global::leaf_set_globals_52	Global	soundAction_SetWaveLoader	role name: installed with rsc_LoadWAVE; the global is read by SoundAction::start
+00462a10	Global::leaf_read_globals_44	Global	soundAction_GetWaveLoader	role name: returns DAT_004d8690, the global soundAction_SetWaveLoader sets
+004651b0	Global::leaf_set_globals_53	Global	event_SetMouseTransform	role name: given eventXYTransform; the global is applied by OMEventGetMouse / OMEventGetXFormMouseFct

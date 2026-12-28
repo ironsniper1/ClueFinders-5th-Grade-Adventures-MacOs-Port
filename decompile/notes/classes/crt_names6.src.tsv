@@ -1,0 +1,79 @@
+current	name	evidence
+part_of_fassign_str_not_found_str_Script_too_long	__CopyMan	MSVC CRT intrncvt.c _CopyMan(dest, src): copies the 3-word _LDBL12 mantissa
+part_of_fassign_str_not_found_str_Script_too_long_2	__FillZeroMan	MSVC CRT intrncvt.c _FillZeroMan(man): zeroes the 3 mantissa words
+part_of_fassign_str_not_found_str_Script_too_long_3	__IsZeroMan	MSVC CRT intrncvt.c _IsZeroMan(man): 1 when all 3 words are zero
+part_of_fassign_str_not_found_str_Script_too_long_4	__ShrMan	MSVC CRT intrncvt.c _ShrMan(man, n): shifts the 3-word mantissa right by n bits (n / 32 words, n % 32 bits)
+helper_fassign_str_not_found_str_Script_too_long_2	__ld12cvt	MSVC CRT intrncvt.c _ld12cvt(pld12, d, format): unbiases the exponent (0x3fff) and rounds the mantissa for the format
+helper_fassign_str_not_found_str_Script_too_long	__ld12tod	MSVC CRT intrncvt.c _ld12tod(pld12, d) = _ld12cvt(pld12, d, &DoubleFormat) (the first FpFormatDescriptor)
+part_of_fassign_3	__ld12tof	MSVC CRT intrncvt.c _ld12tof(pld12, f) = _ld12cvt(pld12, f, &FloatFormat) (the second descriptor)
+helper_ExceptionList_2	__ld12told	MSVC CRT intrncvt.c _ld12told(pld12, pld): 12-byte to 10-byte long double, with rounding
+part_of_fassign	__atodbl	MSVC CRT intrncvt.c _atodbl(d, str): __strgtold12(&ld12, &end, str, 0, 0, 0, 0), then _ld12tod
+uses_ExceptionList_27	__atoldbl	MSVC CRT intrncvt.c _atoldbl(ld, str): __strgtold12(..., mult12 1, ...), then _ld12told
+part_of_fassign_2	__atoflt	MSVC CRT intrncvt.c _atoflt(f, str): __strgtold12(..., 0, 0, 0, 0), then _ld12tof
+uses_ExceptionList_15	___strgtold12	MSVC CRT strgtold.c __strgtold12: the string -> _LDBL12 state machine called by _atodbl, _atoldbl, _atoflt
+call_amsg_exit_2	__fptrap	MSVC CRT _fptrap: _amsg_exit(_RT_FLOAT 2), "floating point not loaded"
+uses_InitializeCriticalSection	__alloc_osfhnd	MSVC 6 CRT _alloc_osfhnd: under _lock(_OSFHND_LOCK 0x12) finds a free ioinfo slot in __pioinfo, growing it if needed
+uses_set_field_0x14_4	__set_osfhnd	MSVC 6 CRT _set_osfhnd(fh, value): only if the slot is -1; for a console app (__app_type 1) also SetStdHandle for 0..2
+uses_set_field_0x14_5	__free_osfhnd	MSVC 6 CRT _free_osfhnd(fh): an open slot (FOPEN) back to -1, SetStdHandle(NULL) for 0..2 in a console app
+uses_InitializeCriticalSection_2	__open_osfhandle	MSVC 6 CRT _open_osfhandle(osfhandle, flags): _O_APPEND 8 -> FAPPEND 0x20, _O_TEXT 0x4000 -> FTEXT 0x80, _O_NOINHERIT 0x80 -> FNOINHERIT 0x10
+wrap_LeaveCriticalSection_2	__unlock_fhandle	MSVC CRT _unlock_fhandle(fh): LeaveCriticalSection(&_pioinfo(fh)->lock) (+0xc in the 0x24-byte ioinfo)
+uses_memset_5	__init_time	MSVC 6 CRT inittime.c _init_time: C locale -> __lc_time_curr = &__lc_time_c and ___free_lc_time + free the old one, else _get_lc_time
+part_of_memset	__get_lc_time	MSVC 6 CRT inittime.c _get_lc_time(lc_time): __getlocaleinfo of each name, starting at LOCALE_SABBREVDAYNAME1 (0x31)
+uses_str_February_str_Sunday	__init_numeric	MSVC 6 CRT initnum.c _init_numeric: C locale -> free decimal_point, thousands_sep and grouping (3 strings) and use the C ones
+part_of_str_February_str_Sunday	_fix_grouping	MSVC 6 CRT initnum.c fix_grouping(grouping): "3;0" style -> digit bytes, removing the ';'
+uses_memset_6	__init_monetary	MSVC 6 CRT initmon.c _init_monetary: C locale -> the monetary fields of __lconv from __lconv_c
+part_of_memset_5	___free_lconv_mon	MSVC 6 CRT initmon.c __free_lconv_mon(l): frees each monetary string that is not the __lconv_c one
+uses_ExceptionList_17	__init_ctype	MSVC 6 CRT initctyp.c _init_ctype: C locale -> _pctype = _ctype + 1 and free the old tables; else build them with GetStringTypeA
+uses_wrap_GetVersionExA	___get_qualified_locale	MSVC 6 CRT getqloc.c __get_qualified_locale: pfnGetLocaleInfoA = IsThisWindowsNT() ? GetLocaleInfoA : crtGetLocaleInfoA
+part_of_wrap_GetVersionExA	_TranslateName	MSVC 6 CRT getqloc.c TranslateName(lpTable, high, ppchName): binary search with _stricmp
+uses_EnumSystemLocalesA	_GetLcidFromLangCountry	MSVC 6 CRT getqloc.c GetLcidFromLangCountry: bAbbrevLanguage/bAbbrevCountry from strlen == 3, then EnumSystemLocalesA(LangCountryEnumProc)
+callback_of_EnumSystemLocalesA	_LangCountryEnumProc	MSVC 6 CRT getqloc.c LangCountryEnumProc: the EnumSystemLocalesA callback of GetLcidFromLangCountry (LOCALE_SABBREVCTRYNAME 7 or LOCALE_SENGCOUNTRY 0x1002)
+uses_EnumSystemLocalesA_2	_GetLcidFromLanguage	MSVC 6 CRT getqloc.c GetLcidFromLanguage: bAbbrevLanguage from strlen == 3, else iPrimaryLen = GetPrimaryLen, then EnumSystemLocalesA(LanguageEnumProc)
+callback_of_EnumSystemLocalesA_2	_LanguageEnumProc	MSVC 6 CRT getqloc.c LanguageEnumProc: LOCALE_SABBREVLANGNAME 3 or LOCALE_SENGLANGUAGE 0x1001
+uses_EnumSystemLocalesA_3	_GetLcidFromCountry	MSVC 6 CRT getqloc.c GetLcidFromCountry: bAbbrevCountry from strlen == 3, EnumSystemLocalesA(CountryEnumProc)
+callback_of_EnumSystemLocalesA_3	_CountryEnumProc	MSVC 6 CRT getqloc.c CountryEnumProc: LOCALE_SABBREVCTRYNAME 7 or LOCALE_SENGCOUNTRY 0x1002
+wrap_GetUserDefaultLCID	_GetLcidFromDefault	MSVC 6 CRT getqloc.c GetLcidFromDefault: iLcidState |= __LCID_FULL | __LCID_LANGUAGE (0x104), lcidLanguage = lcidCountry = GetUserDefaultLCID()
+uses_strcmp_2	_ProcessCodePage	MSVC 6 CRT getqloc.c ProcessCodePage(lpCodePageStr): NULL, empty or "ACP" -> LOCALE_IDEFAULTANSICODEPAGE (0x1004), "OCP" -> OEM, else atol
+helper_EnumSystemLocalesA	_TestDefaultCountry	MSVC 6 CRT getqloc.c TestDefaultCountry(lcid): 0 if the language is in the __rgDefaultCountry table
+helper_EnumSystemLocalesA_2	_TestDefaultLanguage	MSVC 6 CRT getqloc.c TestDefaultLanguage(lcid, bTestPrimary): the default sublanguage (lcid & 0x3ff | 0x400) of LOCALE_ILANGUAGE
+wrap_GetVersionExA	_IsThisWindowsNT	MSVC 6 CRT getqloc.c IsThisWindowsNT: GetVersionExA (size 0x94) and dwPlatformId == VER_PLATFORM_WIN32_NT (2)
+str_Spanish	_crtGetLocaleInfoA	MSVC 6 CRT getqloc.c crtGetLocaleInfoA(lcid, lctype, buf, len): the Windows 95 replacement, a binary search of the 26-entry (0x2c-byte) __rg_language table ("Spanish" ...)
+helper_EnumSystemLocalesA_3	_LcidFromHexString	MSVC 6 CRT getqloc.c LcidFromHexString: hex digits ('a'..'f', 'A'..'F', '0'..'9') -> lcid
+helper_EnumSystemLocalesA_4	_GetPrimaryLen	MSVC 6 CRT getqloc.c GetPrimaryLen: the count of leading letters
+uses_return_0_2	__87except	MSVC 6 CRT 87except(opcode, exc, cw): maps exc->type (_DOMAIN 1 -> 8, _SING 2 -> 4, ...) and calls _handle_exc / _umatherr; called by _startTwoArgErrorHandling
+leaf_read_globals_read_fields_12	_x_ismbbtype	MSVC 6 CRT ismbbyte.c x_ismbbtype(tst, cmask, kmask): _mbctype[tst + 1] & kmask, else _pctype[tst] & cmask
+part_of_entry_2	__ismbblead	MSVC 6 CRT _ismbblead(tst) = x_ismbbtype(tst, 0, _MLEAD 4)
+uses_GetCPInfo	__setmbcp	MSVC 6 CRT mbctype.c _setmbcp(codepage): _lock(_MB_CP_LOCK 0x19), getSystemCP, the __rgcode_page_info table or GetCPInfo
+part_of_GetCPInfo	_getSystemCP	MSVC 6 CRT mbctype.c getSystemCP(cp): _MB_CP_OEM -2 -> GetOEMCP, _MB_CP_ANSI -3 -> GetACP (fSystemSet = 1)
+part_of_GetCPInfo_2	_CPtoLCID	MSVC 6 CRT mbctype.c CPtoLCID(codepage): 932 -> 0x411, 936 -> 0x804, 949 -> 0x412, 950 -> 0x404
+part_of_GetCPInfo_3	_setSBCS	MSVC 6 CRT mbctype.c setSBCS: zero _mbctype (0x101 bytes), __mbcodepage = 0
+uses_ExceptionList_18	_setSBUpLow	MSVC 6 CRT mbctype.c setSBUpLow: GetCPInfo(__mbcodepage), the 256 characters through GetStringTypeA and LCMapStringA
+call_GetCPInfo	___initmbctable	MSVC 6 CRT __initmbctable: _setmbcp(_MB_CP_ANSI -3) once (__mbctype_initialized)
+str_GetLastActivePopup	___crtMessageBoxA	MSVC 6 CRT crtmbox.c __crtMessageBoxA: LoadLibraryA("user32.dll"), MessageBoxA, GetActiveWindow, GetLastActivePopup
+uses_amsg_exit_8	___tzset	MSVC 6 CRT tzset.c __tzset: once (first_time), under _lock(_TIME_LOCK 0xb), _tzset_lk
+uses_amsg_exit_9	__tzset	MSVC 6 CRT _tzset: _lock(_TIME_LOCK 0xb), _tzset_lk, _unlock
+uses_strcmp_3	__tzset_lk	MSVC 6 CRT _tzset_lk: _lock(_ENV_LOCK 0xc), dststart/dstend = -1, the "TZ" variable or GetTimeZoneInformation
+uses_amsg_exit_10	__isindst	MSVC 6 CRT _isindst(tb): _lock(_TIME_LOCK 0xb), _isindst_lk, _unlock
+part_of_amsg_exit_2	__isindst_lk	MSVC 6 CRT _isindst_lk(tb): when _daylight, rebuild the DST start and end for tb->tm_year with cvtdate
+part_of_amsg_exit_3	_cvtdate	MSVC 6 CRT tzset.c cvtdate(trantype, datetype, year, month, week, dayofweek, date, hour, min, sec, msec): _lpdays or _days by the leap year test
+uses_set_field_0x14_7	_signal	MSVC 6 CRT signal(signum, sigact): SIGINT 2, SIGBREAK 0x15, SIGABRT 0x16, SIGTERM 0xf under _lock(_SIGNAL_LOCK 1); SIG_SGE 3 and SIG_ACK 4 rejected
+uses_amsg_exit_11	_ctrlevent_capture	MSVC 6 CRT winsig.c ctrlevent_capture(CtrlType): CTRL_C_EVENT -> the SIGINT (2) action, else the SIGBREAK (0x15) action, under _lock(_SIGNAL_LOCK 1)
+uses_exit	_raise	MSVC 6 CRT raise(signum): SIGINT (2) and the other console signals under _lock(_SIGNAL_LOCK 1), the exception signals through siglookup
+helper_exit_set_field_0x14	_siglookup	MSVC 6 CRT winsig.c siglookup(signum, pxcptacttab): search of the 0xc-byte XCPT_ACTION table by signum (+4), _XcptActTabCount entries
+call_set_field_0x14_4	___fpecode	MSVC 6 CRT __fpecode: &_getptd()->_tfpecode (_tiddata + 0x58)
+call_set_field_0x14_5	___pxcptinfoptrs	MSVC 6 CRT __pxcptinfoptrs: &_getptd()->_tpxcptinfoptrs (_tiddata + 0x54)
+helper_add_2	___addl	MSVC CRT mantold.c __addl(x, y, sum): sum = x + y, returns the carry
+helper_add	___shl_12	MSVC CRT mantold.c __shl_12(p): shifts the 3-word _LDBL12 left by one bit
+helper_add_3	___shr_12	MSVC CRT mantold.c __shr_12(p): shifts the 3-word _LDBL12 right by one bit
+uses_add	___mtold12	MSVC CRT mantold.c __mtold12(manptr, manlen, ld12): the BCD mantissa -> _LDBL12, exponent 0x404e
+uses_add_2	$I10_OUTPUT	MSVC CRT x10fout.c $I10_OUTPUT(ld, ndigits, output_flags, fos): the long double -> digit string conversion (a 0xcc-filled work buffer)
+uses_add_3	___ld12mul	MSVC CRT tenpow.c __ld12mul(px, py): 12-byte long double multiplication
+helper_add_ExceptionList	___multtenpow12	MSVC CRT tenpow.c __multtenpow12(pld12, pow, mult12): multiplies by 10^pow from _pow10pos, or _pow10neg for pow < 0
+uses_InitializeCriticalSection_5	__chsize	MSVC 6 CRT _chsize(fh, size): _lock_fhandle, _chsize_lk, _unlock_fhandle
+uses_WriteFile_2	__chsize_lk	MSVC 6 CRT _chsize_lk: _lseek_lk(fh, 0, SEEK_CUR) and (fh, 0, SEEK_END), then extend with zeros or SetEndOfFile
+str_Sunday	__Getdays	MSVC 6 CRT strftime.c _Getdays: ":Sun:Sunday:..." from __lc_time_curr's 7 day names
+str_February	__Getmonths	MSVC 6 CRT strftime.c _Getmonths: the 12 month names the same way
+str_dddd_MMMM_dd_yyyy	__Gettnames	MSVC 6 CRT strftime.c _Gettnames: a malloc'ed copy of the whole __lc_time_data
+call_InterlockedIncrement	_strftime	MSVC 6 CRT strftime(s, max, fmt, tm) = _Strftime(s, max, fmt, tm, NULL)
+uses_InterlockedIncrement_6	__Strftime	MSVC 6 CRT _Strftime: the locale-guarded (_SETLOCALE_LOCK 0x13) format loop
+uses_amsg_exit_12	__expandtime	MSVC 6 CRT strftime.c _expandtime(specifier, tm, ...): one %-specifier ('a', 'A', ..., 'S', 'U', ..., 'Z')

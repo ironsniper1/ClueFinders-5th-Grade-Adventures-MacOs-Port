@@ -1,0 +1,4 @@
+address	expect	class	name	evidence
+00426960	Global::part_of_FUN_7	RAnimation	play_play	script handler: RAnimation::registerScriptMembers @ 00425a90 registers it as the method "play" (name string read from the EXE); it calls the object's slot 0x144
+0049a610	RSmackerMovie::str_finished_7	RSmackerMovie	play_stop	script handler: RSmackerMovie::registerScriptMembers @ 00499ce0 registers it as the method "stop" (name string read from the EXE); play_release and trUpdate also call it
+0049ccf0	Global::part_of_set_field_0x18	RSndWave	play_stop	script handler: RSndWave::registerScriptMembers @ 0049c750 registers it as the method "stop" (name string read from the EXE); releases the sound objects at +0xd0/+0xd4

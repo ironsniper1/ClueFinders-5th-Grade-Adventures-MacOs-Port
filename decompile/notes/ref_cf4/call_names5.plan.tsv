@@ -1,0 +1,5 @@
+address	expect	class	name	evidence
+0044ecd0	Global::uses_wrap_MessageBoxA_2	Global	ui_FatalStartupMessage	cf4 ui_FatalStartupMessage: identical body (ui_LoadTextResource into a 1024-byte buffer, then ui_ErrorBox); callee 2 of startup_CheckSystemAndDisplay as in cf4 (Match-Cf4Calls)
+00471e50	Global::part_of_FUN_00445cc0	Global	snd_PrefetchNext	cf4 snd_PrefetchNext: round-robin over the playing-sound list from the current sound (DAT_004d88d4); callee 2 of snd_PumpTask as in cf4 (Match-Cf4Calls)
+004713f0	Global::uses_timeGetTime_3	Global	snd_FillNextBuffer	cf4 snd_FillNextBuffer: fills the next ring buffer, pads with 0x80 silence, then waveOutPrepareHeader/waveOutWrite; callee 1 of snd_PumpTask as in cf4 (Match-Cf4Calls)
+0044cd20	Global::part_of_FUN_0044cf10	Global	cursor_IdEquals_cb	role name: list-search test of cursor_LoadAnimated's cursor cache (entry +0x5c == id); the matcher's OMList_FindIf pairing was not taken, the body is only the test
