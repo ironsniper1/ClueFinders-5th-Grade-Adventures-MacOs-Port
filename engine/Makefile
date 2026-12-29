@@ -1,8 +1,10 @@
-# CF5 engine. In Linux or WSL:
+# CF5 engine. In Linux or WSL, or on a Mac:
 #   make windows    build/CF5.exe, for 64-bit Windows 7 to 11 (mingw-w64: apt install gcc-mingw-w64-x86-64)
+#   make mac        build/mac/CF5.app, for macOS 10.13 and later, Intel and Apple silicon (on a Mac: xcode-select --install)
+#   make mac-package GAME=<folder>   an app with the game's files and icon inside, and a .zip of it
 #   make headless   build/cf5-headless, the test build: virtual clock, scripted input, pictures as BMP, no window
 #   make tools      build/mpsrun, build/smkcheck, build/aseqdump
-#   make all        all of these
+#   make all        windows, headless and tools
 #   make clean
 CORE = src/game.c src/save.c src/script/natives.c src/script/vm.c src/script/mps.c \
        src/engine/trinket.c src/engine/anim.c src/engine/bake.c src/engine/nfnt.c src/engine/mixer.c \
@@ -49,7 +51,56 @@ build/aseqdump: tests/aseqdump.c src/rsc/ne.c src/rsc/aseq.c src/rsc/files.c $(H
 	@mkdir -p build
 	$(CC) $(CFLAGS) -o $@ tests/aseqdump.c src/rsc/ne.c src/rsc/aseq.c src/rsc/files.c
 
+# Hardened runtime with no audio-input entitlement: the game only plays sound, but on some Macs, with a device that is
+# both an input and an output, opening the sound system makes macOS ask for the microphone.
+MAC_CC = clang
+MAC_ARCHS = -arch x86_64 -arch arm64
+MAC_CFLAGS = $(WARN) -O2 -mmacosx-version-min=10.13 $(MAC_ARCHS)
+MAC_LIBS = -framework Cocoa -framework QuartzCore -framework AudioToolbox
+MAC_SIGN = codesign --force --options runtime --sign -
+MAC_OBJS = $(CORE:src/%.c=build/mac/obj/%.o) build/mac/obj/platform/macos/plat_mac.o
+MAC_HEADERS = $(HEADERS) src/platform/macos/pe_icon.h
+
+mac: build/mac/CF5.app/Contents/MacOS/CF5
+
+build/mac/obj/%.o: src/%.c $(MAC_HEADERS)
+	@mkdir -p $(@D)
+	$(MAC_CC) $(MAC_CFLAGS) -c -o $@ $<
+
+build/mac/obj/%.o: src/%.m $(MAC_HEADERS)
+	@mkdir -p $(@D)
+	$(MAC_CC) $(MAC_CFLAGS) -fobjc-arc -c -o $@ $<
+
+build/mac/CF5.app/Contents/MacOS/CF5: $(MAC_OBJS) src/platform/macos/Info.plist
+	@mkdir -p $(@D)
+	$(MAC_CC) $(MAC_CFLAGS) -fobjc-arc -o $@ $(MAC_OBJS) $(MAC_LIBS)
+	cp src/platform/macos/Info.plist build/mac/CF5.app/Contents/Info.plist
+	$(MAC_SIGN) build/mac/CF5.app
+
+# GAME is a copy of the CD with its HD folder. The app holds the game's files: for your own Macs, don't publish it.
+PKG_NAME = ClueFinders 5th Grade Adventures
+PKG = build/mac/$(PKG_NAME).app
+PKG_RES = $(PKG)/Contents/Resources
+
+mac-package: mac
+	@test -f "$(GAME)/scripts/ICLUE1.mps" && test -f "$(GAME)/RSC/COMPRE.RSC" && test -f "$(GAME)/HD/Win/5THAD32.EXE" || \
+	  { echo 'usage: make mac-package GAME="/path/to/a copy of the CD, with its RSC, scripts and HD folders"'; exit 1; }
+	rm -rf "$(PKG)" "$(PKG).zip" build/mac/icon.iconset
+	ditto build/mac/CF5.app "$(PKG)"
+	mkdir -p "$(PKG_RES)"
+	ditto --norsrc --noextattr --noacl "$(GAME)/RSC" "$(PKG_RES)/RSC"
+	ditto --norsrc --noextattr --noacl "$(GAME)/scripts" "$(PKG_RES)/scripts"
+	chmod -R u+w,go+rX "$(PKG)"
+	$(MAC_CC) -fobjc-arc -O1 -o build/mac/mkicon tools/mkicon.m -framework Cocoa
+	build/mac/mkicon "$(GAME)/HD/Win/5THAD32.EXE" build/mac/icon.iconset
+	iconutil -c icns -o "$(PKG_RES)/AppIcon.icns" build/mac/icon.iconset
+	plutil -insert CFBundleIconFile -string AppIcon "$(PKG)/Contents/Info.plist"
+	plutil -insert CFBundleDisplayName -string "$(PKG_NAME)" "$(PKG)/Contents/Info.plist"
+	plutil -replace CFBundleName -string "ClueFinders 5" "$(PKG)/Contents/Info.plist"
+	$(MAC_SIGN) "$(PKG)"
+	ditto -c -k --norsrc --keepParent "$(PKG)" "$(PKG).zip"
+
 clean:
 	rm -rf build out
 
-.PHONY: all windows headless tools clean
+.PHONY: all windows mac mac-package headless tools clean

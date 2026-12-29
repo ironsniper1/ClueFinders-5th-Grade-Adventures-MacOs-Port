@@ -46,7 +46,7 @@ static int same_letters(const char *a, const char *b)
 
 movie *movie_open(const char *name)
 {
-    char path[300];
+    char path[CF5_PATH_MAX];
     movie *m;
     smk *s = NULL;
     for (size_t i = 0; i < sizeof disc_names / sizeof disc_names[0]; i++)

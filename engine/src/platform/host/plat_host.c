@@ -182,7 +182,7 @@ int plat_card_status(void)
 int plat_card_format(void) { card_formatted = 1; return 0; }
 static FILE *save_open(int slot, const char *mode)
 {
-    char path[300];
+    char path[CF5_PATH_MAX];
     snprintf(path, sizeof path, "%s/save%d", card_dir(), slot);
     return fopen(path, mode);
 }
@@ -229,7 +229,7 @@ void plat_ahead_close(plat_ahead *a) { free(a); }
 /* CF5_DATA: the game's folder (default: data) */
 const char *plat_data_root(void)
 {
-    static char root[300];
+    static char root[CF5_PATH_MAX];
     const char *s = getenv("CF5_DATA");
     if (!root[0]) snprintf(root, sizeof root, "%s/", s && *s ? s : "data");
     return root;

@@ -68,7 +68,7 @@ static int ndlls;
 
 void natives_activate_dll(const char *name, int permanent)
 {
-    char path[300];
+    char path[CF5_PATH_MAX];
     int i;
     for (i = 0; i < ndlls; i++) if (same_name(dlls[i].name, name)) break;
     if (i == ndlls) {
@@ -1651,7 +1651,7 @@ static void val_auto(value *out, const char *s)
 
 static void *read_data_file(const char *name, size_t *size)
 {
-    char path[300];
+    char path[CF5_PATH_MAX];
     FILE *f;
     void *buf;
     long n;
@@ -3358,12 +3358,12 @@ static int cmd_substitute_font(vm *v, int argc, const value *argv, value *result
     return 0;
 }
 
-typedef struct rtext {
+struct rtext {
     trinket t;
     vm_obj *obj;
     char *text;
     int font, color, px, py, center, wrap, boxed;  /* boxed: the x y w h form, words wrapped in the box */
-} rtext;
+};
 
 /* the lines of the text: in a box, words wrapped at its width (text_SkipToChar/text_SkipChar on ' ') */
 static int rtext_lines(const rtext *r, const nfnt *f, const char **start, int *len, int max)

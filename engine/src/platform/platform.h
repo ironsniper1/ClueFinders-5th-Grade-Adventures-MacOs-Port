@@ -1,6 +1,6 @@
 /* Platform layer: everything the engine needs from the machine.
  * The engine (OMApp, OMCanvas, OMSound ... rewritten from the decompiled 5THAD32.EXE) calls only this.
- * Backends: src/platform/win32/ (Windows), host/ (tests without a window), ps2/ (PlayStation 2). */
+ * Backends: src/platform/win32/ (Windows), macos/ (macOS), host/ (tests without a window), ps2/ (PlayStation 2). */
 #ifndef CF5_PLATFORM_H
 #define CF5_PLATFORM_H
 
@@ -10,6 +10,7 @@
 
 #define CF5_SCREEN_W 640
 #define CF5_SCREEN_H 480
+#define CF5_PATH_MAX 1024  /* a file's whole path, as long as macOS allows; Windows' are shorter */
 
 /* ---- lifetime ---- */
 int  plat_is_pc(void);            /* a mouse, a keyboard and save files; 0: a pad and a memory card */

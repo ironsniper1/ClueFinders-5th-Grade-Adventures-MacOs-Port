@@ -44,7 +44,7 @@ static void *read_all(const char *path, size_t *size)
 static int start_script(vm *v, const char *name)
 {
     static const char *const state_names[] = { "running", "yielded", "waiting", "idle", "ended" };
-    char path[300];
+    char path[CF5_PATH_MAX];
     size_t size = 0;
     void *data;
     uint32_t now = plat_ticks_ms();

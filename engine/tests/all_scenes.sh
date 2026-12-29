@@ -18,5 +18,5 @@ one() {
 }
 export -f one
 (cd "$CF5_DATA/scripts" && ls | grep -i '\.mps$') | while read -r f; do echo "$f practice"; echo "$f story"; done |
-    xargs -P "$(nproc)" -L 1 bash -c 'one "$0" "$1"' | sort | tee out/scenes.txt
+    xargs -P "$(getconf _NPROCESSORS_ONLN)" -L 1 bash -c 'one "$0" "$1"' | sort | tee out/scenes.txt
 echo "$(grep -c 'exit 0, memory faults 0, .* 0 errors' out/scenes.txt) of $(wc -l < out/scenes.txt) runs without errors"

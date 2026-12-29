@@ -1,4 +1,5 @@
 #include "files.h"
+#include "../platform/platform.h"
 #include <string.h>
 
 static void capitals(char *s)
@@ -20,7 +21,7 @@ static FILE *open_as(const char *path)
 
 FILE *file_open(const char *path)
 {
-    char p[260], *name, *folder;
+    char p[CF5_PATH_MAX], *name, *folder;
     size_t n = strlen(path);
     FILE *f;
     if (n > sizeof p - 4) return NULL;

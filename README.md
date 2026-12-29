@@ -2,16 +2,17 @@
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
-A from-scratch C rebuild of the engine behind **The ClueFinders 5th Grade Adventures: The Secret of the Living Volcano** (The Learning Company, 1999), so the original game runs on modern 64-bit Windows, with no installer, no compatibility mode, no DirectDraw and no 8-bit display mode.
+A from-scratch C rebuild of the engine behind **The ClueFinders 5th Grade Adventures: The Secret of the Living Volcano** (The Learning Company, 1999), so the original game runs on modern 64-bit Windows and on macOS, with no installer, no compatibility mode, no DirectDraw and no 8-bit display mode.
 
 The engine is written fresh from a full Ghidra decompilation of the original `5THAD32.EXE`. It loads the game's own data files unchanged: compiled scripts, resource archives, animations, lip-sync lists, sounds, bitmap fonts and Smacker movies. The original program is neither used nor needed.
 
 > **The game itself is not included.** This repository contains only the new engine, its tests and the reverse-engineering tools. You need your own copy of the original CD-ROM to play.
 
 - One 64-bit `CF5.exe` for Windows 7 to 11, about 340 KB. No extra DLLs and no third-party libraries.
+- One `CF5.app` for macOS 10.13 and later, Intel and Apple silicon, under 1 MB. System frameworks only.
 - A resizable window or borderless full screen, always 4:3, with sharp pixels.
 - Story mode and practice mode, all ten activities, movies, speech with lip sync, music, saved players.
-- A second, headless build for Linux / WSL that plays the game from a script on a virtual clock and saves pictures, for testing.
+- A second, headless build for Linux / WSL / macOS that plays the game from a script on a virtual clock and saves pictures, for testing.
 
 ---
 
@@ -50,7 +51,7 @@ Every script class the scenes use is implemented, and all 22 scene scripts run w
 | LapTrap: menu, settings, map, levels and progress, ClueFinders Club, credits, choose an activity | done |
 | Movies (Smacker video and sound), skipping them, the quit dialog over them, the exit movie | done |
 | Saving and loading players | done |
-| Windows program: window, full screen, mouse, keyboard, sound | done, and new: see below |
+| Windows and macOS programs: window, full screen, mouse, keyboard, sound | done, and new: see below |
 
 ### What was checked
 
@@ -68,6 +69,7 @@ Puzzles were solved with scripted input in the test build, among them Sulfur Riv
 ### What to know before you play
 
 - **The Windows layer is the newest part.** The start, sign-in, saving and loading, several scenes, clicking, dragging, window sizes, full screen, sound and leaving the game were tried on Windows 10. The rest of the engine is the same code that the test build runs, but nobody has yet played the whole story on Windows in one go.
+- **The macOS layer is newer still.** On an Intel Mac with macOS 13 these were tried with scripted input: the start, sign-in, saving and loading, movies, dragging, window sizes, full screen and leaving the game. The Apple silicon half of the app is built but hasn't been run, and nobody has played the story through on a Mac.
 - Sound with no sound device, other versions of Windows, and running from a real CD haven't been tried.
 - It was developed with the **2001 re-release** of the CD. Other editions are untested.
 
@@ -92,6 +94,21 @@ ClueFinders5\
 
 The two folders take about 330 MB. If you copy the CD's `HD` folder too, the window uses the original game's icon from it.
 
+### On a Mac
+
+1. [Build `CF5.app`](#building).
+2. Copy the CD's `RSC` and `scripts` folders to a folder on your Mac and put `CF5.app` in the same folder, or start the app and pick the folder when it asks.
+3. Open `CF5.app`.
+
+The CD is a mixed Mac and Windows disc. Since macOS 10.15 the Mac half can't be opened, so an image of the CD may not mount ("no mountable file systems"). The Windows half, which has the game, can still be copied out of the image in Terminal:
+
+```sh
+mkdir -p ~/Games/ClueFinders5 && cd ~/Games/ClueFinders5
+tar -xf "/path/to/the CD image.iso" RSC scripts HD
+```
+
+`HD` is only needed for the icon.
+
 ### Where it looks for the files
 
 The first of these that holds the game wins:
@@ -101,6 +118,8 @@ The first of these that holds the game wins:
 3. the folder you picked last time (kept in `cf5.ini`)
 4. the top level of every local drive, CD drives first
 5. a folder you pick in a dialog
+
+On a Mac, the inside of the app comes second (see `make mac-package`), and in step 4 it looks at the top level of every local volume, read-only ones such as CDs first.
 
 A folder counts if it has `RSC\COMPRE.RSC`, `scripts\STARTUP.MPS` and `scripts\ICLUE1.mps`. The 4th Grade CD, which has folders of the same names, is not mistaken for this game.
 
@@ -122,6 +141,13 @@ A folder counts if it has `RSC\COMPRE.RSC`, `scripts\STARTUP.MPS` and `scripts\I
 | Shift+Esc | leave full screen |
 | Alt+F4, or the window's X | leave at once; players are saved first |
 
+On a Mac, these are different:
+
+| Input | What it does |
+|---|---|
+| Ctrl+Cmd+F, Option+Return, F11, or the green button | full screen on or off |
+| Cmd+Q, Cmd+W, or the red button | leave; players are saved first |
+
 In the scenes, click **LapTrap** for the menu, and the **backpack** to open it. When the game closes it plays its short exit movie, as the original does. A click or a key ends that movie.
 
 ---
@@ -139,6 +165,12 @@ In the scenes, click **LapTrap** for the menu, and the **backpack** to open it. 
 CF5.exe --data "D:\Games\ClueFinders5" --fullscreen
 ```
 
+On a Mac, in Terminal:
+
+```sh
+CF5.app/Contents/MacOS/CF5 --data ~/Games/ClueFinders5 --fullscreen
+```
+
 ---
 
 ## Saved players, settings and log
@@ -149,11 +181,11 @@ CF5.exe --data "D:\Games\ClueFinders5" --fullscreen
 | `cf5.ini` | the game folder you picked, if you used the dialog |
 | `cf5.log` | the last run: folders in use, scenes, movies, speed, errors |
 
-They go in the folder `CF5.exe` is in. If that folder can't be written to (Program Files, for example), they go in `%LOCALAPPDATA%\CF5`.
+They go in the folder `CF5.exe` is in. If that folder can't be written to (Program Files, for example), they go in `%LOCALAPPDATA%\CF5`. On a Mac they are always in `~/Library/Application Support/CF5`.
 
 Players are saved at every change of scene and when the game closes, as in the original. The two save files take turns, and each has a number and a checksum, so if a write is cut short the one before it is still good. **To back up or move your players, copy both files.**
 
-The files are this engine's own format. They can't be exchanged with the original program.
+The files are this engine's own format, the same on Windows and macOS. They can't be exchanged with the original program.
 
 ---
 
@@ -178,12 +210,29 @@ make windows
 
 The result is `engine/build/CF5.exe`.
 
+**On a Mac.** Install Apple's command line tools once with `xcode-select --install`, then:
+
+```sh
+cd /path/to/this/repository/engine
+make mac
+```
+
+The result is `engine/build/mac/CF5.app`. To put the game's files and icon inside the app, so it runs on its own, give it a copy of the CD with its `RSC`, `scripts` and `HD` folders:
+
+```sh
+make mac-package GAME=~/Games/ClueFinders5
+```
+
+That makes `ClueFinders 5th Grade Adventures.app` and a `.zip` of it in `build/mac`. **It contains the game: keep it for your own Macs, and don't publish it.**
+
 | Target | Result |
 |---|---|
 | `make windows` | `build/CF5.exe`, stripped and statically linked |
+| `make mac` | `build/mac/CF5.app`, for Intel and Apple silicon |
+| `make mac-package GAME=folder` | the same with the game inside, and a `.zip` |
 | `make headless` | `build/cf5-headless`, the test build, with memory and undefined-behaviour checks |
 | `make tools` | `build/mpsrun`, `build/smkcheck`, `build/aseqdump` |
-| `make all` | all of these |
+| `make all` | the Windows program, the test build and the tools |
 | `make clean` | deletes `build/` and `out/` |
 
 `make headless CHECK=` builds the test program without the checks, which is faster. All targets build without warnings with the GCC versions in Ubuntu 26.04. Visual Studio isn't supported.
@@ -207,10 +256,10 @@ The original is a Visual C++ 6 program. Most of the game isn't in it: rooms, dia
                                  │ 640×480 8-bit picture + 22,050 Hz sound  │
                                  └───────────────────┬──────────────────────┘
                                                      │ platform.h
-                                     ┌───────────────┴───────────────┐
-                                     │ plat_win.c        plat_host.c │
-                                     │ Windows           tests       │
-                                     └───────────────────────────────┘
+                                   ┌─────────────────┴───────────────────┐
+                                   │ plat_win.c  plat_mac.m  plat_host.c │
+                                   │ Windows     macOS       tests       │
+                                   └─────────────────────────────────────┘
 ```
 
 **Startup.** `game.c` starts `STARTUP.MPS`, which plays the logo and the opening movies and hands over to the sign-in screen. From there each script names the next (`relay`).
@@ -268,6 +317,8 @@ About 14,000 lines, in `engine/src/`. Comments name the original's classes and f
 | **`platform/`** | |
 | `platform.h` | the only interface to the system: picture, input, time, sound, saves, files |
 | `win32/plat_win.c` | Windows: window, GDI drawing, mouse and keys, waveOut sound, finding the game; the program's `main` |
+| `macos/plat_mac.m` | macOS: window, Core Animation drawing, mouse and keys, Audio Queue sound, finding the game; the program's `main` |
+| `macos/pe_icon.h` | takes the icon out of the original program |
 | `host/plat_host.c` | the test platform: virtual clock, scripted input, pictures as BMP |
 
 ### The script classes in `natives.c`
@@ -405,7 +456,9 @@ The passes that name functions and types come after that. [`docs/DECOMPILE_NOTES
 | "The game's files weren't found" | Check that `RSC` and `scripts` are together in one folder, then put `CF5.exe` there or use `--data`. |
 | "That folder doesn't hold the game" | Pick the folder that contains `RSC` and `scripts`, not one of those two. |
 | Windows warns about an unknown program | New, unsigned programs often set this off. Build it from this source yourself, so you know what is in it. |
-| No sound | Check that Windows has a working output device, then restart the game. `cf5.log` says if none was found. |
+| macOS says the app can't be opened or checked | It has no Apple developer signature. If you copied it from another Mac, right-click it and choose Open, or on newer versions allow it in System Settings, Privacy & Security. |
+| The CD image won't mount on a Mac | See [On a Mac](#on-a-mac). |
+| No sound | Check that the computer has a working output device, then restart the game. `cf5.log` says if none was found. |
 | "Progress is not saved" at the bottom of the picture | The save files can't be read or written. The first line of `cf5.log` says which folder is used. |
 | Nothing happens when it is started a second time | Only one copy runs at a time; the running one comes to the front. |
 | Something looks or acts wrong | Run with `--trace`, repeat it, and look at `cf5.log`. |
@@ -417,7 +470,7 @@ The passes that name functions and types come after that. [`docs/DECOMPILE_NOTES
 Bug reports are most useful with the scene, what you did, what the original game does there, and `cf5.log` from a run with `--trace`. The log shows folder paths from your PC, which can include your Windows user name, so check it before posting.
 
 - **Match the original.** If the original does something odd, so should this engine. Explain any deliberate difference in a comment.
-- **Keep the system out of the engine.** Anything specific to Windows belongs in `plat_win.c`, behind `platform.h`. A port to another system is a new folder in `platform/`. Some comments and messages mention a PlayStation 2 and a memory card: the engine has such a layer too, which isn't part of this repository.
+- **Keep the system out of the engine.** Anything specific to Windows belongs in `plat_win.c`, and to macOS in `plat_mac.m`, behind `platform.h`. A port to another system is a new folder in `platform/`. Some comments and messages mention a PlayStation 2 and a memory card: the engine has such a layer too, which isn't part of this repository.
 - **Never commit the game's files**, or anything made from them, such as pictures. `.gitignore` blocks the usual ones.
 
 ---

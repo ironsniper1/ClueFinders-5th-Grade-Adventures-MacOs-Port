@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key><string>CF5</string>
+	<key>CFBundleIdentifier</key><string>io.github.ironsniper1.cf5</string>
+	<key>CFBundleName</key><string>CF5</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>10.13</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.educational-games</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSRemovableVolumesUsageDescription</key><string>CF5 reads the game's files from its CD.</string>
+	<key>NSDesktopFolderUsageDescription</key><string>CF5 reads the game's files from the folder you keep them in.</string>
+	<key>NSDocumentsFolderUsageDescription</key><string>CF5 reads the game's files from the folder you keep them in.</string>
+	<key>NSDownloadsFolderUsageDescription</key><string>CF5 reads the game's files from the folder you keep them in.</string>
+</dict>
+</plist>
